@@ -373,7 +373,7 @@
         "brewed beverage"
       ],
       "register": "formal",
-      "learnCount": 0,
+      "learnCount": 1,
       "retired": false,
       "notes": ""
     },
@@ -900,7 +900,7 @@
         "chance"
       ],
       "register": "neutral",
-      "learnCount": 0,
+      "learnCount": 1,
       "retired": false,
       "notes": "User note: Possibility = it could happen, maybe yes maybe no; Probability = it's likely, more than 50/50, we lean toward yes."
     },
@@ -1292,7 +1292,7 @@
         "hasty"
       ],
       "register": "neutral",
-      "learnCount": 0,
+      "learnCount": 1,
       "retired": false,
       "notes": "rash here is the adjective = hasty; unrelated to the skin-rash noun."
     },
@@ -1786,7 +1786,7 @@
         "stripped-down version"
       ],
       "register": "neutral",
-      "learnCount": 1,
+      "learnCount": 2,
       "retired": false,
       "notes": ""
     },
@@ -2571,7 +2571,7 @@
         "excessive"
       ],
       "register": "formal",
-      "learnCount": 1,
+      "learnCount": 2,
       "retired": false,
       "notes": ""
     },
@@ -2751,7 +2751,7 @@
         "pretentious"
       ],
       "register": "neutral",
-      "learnCount": 0,
+      "learnCount": 1,
       "retired": false,
       "notes": ""
     },
@@ -2994,7 +2994,7 @@
         "salvage the situation"
       ],
       "register": "neutral",
-      "learnCount": 0,
+      "learnCount": 1,
       "retired": false,
       "notes": ""
     },
@@ -3063,7 +3063,7 @@
         "call shotgun"
       ],
       "register": "casual",
-      "learnCount": 3,
+      "learnCount": 4,
       "retired": false,
       "notes": "User note: the front passenger seat of a car; also the phrase \"call shotgun\"."
     },
@@ -3159,7 +3159,7 @@
         "sex"
       ],
       "register": "slang",
-      "learnCount": 0,
+      "learnCount": 1,
       "retired": false,
       "notes": "User note: slang for sex."
     },
@@ -3363,7 +3363,7 @@
         "self-restraint"
       ],
       "register": "neutral",
-      "learnCount": 0,
+      "learnCount": 1,
       "retired": false,
       "notes": "User note: a mental/psychological restraint that stops you expressing thoughts, emotions, or desires freely."
     },
