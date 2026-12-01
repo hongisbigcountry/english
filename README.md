@@ -2,7 +2,7 @@
 
 Vocabulary + speaking drills built around one **notation engine** (pausing · word stress · focus words).
 
-- **Site:** https://hongisbigcountry.github.io/english/ — **Today** (the day's 10 words) · **Flashcards** · **Browse** · **Sync**
+- **Site:** https://hongisbigcountry.github.io/english/ — **Today** (the day's 10 words) · **Flashcards** · **Pitches** · **Browse** · **Sync**
 - **Daily push:** 8:00am Pacific, ntfy notification with 10 words; tap it to open Today. No model runs in the daily loop.
 
 ## Layout
@@ -10,6 +10,7 @@ Vocabulary + speaking drills built around one **notation engine** (pausing · wo
 ```
 data/vocab.json            ★ Source of truth: vocab entries (schema in playbooks/add-vocab.md)
 data/today.json            Today's pick (written by the daily job)
+data/pitches/              Pitch scripts (<slug>.json) + index.json list
 scripts/pick_daily.py      Daily pick: 1 highest-learnCount word + 9 random, bumps counts
 .github/workflows/         daily-vocab.yml — cron + ntfy push (secret: NTFY_TOPIC)
 site/index.html            GitHub Pages practice site (plain HTML/JS, loads data/*.json)
@@ -30,6 +31,7 @@ playbooks/                 How each skill runs (Claude follows these)
 | Say this | What happens |
 |---|---|
 | **"add vocab"** + list | Full entries (pronunciation, forms, 2 notated examples…) added to `vocab.json`, committed + pushed |
+| **"new pitch:"** + notes | Pitch anchors (hook, points, close, key phrases) saved to `data/pitches/`, shown in the Pitches tab |
 | **"retire X"** / **"keep X"** | Answer a milestone (5 → 10 → 15 → 20) from the push; committed + pushed |
 | **"review vocab"** | Words to re-practice in chat — highest learn-count word + random others |
 | **"rhythm read"** + article | Article marked with pauses/stress/focus to read aloud |
@@ -39,4 +41,4 @@ playbooks/                 How each skill runs (Claude follows these)
 
 ## Progress
 - `learnCount` goes up by 1 for each word **when the daily push is sent**.
-- Flashcard progress is saved in the browser; to fold it back, copy it from the **Sync** tab and say *"sync my vocab progress: &lt;paste&gt;"*.
+- Flashcard progress is saved in the browser; to fold it back, copy it from the **Sync** tab and say *"sync my vocab progress: &lt;paste&gt;"* (includes pitch practice counts).
