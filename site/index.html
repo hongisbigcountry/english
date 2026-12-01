@@ -179,7 +179,7 @@ function renderStats(){
 async function renderToday(){
   const info = document.getElementById("todayInfo");
   const qs = new URLSearchParams(location.search).get("ids");
-  let today = {ids: qs?qs.split(",").filter(Boolean):[], milestones:[]};
+  let today = {ids: qs?qs.split(",").filter(Boolean):[], retired:[]};
   try{
     const t = await (await fetch("../data/today.json?"+Date.now(), {cache:"no-store"})).json();
     if(!qs || t.ids.join()===today.ids.join()) today = t;
@@ -188,7 +188,7 @@ async function renderToday(){
   const list = today.ids.map(id=>byId[id]).filter(Boolean);
   if(!list.length){ info.textContent = "No words picked yet — the first push arrives at 8:00am Pacific."; return; }
   info.textContent = `${today.date?today.date+" · ":""}${list.length} words to use today`;
-  const ms = (today.milestones||[]).map(m=>`<div class="milestone">🎯 <b>${esc(byId[m.id]?.term||m.id)}</b> hit <b>${m.count}</b> — retire or keep? (tell Claude "retire X" / "keep X")</div>`).join("");
+  const ms = (today.retired||[]).length ? `<div class="milestone">✅ Retired today (hit 7 reps): <b>${today.retired.map(id=>esc(byId[id]?.term||id)).join(", ")}</b> — this is their last push.</div>` : "";
   document.getElementById("todayArea").innerHTML = ms + list.map(e=>`<div class="card">${headline(e)}${details(e)}</div>`).join("");
 }
 

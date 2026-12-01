@@ -3,6 +3,7 @@
 
 Stdlib only. Run by .github/workflows/daily-vocab.yml (which handles commit/push and ntfy).
 Selection = 1 highest-learnCount non-retired word (random tie-break) + 9 random others.
+A word is auto-retired once its learnCount reaches RETIRE_AT (7).
 
 Exit code 0 with "SKIP" on stdout's first line when nothing should be sent (not 8am LA / already sent).
 Env:
@@ -22,7 +23,7 @@ VOCAB = ROOT / "data" / "vocab.json"
 TODAY = ROOT / "data" / "today.json"
 TZ = ZoneInfo("America/Los_Angeles")
 N = 10
-MILESTONES = (5, 10, 15, 20)
+RETIRE_AT = 7
 
 
 def should_run(schedule: str, now_utc: datetime) -> bool:
@@ -35,7 +36,7 @@ def should_run(schedule: str, now_utc: datetime) -> bool:
 
 
 def pick(entries: list, n: int) -> list:
-    pool = [e for e in entries if not e.get("retired")]
+    pool = [e for e in entries if not e.get("retired") and e["learnCount"] < RETIRE_AT]
     if not pool:
         return []
     top = max(e["learnCount"] for e in pool)
@@ -62,21 +63,22 @@ def main() -> None:
 
     data = json.loads(VOCAB.read_text())
     chosen = pick(data["entries"], N)
-    milestones = []
+    retired = []
     for e in chosen:
         e["learnCount"] += 1
-        if e["learnCount"] in MILESTONES:
-            milestones.append({"id": e["id"], "count": e["learnCount"]})
+        if e["learnCount"] >= RETIRE_AT:
+            e["retired"] = True
+            retired.append(e["id"])
     data["updated"] = date
 
     VOCAB.write_text(json.dumps(data, indent=2, ensure_ascii=False) + "\n")
-    TODAY.write_text(json.dumps({"date": date, "ids": [e["id"] for e in chosen], "milestones": milestones},
+    TODAY.write_text(json.dumps({"date": date, "ids": [e["id"] for e in chosen], "retired": retired},
                                 indent=2, ensure_ascii=False) + "\n")
 
     by_id = {e["id"]: e for e in chosen}
     lines = [caps(e) for e in chosen]
-    for m in milestones:
-        lines.append(f"🎯 hit {m['count']}: {by_id[m['id']]['term']} — retire or keep?")
+    if retired:
+        lines.append("✅ retired (hit 7): " + ", ".join(by_id[i]["term"] for i in retired))
     print("SEND")
     print(",".join(e["id"] for e in chosen))
     print("\n".join(lines))

@@ -32,7 +32,7 @@ playbooks/                 How each skill runs (Claude follows these)
 |---|---|
 | **"add vocab"** + list | Full entries (pronunciation, forms, 2 notated examples…) added to `vocab.json`, committed + pushed |
 | **"new pitch:"** + notes | Claude organizes your notes into a script in `data/pitches/` (or write it yourself in the Pitches tab) |
-| **"retire X"** / **"keep X"** | Answer a milestone (5 → 10 → 15 → 20) from the push; committed + pushed |
+| **"retire X"** / **"unretire X"** | Retire a word early, or bring one back; committed + pushed |
 | **"review vocab"** | Words to re-practice in chat — highest learn-count word + random others |
 | **"rhythm read"** + article | Article marked with pauses/stress/focus to read aloud |
 | **"rhythm build"** / "stress quiz" | You mark plain sentences; Claude course-corrects |
@@ -40,5 +40,5 @@ playbooks/                 How each skill runs (Claude follows these)
 | **"log feedback"** + note | Saves a tagged note to `feedback.json` |
 
 ## Progress
-- `learnCount` goes up by 1 for each word **when the daily push is sent**.
+- `learnCount` goes up by 1 for each word **when the daily push is sent**; at **7** the word is auto-retired and stops appearing.
 - **Pitches tab:** + New pitch → title, scratch (brain dump), script (what you'll say). Drafts auto-save on the device; **Save to GitHub** opens a pre-filled GitHub page — tap *Commit changes*. Needs you logged in to github.com.

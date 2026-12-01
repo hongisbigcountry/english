@@ -6,13 +6,13 @@
 
 **Default N:** 5 (Hong can ask for more/fewer).
 
-> **Daily push (automatic, no model):** every day at 8:00am Pacific, `.github/workflows/daily-vocab.yml` runs `scripts/pick_daily.py` — same rules with N=10 — bumps those counts, writes `data/today.json`, and sends an ntfy push linking to the site's **Today** tab. Milestones reached there show up in the push; Hong replies "retire X" / "keep X" → edit the entry, commit + push.
+> **Daily push (automatic, no model):** every day at 8:00am Pacific, `.github/workflows/daily-vocab.yml` runs `scripts/pick_daily.py` — same rules with N=10 — bumps those counts, writes `data/today.json`, and sends an ntfy push linking to the site's **Today** tab. Words that reach 7 are auto-retired and listed in the push.
 
 ## Selection logic (no dates — learn-count driven)
-1. **Read** `data/vocab.json`. Pool = entries where `retired: false`.
-2. **At least one** word = the current **highest `learnCount`** in the pool (ties → pick randomly among them). This keeps pushing the most-practiced word toward its next milestone.
+1. **Read** `data/vocab.json`. Pool = entries where `retired: false` (and `learnCount < 7`).
+2. **At least one** word = the current **highest `learnCount`** in the pool (ties → pick randomly among them). This keeps pushing the most-practiced word toward 7 (auto-retire).
 3. **The rest** (N−1) = **randomly** selected from the remaining pool.
-4. Milestones are **5 → 10 → 15 → 20**. When a word's count reaches one, ask Hong: **retire it** (`retired: true`) or **keep going** to the next milestone.
+4. **Auto-retire at 7:** when a word's count reaches 7, set `retired: true` (same rule as the daily push). Hong can retire earlier or un-retire on request.
 
 ## Session flow
 Default is **present directly — do NOT quiz Hong.** For each selected word, immediately give:
@@ -20,7 +20,7 @@ Default is **present directly — do NOT quiz Hong.** For each selected word, im
 2. **Stress** (which syllable, per the rules).
 3. **Meaning(s)** and **forms**.
 4. Both **example sentences in notation** (render `/`, CAPS, **focus**) + the plain version. Invite him to read it aloud.
-5. Mark it practiced → **increment `learnCount` by 1**. If it hits a milestone (5/10/15/20), offer retire/continue.
+5. Mark it practiced → **increment `learnCount` by 1**; if it reaches 7, retire it and tell Hong.
 6. After the set, **save `data/vocab.json`** (update counts + `updated`), then commit + push.
 
 > Only quiz him first if he explicitly asks to be tested (e.g. "quiz me"). Otherwise just present the info — that's what "review" means here.
