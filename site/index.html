@@ -85,7 +85,6 @@
   <div class="tab active" data-tab="today">Today</div>
   <div class="tab" data-tab="pitches">Pitches</div>
   <div class="tab" data-tab="browse">Browse</div>
-  <div class="tab" data-tab="export">Sync</div>
 </div>
 
 <main>
@@ -116,38 +115,12 @@
     <div id="listArea"></div>
   </section>
 
-  <section id="tab-export" class="hidden">
-    <p class="muted" style="font-size:13.5px">Progress from this site (Browse rep/retire buttons, pitch practice counts) is saved in this browser only. To fold it into <code>vocab.json</code>, copy the text below and tell Claude: <i>"sync my vocab progress: &lt;paste&gt;"</i>.</p>
-    <div class="row">
-      <button class="primary" id="copyProgress">Copy progress JSON</button>
-      <button id="resetProgress" class="warn">Reset browser progress</button>
-    </div>
-    <textarea id="exportBox" readonly></textarea>
-  </section>
 </main>
 
 <script>
-const LS_KEY = "engVocabProgress_v1";
 let VOCAB = {entries:[]};
 
-// ---- persistence (flashcard progress lives in this browser) ----
-function loadOverrides(){ try{return JSON.parse(localStorage.getItem(LS_KEY))||{};}catch(e){return {};} }
-function saveOverrides(o){ try{localStorage.setItem(LS_KEY, JSON.stringify(o));}catch(e){} }
-let overrides = loadOverrides();
-
-function entries(){
-  return VOCAB.entries.map(e=>{
-    const o = overrides[e.id]||{};
-    return {...e,
-      learnCount: (o.learnCount!=null?o.learnCount:e.learnCount)||0,
-      retired: (o.retired!=null?o.retired:e.retired)||false};
-  });
-}
-function setEntry(id, patch){
-  overrides[id] = Object.assign({}, overrides[id], patch);
-  saveOverrides(overrides);
-  renderStats();
-}
+function entries(){ return VOCAB.entries; }
 
 // ---- rendering ----
 function esc(s){return String(s??"").replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");}
@@ -240,27 +213,18 @@ function renderList(){
       </div>
       <div class="list-body">
         ${headline(e)}${details(e)}
-        <div class="row" style="margin-top:10px">
-          <button onclick="bump('${e.id}',1)">+1 rep</button>
-          <button onclick="bump('${e.id}',-1)">−1</button>
-          <button onclick="toggleRetire('${e.id}')">${e.retired?'Un-retire':'Retire'}</button>
-        </div>
       </div>
     </div>`).join("") || "<p class='muted'>No matches.</p>";
   area.querySelectorAll(".list-head").forEach(h=>h.addEventListener("click",()=>h.parentElement.classList.toggle("open")));
 }
-function bump(id,d){ const cur=entries().find(x=>x.id===id); setEntry(id,{learnCount:Math.max(0,cur.learnCount+d)}); renderList(); }
-function toggleRetire(id){ const cur=entries().find(x=>x.id===id); setEntry(id,{retired:!cur.retired}); renderList(); }
 
-// ---- pitches: { title, scratch, script, practiceCount, created } in data/pitches/<slug>.json ----
+// ---- pitches: { title, scratch, script, created } in data/pitches/<slug>.json ----
 // Listed via the GitHub API; saved by opening GitHub's new/edit file page (you tap Commit).
 const REPO = "hongisbigcountry/english";
-const PITCH_KEY = "engPitchProgress_v1", DRAFT_KEY = "engPitchDraft_";
-let PITCHES = null, pitchProgress = {}, timer = {start:0, acc:0, id:null};
-try{ pitchProgress = JSON.parse(localStorage.getItem(PITCH_KEY))||{}; }catch(e){}
+const DRAFT_KEY = "engPitchDraft_";
+let PITCHES = null, timer = {start:0, acc:0, id:null};
 function lsGet(k){ try{ return JSON.parse(localStorage.getItem(k)); }catch(e){ return null; } }
 function lsSet(k,v){ try{ v==null ? localStorage.removeItem(k) : localStorage.setItem(k, JSON.stringify(v)); }catch(e){} }
-function pitchCount(p){ return pitchProgress[p.slug]!=null ? pitchProgress[p.slug] : (p.practiceCount||0); }
 function slugify(s){ return s.toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"").slice(0,60) || "pitch"; }
 
 async function loadPitches(force){
@@ -284,7 +248,7 @@ async function renderPitchList(force){
     ${draft?`<div class="list-item" style="cursor:pointer" onclick="editPitch()"><div class="list-head"><span class="list-term">${esc(draft.title||"Untitled")}</span><span class="pill">unsaved draft</span></div></div>`:""}
     ${ps.map(p=>`
     <div class="list-item" style="cursor:pointer" onclick="renderPitch('${p.slug}')">
-      <div class="list-head"><span class="list-term">${esc(p.title)}</span><span class="count">${pitchCount(p)}× practiced</span></div>
+      <div class="list-head"><span class="list-term">${esc(p.title)}</span></div>
       <div class="count">${esc(p.created||"")}${lsGet(DRAFT_KEY+p.slug)?" · unsaved edits":""}</div>
     </div>`).join("") || (draft?"":`<p class="muted">No pitches yet. Tap <b>+ New pitch</b>.</p>`)}
     <p class="count">Just committed one? It can take a minute or two to show up — tap Refresh.</p>`;
@@ -300,14 +264,13 @@ function renderPitch(slug){
   const p = PITCHES.find(x=>x.slug===slug);
   timer = {start:0, acc:0, id:null};
   document.getElementById("pitchArea").innerHTML = `
-    <div class="row"><button onclick="renderPitchList()">← All pitches</button><button onclick="editPitch('${slug}')">✏️ Edit</button><span class="count" id="pcount">${pitchCount(p)}× practiced</span></div>
+    <div class="row"><button onclick="renderPitchList()">← All pitches</button><button onclick="editPitch('${slug}')">✏️ Edit</button></div>
     <div class="timer"><b id="clock">0:00</b>
       <button id="tbtn" onclick="toggleTimer()">Start</button><button onclick="resetTimer()">Reset</button></div>
     <div class="card pitch-view">
       <h2>${esc(p.title)}</h2>
       <div class="sec">${p.script?renderScript(p.script):`<p class="muted">No script yet — tap Edit to organize your scratch notes.</p>`}</div>
       ${p.scratch?`<details class="sec"><summary class="muted" style="font-size:14px">Scratch notes</summary><div style="white-space:pre-wrap;font-size:15px;margin-top:6px">${esc(p.scratch)}</div></details>`:""}
-      <div class="row" style="margin:18px 0 0"><button class="good" onclick="pitchPracticed('${slug}')">Practiced ✓</button></div>
     </div>`;
 }
 function editPitch(slug){
@@ -338,7 +301,7 @@ function savePitch(slug){
   const s = slug || slugify(title);
   if(!slug && (PITCHES||[]).some(x=>x.slug===s)){ alert("A pitch with this title already exists — pick another title."); return; }
   const body = JSON.stringify({title, scratch:document.getElementById("pScratch").value, script:document.getElementById("pScript").value,
-    practiceCount: old ? pitchCount(old) : 0, created: old?.created || new Date().toLocaleDateString("en-CA")}, null, 2) + "\n";
+    created: old?.created || new Date().toLocaleDateString("en-CA")}, null, 2) + "\n";
   const path = `data/pitches/${s}.json`;
   let url = `https://github.com/${REPO}/new/main?filename=${encodeURIComponent(path)}&value=${encodeURIComponent(body)}`;
   if(slug || url.length > 7000){
@@ -364,34 +327,16 @@ function toggleTimer(){
 }
 function stopTimer(){ if(timer.id) clearInterval(timer.id); timer = {start:0, acc:0, id:null}; }
 function resetTimer(){ stopTimer(); tick(); document.getElementById("tbtn").textContent="Start"; }
-function pitchPracticed(slug){
-  const p = PITCHES.find(x=>x.slug===slug);
-  pitchProgress[slug] = pitchCount(p)+1;
-  lsSet(PITCH_KEY, pitchProgress);
-  document.getElementById("pcount").textContent = `${pitchProgress[slug]}× practiced ✓`;
-}
-
-// ---- export ----
-function refreshExport(){
-  const prog = entries().map(e=>({id:e.id, learnCount:e.learnCount, retired:e.retired}));
-  document.getElementById("exportBox").value = JSON.stringify({progressUpdatedAt:new Date().toISOString(), progress:prog, pitches:pitchProgress}, null, 2);
-}
 
 // ---- tabs & init ----
 document.querySelectorAll(".tab").forEach(t=>t.addEventListener("click",()=>{
   document.querySelectorAll(".tab").forEach(x=>x.classList.toggle("active", x===t));
-  ["today","pitches","browse","export"].forEach(n=>document.getElementById("tab-"+n).classList.toggle("hidden", n!==t.dataset.tab));
+  ["today","pitches","browse"].forEach(n=>document.getElementById("tab-"+n).classList.toggle("hidden", n!==t.dataset.tab));
   if(t.dataset.tab!=="pitches") stopTimer();
   if(t.dataset.tab==="pitches") renderPitchList();
   if(t.dataset.tab==="browse") renderList();
-  if(t.dataset.tab==="export") refreshExport();
 }));
 ["search","filterType","sortBy","showRetired"].forEach(id=>document.getElementById(id).addEventListener("input", renderList));
-document.getElementById("copyProgress").addEventListener("click", ()=>{
-  refreshExport(); const t=document.getElementById("exportBox");
-  (navigator.clipboard?navigator.clipboard.writeText(t.value):Promise.reject()).catch(()=>{t.select();document.execCommand("copy");});
-});
-document.getElementById("resetProgress").addEventListener("click", ()=>{ if(confirm("Clear practice progress stored in this browser? (vocab.json is not affected)")){ overrides={}; saveOverrides(overrides); renderStats(); refreshExport(); } });
 
 (async function init(){
   try{

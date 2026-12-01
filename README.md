@@ -2,7 +2,7 @@
 
 Vocabulary + speaking drills built around one **notation engine** (pausing · word stress · focus words).
 
-- **Site:** https://hongisbigcountry.github.io/english/ — **Today** (the day's 10 words) · **Pitches** · **Browse** · **Sync**
+- **Site:** https://hongisbigcountry.github.io/english/ — **Today** (the day's 10 words) · **Pitches** · **Browse**
 - **Daily push:** 8:00am Pacific, ntfy notification with 10 words; tap it to open Today. No model runs in the daily loop.
 
 ## Layout
@@ -42,4 +42,3 @@ playbooks/                 How each skill runs (Claude follows these)
 ## Progress
 - `learnCount` goes up by 1 for each word **when the daily push is sent**.
 - **Pitches tab:** + New pitch → title, scratch (brain dump), script (what you'll say). Drafts auto-save on the device; **Save to GitHub** opens a pre-filled GitHub page — tap *Commit changes*. Needs you logged in to github.com.
-- Browse rep/retire buttons and pitch practice counts are saved in the browser; to fold them back, copy from the **Sync** tab and say *"sync my vocab progress: &lt;paste&gt;"*.
