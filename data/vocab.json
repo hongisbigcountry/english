@@ -3476,6 +3476,3411 @@
       "learnCount": 2,
       "retired": false,
       "notes": "From reviewing \"extortion\" — racket = an illegal/dishonest money-making scheme."
+    },
+    {
+      "id": "susceptible",
+      "term": "susceptible",
+      "type": "adjective",
+      "meanings": [
+        "Easily affected, influenced, or harmed by something (\"susceptible to colds,\" \"susceptible to flattery\").",
+        "(Formal) capable of or open to something — e.g. \"a statement susceptible of two interpretations.\""
+      ],
+      "forms": [
+        "susCEPtible (adj.)",
+        "more susCEPtible / most susCEPtible",
+        "susceptiBILity (n.)"
+      ],
+      "pronunciation": {
+        "ipa": "/səˈsɛptəbəl/",
+        "respell": "suh-SEP-tuh-bul",
+        "caps": "susCEPtible"
+      },
+      "examples": [
+        {
+          "plain": "Kids are way more susceptible to colds in the winter.",
+          "notation": "KIDS are WAY more **susCEPtible** / to COLDS in the **WINter**."
+        },
+        {
+          "plain": "Honestly, I'm pretty susceptible to peer pressure.",
+          "notation": "**HONestly**, / I'm PRETty **susCEPtible** / to PEER **PRESsure**."
+        }
+      ],
+      "related": [
+        "vulnerable",
+        "prone to"
+      ],
+      "register": "neutral",
+      "learnCount": 0,
+      "retired": false,
+      "notes": ""
+    },
+    {
+      "id": "cold-feet",
+      "term": "cold feet",
+      "type": "idiom",
+      "meanings": [
+        "Sudden nervousness or loss of confidence that makes someone hesitate or back out of something they planned or agreed to do (usually \"get cold feet\"), classically right before a wedding."
+      ],
+      "forms": [
+        "get COLD FEET",
+        "got COLD FEET",
+        "GETting COLD FEET"
+      ],
+      "pronunciation": {
+        "ipa": "/ˌkoʊld ˈfit/",
+        "respell": "kohld FEET",
+        "caps": "cold feet"
+      },
+      "examples": [
+        {
+          "plain": "He got cold feet the night before the wedding.",
+          "notation": "He GOT cold **FEET** / the NIGHT beFORE the **WEDding**."
+        },
+        {
+          "plain": "I was going to ask for a raise, but I got cold feet.",
+          "notation": "I was GOing to ASK for a **RAISE**, / but I GOT cold **FEET**."
+        }
+      ],
+      "related": [
+        "chicken out",
+        "have second thoughts"
+      ],
+      "register": "casual",
+      "learnCount": 0,
+      "retired": false,
+      "notes": ""
+    },
+    {
+      "id": "punctuated",
+      "term": "punctuated",
+      "type": "adjective",
+      "meanings": [
+        "Interrupted at intervals by something (\"a speech punctuated by applause\").",
+        "Emphasized or accented with a gesture, sound, etc. (\"she punctuated her point by slamming the table\").",
+        "Literally: marked with punctuation (periods, commas, etc.). Past participle of \"punctuate.\""
+      ],
+      "forms": [
+        "PUNCtuate (v.)",
+        "PUNCtuates",
+        "PUNCtuated",
+        "PUNCtuating",
+        "punctuAtion (n.)"
+      ],
+      "pronunciation": {
+        "ipa": "/ˈpʌŋktʃuˌeɪtɪd/",
+        "respell": "PUNK-choo-ay-tid",
+        "caps": "PUNCtuated"
+      },
+      "examples": [
+        {
+          "plain": "The whole meeting was punctuated by awkward silences.",
+          "notation": "The WHOLE **MEETing** / was PUNCtuated by AWKward **SIlences**."
+        },
+        {
+          "plain": "She punctuated every sentence with a little laugh.",
+          "notation": "She PUNCtuated EVery **SENtence** / with a LITtle **LAUGH**."
+        }
+      ],
+      "related": [
+        "interrupted",
+        "punctuated by"
+      ],
+      "register": "neutral",
+      "learnCount": 0,
+      "retired": false,
+      "notes": ""
+    },
+    {
+      "id": "conceive",
+      "term": "conceive",
+      "type": "verb",
+      "meanings": [
+        "To form or think up an idea, plan, or concept (\"the project was conceived in 2019\").",
+        "To imagine or understand — often negative: \"I can't conceive of…\" = I can't even imagine.",
+        "To become pregnant / to create a child."
+      ],
+      "forms": [
+        "conCEIVE (v.)",
+        "conCEIVES",
+        "conCEIVED",
+        "conCEIVing",
+        "conCEPtion (n.)",
+        "CONcept (n.)",
+        "conCEIVable (adj.)"
+      ],
+      "pronunciation": {
+        "ipa": "/kənˈsiv/",
+        "respell": "kun-SEEV",
+        "caps": "conCEIVE"
+      },
+      "examples": [
+        {
+          "plain": "I honestly can't conceive of a world without smartphones.",
+          "notation": "I HONestly can't conCEIVE of a **WORLD** / withOUT **SMARTphones**."
+        },
+        {
+          "plain": "They'd been trying to conceive for almost two years.",
+          "notation": "They'd been TRYing to **conCEIVE** / for ALmost two **YEARS**."
+        }
+      ],
+      "related": [
+        "come up with",
+        "imagine"
+      ],
+      "register": "neutral",
+      "learnCount": 0,
+      "retired": false,
+      "notes": ""
+    },
+    {
+      "id": "dimwit",
+      "term": "dimwit",
+      "type": "noun",
+      "meanings": [
+        "A stupid or slow-witted person. Caution: an insult — mild and a bit old-fashioned/jokey, but still rude if said to someone's face."
+      ],
+      "forms": [
+        "DIMwit (n.)",
+        "DIMwits",
+        "dimWITted (adj.)"
+      ],
+      "pronunciation": {
+        "ipa": "/ˈdɪmˌwɪt/",
+        "respell": "DIM-wit",
+        "caps": "DIMwit"
+      },
+      "examples": [
+        {
+          "plain": "Some dimwit parked right across my driveway.",
+          "notation": "Some **DIMwit** / PARKED right aCROSS my **DRIVEway**."
+        },
+        {
+          "plain": "Don't call him a dimwit, he's just tired.",
+          "notation": "Don't CALL him a **DIMwit**, / he's just **TIRED**."
+        }
+      ],
+      "related": [
+        "idiot",
+        "nitwit"
+      ],
+      "register": "casual",
+      "learnCount": 0,
+      "retired": false,
+      "notes": ""
+    },
+    {
+      "id": "reciprocity",
+      "term": "reciprocity",
+      "type": "noun",
+      "meanings": [
+        "Mutual exchange — the practice of giving and getting back in roughly equal measure (favors, effort, respect).",
+        "(Formal/legal) an arrangement where two countries or organizations grant each other the same rights or privileges (e.g. recognizing each other's licenses)."
+      ],
+      "forms": [
+        "reciPROCity (n.)",
+        "reCIProcal (adj.)",
+        "reCIProcate (v.)",
+        "reCIProcates",
+        "reCIProcated",
+        "reCIProcating"
+      ],
+      "pronunciation": {
+        "ipa": "/ˌrɛsəˈprɑsəti/",
+        "respell": "ress-uh-PRAH-suh-tee",
+        "caps": "reciPROCity"
+      },
+      "examples": [
+        {
+          "plain": "Friendships only work if there's some reciprocity.",
+          "notation": "FRIENDships ONly **WORK** / if there's some **reciPROCity**."
+        },
+        {
+          "plain": "The two countries have a reciprocity agreement for driver's licenses.",
+          "notation": "The TWO **COUNtries** / have a reciPROCity **aGREEment** / for DRIVer's **LIcenses**."
+        }
+      ],
+      "related": [
+        "give-and-take",
+        "mutual exchange"
+      ],
+      "register": "formal",
+      "learnCount": 0,
+      "retired": false,
+      "notes": ""
+    },
+    {
+      "id": "procreate",
+      "term": "procreate",
+      "type": "verb",
+      "meanings": [
+        "To produce offspring; to reproduce (biological/formal word — said of people it often sounds clinical or jokey)."
+      ],
+      "forms": [
+        "PROcreate (v.)",
+        "PROcreates",
+        "PROcreated",
+        "PROcreating",
+        "procreAtion (n.)"
+      ],
+      "pronunciation": {
+        "ipa": "/ˈproʊkriˌeɪt/",
+        "respell": "PROH-kree-ayt",
+        "caps": "PROcreate"
+      },
+      "examples": [
+        {
+          "plain": "Biologically, we're wired to survive and procreate.",
+          "notation": "**bioLOGically**, / we're WIRED to surVIVE and **PROcreate**."
+        },
+        {
+          "plain": "My grandma keeps asking when we're going to procreate.",
+          "notation": "My GRANDma keeps **ASKing** / when we're GOing to **PROcreate**."
+        }
+      ],
+      "related": [
+        "reproduce",
+        "have kids"
+      ],
+      "register": "formal",
+      "learnCount": 0,
+      "retired": false,
+      "notes": ""
+    },
+    {
+      "id": "striving",
+      "term": "striving",
+      "type": "verb",
+      "meanings": [
+        "Making a great, sustained effort to achieve or obtain something (present participle of \"strive\": \"striving for excellence\").",
+        "As a noun (\"striving,\" \"strivings\"): the act of working hard toward a goal, often with a sense of restless ambition."
+      ],
+      "forms": [
+        "strive (v.)",
+        "strives",
+        "strove / STRIVED",
+        "STRIVen",
+        "STRIVing",
+        "STRIVings (n.)"
+      ],
+      "pronunciation": {
+        "ipa": "/ˈstraɪvɪŋ/",
+        "respell": "STRY-ving",
+        "caps": "STRIVing"
+      },
+      "examples": [
+        {
+          "plain": "She's always striving to be better than she was yesterday.",
+          "notation": "She's ALways **STRIVing** / to be BETter than she was **YESterday**."
+        },
+        {
+          "plain": "All that striving for perfection is just burning you out.",
+          "notation": "ALL that STRIVing for **perFECtion** / is just BURNing you **OUT**."
+        }
+      ],
+      "related": [
+        "strive for",
+        "push for"
+      ],
+      "register": "neutral",
+      "learnCount": 0,
+      "retired": false,
+      "notes": ""
+    },
+    {
+      "id": "stomp",
+      "term": "stomp",
+      "type": "verb",
+      "meanings": [
+        "To walk or step heavily and noisily, often out of anger (\"stomp off,\" \"stomp out of the room\").",
+        "To stamp on something forcefully (\"stomp on a bug\"; \"stomp out a fire\").",
+        "(Slang) to beat an opponent decisively (\"we got stomped\")."
+      ],
+      "forms": [
+        "stomp (v.)",
+        "stomps",
+        "stomped",
+        "STOMPing",
+        "STOMPing ground (n.)"
+      ],
+      "pronunciation": {
+        "ipa": "/stɑmp/",
+        "respell": "STAHMP",
+        "caps": "stomp"
+      },
+      "examples": [
+        {
+          "plain": "He stomped out of the room after the argument.",
+          "notation": "He STOMPED out of the **ROOM** / after the **ARgument**."
+        },
+        {
+          "plain": "Our team got absolutely stomped in the finals.",
+          "notation": "Our TEAM got ABsolutely **STOMPED** / in the **FInals**."
+        }
+      ],
+      "related": [
+        "stamp",
+        "storm off"
+      ],
+      "register": "casual",
+      "learnCount": 0,
+      "retired": false,
+      "notes": ""
+    },
+    {
+      "id": "honeypot",
+      "term": "honeypot",
+      "type": "noun",
+      "meanings": [
+        "Something that attracts lots of people (or money, or attention), like bees to honey (\"a tourist honeypot\").",
+        "(Cybersecurity) a decoy system set up to lure and study or trap attackers.",
+        "(Espionage) a seduction trap used to compromise a target (also \"honey trap\").",
+        "Literally: a pot of honey."
+      ],
+      "forms": [
+        "HONeypot (n.)",
+        "HONeypots",
+        "HONey trap (n.)"
+      ],
+      "pronunciation": {
+        "ipa": "/ˈhʌniˌpɑt/",
+        "respell": "HUH-nee-paht",
+        "caps": "HONeypot"
+      },
+      "examples": [
+        {
+          "plain": "That tourist area is a honeypot for pickpockets.",
+          "notation": "That TOURist **Area** / is a HONeypot for **PICKpockets**."
+        },
+        {
+          "plain": "The security team set up a honeypot to catch the hackers.",
+          "notation": "The seCURity **TEAM** / set up a **HONeypot** / to CATCH the **HACKers**."
+        }
+      ],
+      "related": [
+        "magnet",
+        "honey trap"
+      ],
+      "register": "neutral",
+      "learnCount": 0,
+      "retired": false,
+      "notes": ""
+    },
+    {
+      "id": "wimp",
+      "term": "wimp",
+      "type": "noun",
+      "meanings": [
+        "A weak, timid, or cowardly person. Caution: teasing/insulting — fine jokingly among friends, rude otherwise.",
+        "\"Wimp out\" (phrasal verb): to back out of something because you're scared or lack nerve."
+      ],
+      "forms": [
+        "wimp (n.)",
+        "wimps",
+        "WIMPy (adj.)",
+        "WIMPier / WIMPiest",
+        "wimp out (v.)",
+        "wimped out"
+      ],
+      "pronunciation": {
+        "ipa": "/wɪmp/",
+        "respell": "WIMP",
+        "caps": "wimp"
+      },
+      "examples": [
+        {
+          "plain": "Don't be such a wimp, the water's not that cold.",
+          "notation": "Don't BE such a **WIMP**, / the WAter's not THAT **COLD**."
+        },
+        {
+          "plain": "I was going to try the spicy challenge, but I wimped out.",
+          "notation": "I was GOing to TRY the SPIcy **CHALlenge**, / but I **WIMPED** out."
+        }
+      ],
+      "related": [
+        "chicken",
+        "wuss"
+      ],
+      "register": "casual",
+      "learnCount": 0,
+      "retired": false,
+      "notes": ""
+    },
+    {
+      "id": "compulsion",
+      "term": "compulsion",
+      "type": "noun",
+      "meanings": [
+        "A strong, often irresistible urge to do something, sometimes irrational or against your better judgment (\"a compulsion to check my phone\").",
+        "Being forced or obliged to do something (\"under no compulsion to sign\")."
+      ],
+      "forms": [
+        "comPULsion (n.)",
+        "comPULsions",
+        "comPULsive (adj.)",
+        "comPULsively (adv.)",
+        "comPEL (v.)"
+      ],
+      "pronunciation": {
+        "ipa": "/kəmˈpʌlʃən/",
+        "respell": "kum-PUL-shun",
+        "caps": "comPULsion"
+      },
+      "examples": [
+        {
+          "plain": "I have this weird compulsion to check my phone every five minutes.",
+          "notation": "I HAVE this WEIRD **comPULsion** / to CHECK my **PHONE** / EVery five **MINutes**."
+        },
+        {
+          "plain": "You're under no compulsion to stay if you don't want to.",
+          "notation": "You're UNder no **comPULsion** / to STAY if you don't **WANT** to."
+        }
+      ],
+      "related": [
+        "urge",
+        "obligation"
+      ],
+      "register": "neutral",
+      "learnCount": 0,
+      "retired": false,
+      "notes": ""
+    },
+    {
+      "id": "elicit",
+      "term": "elicit",
+      "type": "verb",
+      "meanings": [
+        "To draw out or bring out a response, reaction, answer, or information from someone (\"elicit a laugh,\" \"elicit a confession\").",
+        "Don't confuse with \"illicit\" (= illegal) — they sound almost the same."
+      ],
+      "forms": [
+        "eLICit (v.)",
+        "eLICits",
+        "eLICited",
+        "eLICiting",
+        "eliciTAtion (n.)"
+      ],
+      "pronunciation": {
+        "ipa": "/ɪˈlɪsɪt/",
+        "respell": "ih-LISS-it",
+        "caps": "eLICit"
+      },
+      "examples": [
+        {
+          "plain": "My joke didn't elicit a single laugh.",
+          "notation": "My JOKE didn't **eLICit** / a SINgle **LAUGH**."
+        },
+        {
+          "plain": "The interviewer was really good at eliciting honest answers.",
+          "notation": "The INterviewer was REALly **GOOD** / at eLICiting HONest **ANswers**."
+        }
+      ],
+      "related": [
+        "draw out",
+        "provoke"
+      ],
+      "register": "formal",
+      "learnCount": 0,
+      "retired": false,
+      "notes": ""
+    },
+    {
+      "id": "nihilism",
+      "term": "nihilism",
+      "type": "noun",
+      "meanings": [
+        "The belief that life has no inherent meaning, purpose, or value, and/or that moral principles are baseless.",
+        "Loosely: an attitude of total pessimism or \"nothing matters\" cynicism; (historically) a radical rejection of all authority and institutions."
+      ],
+      "forms": [
+        "NIhilism (n.)",
+        "NIhilist (n.)",
+        "NIhilists",
+        "nihiLIStic (adj.)"
+      ],
+      "pronunciation": {
+        "ipa": "/ˈnaɪəˌlɪzəm/",
+        "respell": "NY-uh-liz-um",
+        "caps": "NIhilism"
+      },
+      "examples": [
+        {
+          "plain": "He went through a phase of nihilism in college.",
+          "notation": "He went THROUGH a **PHASE** / of **NIhilism** / in **COLlege**."
+        },
+        {
+          "plain": "That show's humor is basically just cheerful nihilism.",
+          "notation": "That SHOW's **HUmor** / is BAsically just CHEERful **NIhilism**."
+        }
+      ],
+      "related": [
+        "cynicism",
+        "existentialism"
+      ],
+      "register": "formal",
+      "learnCount": 0,
+      "retired": false,
+      "notes": ""
+    },
+    {
+      "id": "disembodied",
+      "term": "disembodied",
+      "type": "adjective",
+      "meanings": [
+        "Existing or seeming to exist without a body (\"a disembodied spirit\").",
+        "Of a voice or sound: coming from someone you can't see, so it feels detached or eerie (\"a disembodied voice over the speaker\")."
+      ],
+      "forms": [
+        "disemBODied (adj.)",
+        "disemBODy (v.)",
+        "disemBODiment (n.)"
+      ],
+      "pronunciation": {
+        "ipa": "/ˌdɪsɪmˈbɑdid/",
+        "respell": "dis-im-BAH-deed",
+        "caps": "disemBODied"
+      },
+      "examples": [
+        {
+          "plain": "We heard a disembodied voice coming from the speaker.",
+          "notation": "We HEARD a disemBODied **VOICE** / COMing from the **SPEAKer**."
+        },
+        {
+          "plain": "On Zoom calls, I'm just a disembodied head on everyone's screen.",
+          "notation": "On ZOOM **CALLS**, / I'm just a disemBODied **HEAD** / on EVeryone's **SCREEN**."
+        }
+      ],
+      "related": [
+        "bodiless",
+        "ghostly"
+      ],
+      "register": "literary",
+      "learnCount": 0,
+      "retired": false,
+      "notes": ""
+    },
+    {
+      "id": "crookedly",
+      "term": "crookedly",
+      "type": "adverb",
+      "meanings": [
+        "In a way that is bent, twisted, or not straight/level (\"smiled crookedly,\" \"hanging crookedly\").",
+        "(Less common) dishonestly — from \"crooked\" meaning corrupt."
+      ],
+      "forms": [
+        "CROOKed (adj.)",
+        "CROOKedly (adv.)",
+        "CROOKedness (n.)",
+        "more CROOKedly"
+      ],
+      "pronunciation": {
+        "ipa": "/ˈkrʊkɪdli/",
+        "respell": "KROOK-id-lee",
+        "caps": "CROOKedly"
+      },
+      "examples": [
+        {
+          "plain": "He smiled crookedly, like he knew something I didn't.",
+          "notation": "He SMILED **CROOKedly**, / like he KNEW something I **DIDn't**."
+        },
+        {
+          "plain": "The picture frame was hanging crookedly on the wall.",
+          "notation": "The PICture **FRAME** / was HANGing **CROOKedly** / on the **WALL**."
+        }
+      ],
+      "related": [
+        "lopsidedly",
+        "askew"
+      ],
+      "register": "neutral",
+      "learnCount": 0,
+      "retired": false,
+      "notes": ""
+    },
+    {
+      "id": "garnish",
+      "term": "garnish",
+      "type": "verb",
+      "meanings": [
+        "To decorate or finish food with a small extra item (herbs, lemon, etc.); as a noun, the decoration itself.",
+        "(Legal) to take part of someone's wages or money directly to pay a debt (\"garnish wages\")."
+      ],
+      "forms": [
+        "GARnish (n./v.)",
+        "GARnishes",
+        "GARnished",
+        "GARnishing",
+        "GARnishment (n., legal)"
+      ],
+      "pronunciation": {
+        "ipa": "/ˈɡɑrnɪʃ/",
+        "respell": "GAR-nish",
+        "caps": "GARnish"
+      },
+      "examples": [
+        {
+          "plain": "Just garnish it with a little parsley before you serve it.",
+          "notation": "Just GARnish it with a LITtle **PARSley** / beFORE you **SERVE** it."
+        },
+        {
+          "plain": "They garnished his wages to pay off the debt.",
+          "notation": "They GARnished his **WAGes** / to PAY off the **DEBT**."
+        }
+      ],
+      "related": [
+        "decorate",
+        "garnish wages"
+      ],
+      "register": "neutral",
+      "learnCount": 0,
+      "retired": false,
+      "notes": ""
+    },
+    {
+      "id": "archetypical",
+      "term": "archetypical",
+      "type": "adjective",
+      "meanings": [
+        "Being a perfect, classic example of a type; representing the original pattern that others follow (\"the archetypical startup founder\"). Same as \"archetypal.\""
+      ],
+      "forms": [
+        "ARchetype (n.)",
+        "ARchetypes",
+        "archeTYPical / archeTYPal (adj.)",
+        "archeTYPically (adv.)"
+      ],
+      "pronunciation": {
+        "ipa": "/ˌɑrkəˈtɪpɪkəl/",
+        "respell": "ar-kuh-TIP-ih-kul",
+        "caps": "archeTYPical"
+      },
+      "examples": [
+        {
+          "plain": "He's the archetypical tech bro, hoodie and all.",
+          "notation": "He's the archeTYPical tech **BRO**, / HOOdie and **ALL**."
+        },
+        {
+          "plain": "It's an archetypical hero's journey story.",
+          "notation": "It's an **archeTYPical** / HEro's JOURney **STOry**."
+        }
+      ],
+      "related": [
+        "quintessential",
+        "classic"
+      ],
+      "register": "formal",
+      "learnCount": 0,
+      "retired": false,
+      "notes": ""
+    },
+    {
+      "id": "cortisol",
+      "term": "cortisol",
+      "type": "noun",
+      "meanings": [
+        "A steroid hormone made by the adrenal glands, released especially in response to stress; regulates metabolism, blood sugar, and the immune response. Casually used as shorthand for \"stress hormone.\""
+      ],
+      "forms": [
+        "CORtisol (n.)",
+        "CORtisol LEVels"
+      ],
+      "pronunciation": {
+        "ipa": "/ˈkɔrtəˌsɔl/",
+        "respell": "KOR-tuh-sawl",
+        "caps": "CORtisol"
+      },
+      "examples": [
+        {
+          "plain": "Lack of sleep really spikes your cortisol levels.",
+          "notation": "LACK of **SLEEP** / REALly SPIKES your CORtisol **LEVels**."
+        },
+        {
+          "plain": "My doctor said my cortisol was high because of stress.",
+          "notation": "My DOCtor said my **CORtisol** / was HIGH beCAUSE of **STRESS**."
+        }
+      ],
+      "related": [
+        "stress hormone",
+        "adrenaline"
+      ],
+      "register": "technical",
+      "learnCount": 0,
+      "retired": false,
+      "notes": ""
+    },
+    {
+      "id": "apparatus",
+      "term": "apparatus",
+      "type": "noun",
+      "meanings": [
+        "Equipment or a set of tools/machinery designed for a particular purpose (\"breathing apparatus,\" gym apparatus).",
+        "Figuratively: the organized structure or system behind something (\"the state apparatus,\" \"a party's political apparatus\")."
+      ],
+      "forms": [
+        "appaRAtus (n.)",
+        "appaRAtuses (pl.)"
+      ],
+      "pronunciation": {
+        "ipa": "/ˌæpəˈrætəs/",
+        "respell": "ap-uh-RAT-us",
+        "caps": "appaRAtus"
+      },
+      "examples": [
+        {
+          "plain": "The gym has all this weird apparatus I don't know how to use.",
+          "notation": "The GYM has ALL this weird **appaRAtus** / I don't KNOW how to **USE**."
+        },
+        {
+          "plain": "The party's whole political apparatus kicked into gear before the election.",
+          "notation": "The PARty's whole POLitical **appaRAtus** / KICKED into **GEAR** / beFORE the **eLECtion**."
+        }
+      ],
+      "related": [
+        "equipment",
+        "machinery"
+      ],
+      "register": "formal",
+      "learnCount": 0,
+      "retired": false,
+      "notes": ""
+    },
+    {
+      "id": "allude",
+      "term": "allude",
+      "type": "verb",
+      "meanings": [
+        "To refer to something indirectly or hint at it without saying it outright (\"allude to\")."
+      ],
+      "forms": [
+        "alLUDE (v.)",
+        "alLUDES",
+        "alLUDed",
+        "alLUDing",
+        "alLUsion (n.)"
+      ],
+      "pronunciation": {
+        "ipa": "/əˈlud/",
+        "respell": "uh-LOOD",
+        "caps": "alLUDE"
+      },
+      "examples": [
+        {
+          "plain": "She kind of alluded to some drama at work, but didn't say much.",
+          "notation": "She KIND of **alLUDed** / to some DRAma at **WORK**, / but DIDn't say **MUCH**."
+        },
+        {
+          "plain": "The title alludes to an old Bible story.",
+          "notation": "The TItle **alLUDES** / to an OLD BIble **STOry**."
+        }
+      ],
+      "related": [
+        "hint at",
+        "refer to"
+      ],
+      "register": "formal",
+      "learnCount": 0,
+      "retired": false,
+      "notes": ""
+    },
+    {
+      "id": "imbue",
+      "term": "imbue",
+      "type": "verb",
+      "meanings": [
+        "To fill or inspire someone/something with a feeling, quality, or idea (\"imbued with hope,\" \"imbue a team with confidence\").",
+        "(Literal, less common) to soak or saturate with color or moisture."
+      ],
+      "forms": [
+        "imBUE (v.)",
+        "imBUES",
+        "imBUED",
+        "imBUing"
+      ],
+      "pronunciation": {
+        "ipa": "/ɪmˈbju/",
+        "respell": "im-BYOO",
+        "caps": "imBUE"
+      },
+      "examples": [
+        {
+          "plain": "Her paintings are imbued with this sense of nostalgia.",
+          "notation": "Her PAINTings are **imBUED** / with this SENSE of **nosTALgia**."
+        },
+        {
+          "plain": "He's really good at imbuing his team with confidence.",
+          "notation": "He's REALly GOOD at **imBUing** / his TEAM with **CONfidence**."
+        }
+      ],
+      "related": [
+        "infuse",
+        "instill"
+      ],
+      "register": "formal",
+      "learnCount": 0,
+      "retired": false,
+      "notes": "Hong wrote: Imbuing"
+    },
+    {
+      "id": "multifaceted",
+      "term": "multifaceted",
+      "type": "adjective",
+      "meanings": [
+        "Having many different sides, aspects, or features; complex (\"a multifaceted problem\").",
+        "Of a person: having many talents or interests."
+      ],
+      "forms": [
+        "multiFACeted (adj.)",
+        "FACet (n.)",
+        "FACets"
+      ],
+      "pronunciation": {
+        "ipa": "/ˌmʌltiˈfæsətɪd/",
+        "respell": "mul-tee-FASS-uh-tid",
+        "caps": "multiFACeted"
+      },
+      "examples": [
+        {
+          "plain": "It's a multifaceted problem, there's no easy fix.",
+          "notation": "It's a multiFACeted **PROBlem**, / there's NO easy **FIX**."
+        },
+        {
+          "plain": "She's super multifaceted, she's a doctor and a musician.",
+          "notation": "She's SUper **multiFACeted**, / she's a **DOCtor** / and a **muSIcian**."
+        }
+      ],
+      "related": [
+        "complex",
+        "versatile"
+      ],
+      "register": "neutral",
+      "learnCount": 0,
+      "retired": false,
+      "notes": ""
+    },
+    {
+      "id": "depressants",
+      "term": "depressants",
+      "type": "noun",
+      "meanings": [
+        "Drugs or substances that slow down the central nervous system — reducing alertness, heart rate, and breathing (e.g. alcohol, sedatives, sleeping pills, opioids).",
+        "Casually called \"downers\"; the opposite of stimulants. (Singular \"depressant\" can also be an adjective: a depressant effect.)"
+      ],
+      "forms": [
+        "dePRESSant (n./adj.)",
+        "dePRESSants (pl.)"
+      ],
+      "pronunciation": {
+        "ipa": "/dɪˈprɛsənts/",
+        "respell": "dih-PRESS-unts",
+        "caps": "dePRESSants"
+      },
+      "examples": [
+        {
+          "plain": "Alcohol and sleeping pills are both depressants, so don't mix them.",
+          "notation": "ALcohol and SLEEPing **PILLS** / are BOTH **dePRESSants**, / so DON'T **MIX** them."
+        },
+        {
+          "plain": "My doctor told me to stay away from depressants while I'm on this medication.",
+          "notation": "My DOCtor **TOLD** me / to STAY aWAY from **dePRESSants** / while I'm on this **mediCAtion**."
+        }
+      ],
+      "related": [
+        "sedatives",
+        "downers"
+      ],
+      "register": "technical",
+      "learnCount": 0,
+      "retired": false,
+      "notes": ""
+    },
+    {
+      "id": "drift-off",
+      "term": "drift off",
+      "type": "phrasal verb",
+      "meanings": [
+        "To fall asleep gradually and gently, often without meaning to.",
+        "To lose focus — your attention or mind wanders away from what's happening.",
+        "(Literal) to float slowly away, carried by water or air."
+      ],
+      "forms": [
+        "drift OFF",
+        "drifts OFF",
+        "DRIFTed OFF",
+        "DRIFTing OFF"
+      ],
+      "pronunciation": {
+        "ipa": "/drɪft ˈɔf/",
+        "respell": "drift-AWF",
+        "caps": "drift OFF"
+      },
+      "examples": [
+        {
+          "plain": "I was watching a movie and just drifted off on the couch.",
+          "notation": "I was WATCHing a **MOVie** / and just DRIFTed **OFF** / on the **COUCH**."
+        },
+        {
+          "plain": "Sorry, I kind of drifted off there. What were you saying?",
+          "notation": "**SORry**, / I KIND of DRIFTed **OFF** there. / What were you **SAYing**?"
+        }
+      ],
+      "related": [
+        "nod off",
+        "doze off"
+      ],
+      "register": "casual",
+      "learnCount": 0,
+      "retired": false,
+      "notes": "Hong wrote 'Drift on'; confirmed he meant 'drift off'"
+    },
+    {
+      "id": "espouse",
+      "term": "espouse",
+      "type": "verb",
+      "meanings": [
+        "To adopt, support, or advocate a belief, cause, or way of life (e.g. \"espouse a philosophy\").",
+        "(Archaic) to marry or give in marriage."
+      ],
+      "forms": [
+        "esPOUSE",
+        "esPOUSes",
+        "esPOUSED",
+        "esPOUSing",
+        "esPOUSal (n.)"
+      ],
+      "pronunciation": {
+        "ipa": "/ɪˈspaʊz/",
+        "respell": "ih-SPOWZ",
+        "caps": "esPOUSE"
+      },
+      "examples": [
+        {
+          "plain": "He espouses all these progressive ideas, but he never actually acts on them.",
+          "notation": "He esPOUSes all these proGRESSive **iDEas**, / but he NEVer ACTually **ACTS** on them."
+        },
+        {
+          "plain": "The company publicly espouses sustainability, which is kind of ironic.",
+          "notation": "The COMpany PUBlicly esPOUSes **sustainaBILity**, / which is KIND of **iRONic**."
+        }
+      ],
+      "related": [
+        "advocate",
+        "champion"
+      ],
+      "register": "formal",
+      "learnCount": 0,
+      "retired": false,
+      "notes": ""
+    },
+    {
+      "id": "subservient",
+      "term": "subservient",
+      "type": "adjective",
+      "meanings": [
+        "Too willing to obey or please others; submissive in a way that puts yourself beneath them.",
+        "Less important than, or serving the needs of, something else (\"subservient to\")."
+      ],
+      "forms": [
+        "subSERvient (adj.)",
+        "subSERviently (adv.)",
+        "subSERvience (n.)"
+      ],
+      "pronunciation": {
+        "ipa": "/səbˈsɝviənt/",
+        "respell": "sub-SUR-vee-unt",
+        "caps": "subSERvient"
+      },
+      "examples": [
+        {
+          "plain": "I don't want a relationship where one person is totally subservient to the other.",
+          "notation": "I DON'T WANT a **reLAtionship** / where ONE PERson is TOtally **subSERvient** / to the **OTHer**."
+        },
+        {
+          "plain": "He's way too subservient around his boss; he agrees with literally everything.",
+          "notation": "He's WAY too **subSERvient** / aROUND his **BOSS**; / he aGREES with LITerally **EVerything**."
+        }
+      ],
+      "related": [
+        "submissive",
+        "servile"
+      ],
+      "register": "formal",
+      "learnCount": 0,
+      "retired": false,
+      "notes": ""
+    },
+    {
+      "id": "appalling",
+      "term": "appalling",
+      "type": "adjective",
+      "meanings": [
+        "Shocking and horrifying; causing disgust or moral outrage.",
+        "(Informal) extremely bad or poor in quality (\"appalling service\")."
+      ],
+      "forms": [
+        "apPALLing (adj.)",
+        "apPALLingly (adv.)",
+        "apPALL (v.)",
+        "apPALLS",
+        "apPALLED"
+      ],
+      "pronunciation": {
+        "ipa": "/əˈpɔlɪŋ/",
+        "respell": "uh-PAW-ling",
+        "caps": "apPALLing"
+      },
+      "examples": [
+        {
+          "plain": "The service at that restaurant was absolutely appalling.",
+          "notation": "The SERvice at that **RESTaurant** / was ABsolutely **apPALLing**."
+        },
+        {
+          "plain": "The living conditions in some of those factories are appalling.",
+          "notation": "The LIVing **conDItions** / in SOME of those **FACtories** / are **apPALLing**."
+        }
+      ],
+      "related": [
+        "horrifying",
+        "atrocious"
+      ],
+      "register": "neutral",
+      "learnCount": 0,
+      "retired": false,
+      "notes": ""
+    },
+    {
+      "id": "tapestry",
+      "term": "tapestry",
+      "type": "noun",
+      "meanings": [
+        "A heavy woven textile with pictures or designs, often hung on walls.",
+        "(Figurative) a rich, complex combination of many different elements (\"a tapestry of cultures\")."
+      ],
+      "forms": [
+        "TAPestry",
+        "TAPestries (pl.)"
+      ],
+      "pronunciation": {
+        "ipa": "/ˈtæpəstri/",
+        "respell": "TAP-uh-stree",
+        "caps": "TAPestry"
+      },
+      "examples": [
+        {
+          "plain": "There's this huge medieval tapestry hanging in the hallway.",
+          "notation": "There's this HUGE mediEVal **TAPestry** / HANGing in the **HALLway**."
+        },
+        {
+          "plain": "New York is a tapestry of so many different cultures.",
+          "notation": "New YORK is a **TAPestry** / of so MANy DIFferent **CULtures**."
+        }
+      ],
+      "related": [
+        "rich tapestry",
+        "mosaic"
+      ],
+      "register": "literary",
+      "learnCount": 0,
+      "retired": false,
+      "notes": ""
+    },
+    {
+      "id": "regurgitation",
+      "term": "regurgitation",
+      "type": "noun",
+      "meanings": [
+        "The act of bringing swallowed food back up into the mouth (e.g. birds feeding chicks, acid reflux).",
+        "(Figurative) repeating information mechanically without understanding or adding original thought."
+      ],
+      "forms": [
+        "regurgiTAtion (n.)",
+        "reGURgitate (v.)",
+        "reGURgitates",
+        "reGURgitated",
+        "reGURgitating"
+      ],
+      "pronunciation": {
+        "ipa": "/rɪˌɡɝdʒɪˈteɪʃən/",
+        "respell": "rih-gur-jih-TAY-shun",
+        "caps": "regurgiTAtion"
+      },
+      "examples": [
+        {
+          "plain": "His essay was just a regurgitation of the textbook, with zero original thought.",
+          "notation": "His ESsay was just a **regurgiTAtion** / of the **TEXTbook**, / with ZEro oRIGinal **THOUGHT**."
+        },
+        {
+          "plain": "Some birds feed their chicks through regurgitation.",
+          "notation": "Some BIRDS FEED their **CHICKS** / through **regurgiTAtion**."
+        }
+      ],
+      "related": [
+        "parroting",
+        "rote repetition"
+      ],
+      "register": "neutral",
+      "learnCount": 0,
+      "retired": false,
+      "notes": "Hong wrote 'Regulgitation' (typo)"
+    },
+    {
+      "id": "interrogate",
+      "term": "interrogate",
+      "type": "verb",
+      "meanings": [
+        "To question someone formally, closely, and often aggressively (police, military).",
+        "(Casual) to grill someone with lots of questions (\"my mom interrogated me\").",
+        "(Academic) to examine an idea or assumption critically."
+      ],
+      "forms": [
+        "inTERrogate",
+        "inTERrogates",
+        "inTERrogated",
+        "inTERrogating",
+        "interroGAtion (n.)",
+        "inTERrogator (n.)"
+      ],
+      "pronunciation": {
+        "ipa": "/ɪnˈtɛrəˌɡeɪt/",
+        "respell": "in-TAIR-uh-gayt",
+        "caps": "inTERrogate"
+      },
+      "examples": [
+        {
+          "plain": "The police interrogated him for six hours before letting him go.",
+          "notation": "The poLICE **inTERrogated** him / for SIX **HOURS** / beFORE LETting him **GO**."
+        },
+        {
+          "plain": "My mom totally interrogated me when I got home late last night.",
+          "notation": "My MOM TOtally **inTERrogated** me / when I GOT home LATE last **NIGHT**."
+        }
+      ],
+      "related": [
+        "grill",
+        "question"
+      ],
+      "register": "neutral",
+      "learnCount": 0,
+      "retired": false,
+      "notes": ""
+    },
+    {
+      "id": "elucidative",
+      "term": "elucidative",
+      "type": "adjective",
+      "meanings": [
+        "Serving to explain or make something clear; clarifying."
+      ],
+      "forms": [
+        "eLUcidative (adj.)",
+        "eLUcidate (v.)",
+        "eLUcidates",
+        "eLUcidated",
+        "eLUcidating",
+        "eluciDAtion (n.)"
+      ],
+      "pronunciation": {
+        "ipa": "/ɪˈlusɪˌdeɪtɪv/",
+        "respell": "ih-LOO-sih-day-tiv",
+        "caps": "eLUcidative"
+      },
+      "examples": [
+        {
+          "plain": "Her comments were really elucidative; I finally understood the whole issue.",
+          "notation": "Her COMments were REALly **eLUcidative**; / I FInally underSTOOD the whole **ISsue**."
+        },
+        {
+          "plain": "The footnotes are more elucidative than the main text, honestly.",
+          "notation": "The FOOTnotes are MORE **eLUcidative** / than the MAIN **TEXT**, / **HONestly**."
+        }
+      ],
+      "related": [
+        "illuminating",
+        "explanatory"
+      ],
+      "register": "formal",
+      "learnCount": 0,
+      "retired": false,
+      "notes": "Hong wrote 'Eluciditiative'; confirmed 'elucidative'"
+    },
+    {
+      "id": "monogamy",
+      "term": "monogamy",
+      "type": "noun",
+      "meanings": [
+        "The practice of having only one romantic or sexual partner (or spouse) at a time.",
+        "(Zoology) having a single mate for a period or for life."
+      ],
+      "forms": [
+        "moNOGamy (n.)",
+        "moNOGamous (adj.)",
+        "moNOGamist (n.)"
+      ],
+      "pronunciation": {
+        "ipa": "/məˈnɑɡəmi/",
+        "respell": "muh-NOG-uh-mee",
+        "caps": "moNOGamy"
+      },
+      "examples": [
+        {
+          "plain": "Some people think monogamy isn't natural, but it works just fine for us.",
+          "notation": "Some PEOple THINK **moNOGamy** / ISn't **NATural**, / but it WORKS just **FINE** for us."
+        },
+        {
+          "plain": "Is monogamy still the norm in Korea?",
+          "notation": "Is **moNOGamy** / STILL the NORM in **koREa**?"
+        }
+      ],
+      "related": [
+        "monogamous relationship",
+        "polygamy (opposite)"
+      ],
+      "register": "neutral",
+      "learnCount": 0,
+      "retired": false,
+      "notes": ""
+    },
+    {
+      "id": "glean",
+      "term": "glean",
+      "type": "verb",
+      "meanings": [
+        "To gather information or knowledge bit by bit, often with effort or from scattered sources.",
+        "(Original sense) to collect leftover grain from a field after the harvest."
+      ],
+      "forms": [
+        "glean",
+        "gleans",
+        "gleaned",
+        "GLEANing"
+      ],
+      "pronunciation": {
+        "ipa": "/ɡlin/",
+        "respell": "GLEEN",
+        "caps": "glean"
+      },
+      "examples": [
+        {
+          "plain": "I gleaned a lot from just listening to how they talk in meetings.",
+          "notation": "I GLEANED a **LOT** / from just **LIStening** / to how they TALK in **MEETings**."
+        },
+        {
+          "plain": "What did you glean from the interview?",
+          "notation": "What did you **GLEAN** / from the **INterview**?"
+        }
+      ],
+      "related": [
+        "pick up",
+        "gather"
+      ],
+      "register": "formal",
+      "learnCount": 0,
+      "retired": false,
+      "notes": ""
+    },
+    {
+      "id": "parable",
+      "term": "parable",
+      "type": "noun",
+      "meanings": [
+        "A simple story used to teach a moral or spiritual lesson — especially those told by Jesus in the Bible (e.g. the Good Samaritan, the Prodigal Son)."
+      ],
+      "forms": [
+        "PARable",
+        "PARables (pl.)"
+      ],
+      "pronunciation": {
+        "ipa": "/ˈpærəbəl/",
+        "respell": "PAIR-uh-bul",
+        "caps": "PARable"
+      },
+      "examples": [
+        {
+          "plain": "My grandpa always told us some parable instead of just giving advice.",
+          "notation": "My GRANDpa ALways TOLD us some **PARable** / inSTEAD of just GIVing **adVICE**."
+        },
+        {
+          "plain": "The story of the Good Samaritan is probably the most famous parable.",
+          "notation": "The STOry of the Good **saMARitan** / is PRObably the MOST FAmous **PARable**."
+        }
+      ],
+      "related": [
+        "fable",
+        "allegory"
+      ],
+      "register": "literary",
+      "learnCount": 0,
+      "retired": false,
+      "notes": ""
+    },
+    {
+      "id": "prodigal",
+      "term": "prodigal",
+      "type": "adjective",
+      "meanings": [
+        "Wastefully extravagant, especially with money.",
+        "\"Prodigal son/daughter\": someone who leaves home, lives recklessly, then comes back regretful — often used jokingly when someone returns after a long absence.",
+        "(Literary) giving something lavishly (\"prodigal with praise\")."
+      ],
+      "forms": [
+        "PRODigal (adj./n.)",
+        "PRODigally (adv.)",
+        "prodiGALity (n.)"
+      ],
+      "pronunciation": {
+        "ipa": "/ˈprɑdɪɡəl/",
+        "respell": "PROD-ih-gul",
+        "caps": "PRODigal"
+      },
+      "examples": [
+        {
+          "plain": "Well, look who's back, the prodigal son returns!",
+          "notation": "**WELL**, / LOOK who's **BACK**, / the PRODigal SON **reTURNS**!"
+        },
+        {
+          "plain": "He was so prodigal with his inheritance that it was gone in two years.",
+          "notation": "He was SO **PRODigal** / with his **inHERitance** / that it was GONE in two **YEARS**."
+        }
+      ],
+      "related": [
+        "prodigal son",
+        "wasteful"
+      ],
+      "register": "literary",
+      "learnCount": 0,
+      "retired": false,
+      "notes": ""
+    },
+    {
+      "id": "peruse",
+      "term": "peruse",
+      "type": "verb",
+      "meanings": [
+        "To read or examine something carefully and thoroughly (traditional meaning).",
+        "In everyday use, often the opposite: to look through or browse something casually (\"peruse the menu\"). Both senses are common."
+      ],
+      "forms": [
+        "peRUSE",
+        "peRUSes",
+        "peRUSED",
+        "peRUSing",
+        "peRUSal (n.)"
+      ],
+      "pronunciation": {
+        "ipa": "/pəˈruz/",
+        "respell": "puh-ROOZ",
+        "caps": "peRUSE"
+      },
+      "examples": [
+        {
+          "plain": "Feel free to peruse the menu while I grab us some drinks.",
+          "notation": "Feel FREE to peRUSE the **MENu** / while I GRAB us some **DRINKS**."
+        },
+        {
+          "plain": "I spent the afternoon perusing old photo albums at my parents' place.",
+          "notation": "I SPENT the **AFternoon** / peRUSing old PHOto **ALbums** / at my PARents' **PLACE**."
+        }
+      ],
+      "related": [
+        "browse",
+        "look over"
+      ],
+      "register": "formal",
+      "learnCount": 0,
+      "retired": false,
+      "notes": ""
+    },
+    {
+      "id": "welder",
+      "term": "welder",
+      "type": "noun",
+      "meanings": [
+        "A person whose job is joining metal parts by heating and melting them together (welding).",
+        "A machine or tool used for welding."
+      ],
+      "forms": [
+        "WELDer",
+        "WELDers (pl.)",
+        "weld (v.)",
+        "WELDing"
+      ],
+      "pronunciation": {
+        "ipa": "/ˈwɛldɚ/",
+        "respell": "WEL-der",
+        "caps": "WELDer"
+      },
+      "examples": [
+        {
+          "plain": "My uncle's been a welder for over twenty years.",
+          "notation": "My UNcle's been a **WELDer** / for Over TWENty **YEARS**."
+        },
+        {
+          "plain": "Good welders are in high demand right now.",
+          "notation": "GOOD **WELDers** / are in HIGH **deMAND** right now."
+        }
+      ],
+      "related": [
+        "welding torch",
+        "tradesperson"
+      ],
+      "register": "neutral",
+      "learnCount": 0,
+      "retired": false,
+      "notes": ""
+    },
+    {
+      "id": "forte",
+      "term": "forte",
+      "type": "noun",
+      "meanings": [
+        "Something a person is especially good at; their strong point (\"Cooking isn't my forte\").",
+        "Pronunciation: most Americans say FOR-tay; the traditional/\"correct\" FORT (one syllable) is also used. In music, forte (= loudly) is always FOR-tay."
+      ],
+      "forms": [
+        "FORte",
+        "FORtes (pl.)"
+      ],
+      "pronunciation": {
+        "ipa": "/ˈfɔrteɪ/ (also /fɔrt/)",
+        "respell": "FOR-tay",
+        "caps": "FORte"
+      },
+      "examples": [
+        {
+          "plain": "Cooking isn't really my forte, so let's just order in.",
+          "notation": "COOKing ISn't REALly my **FORte**, / so let's just ORder **IN**."
+        },
+        {
+          "plain": "Public speaking has always been her forte.",
+          "notation": "PUBlic **SPEAKing** / has ALways been her **FORte**."
+        }
+      ],
+      "related": [
+        "strong suit",
+        "strength"
+      ],
+      "register": "neutral",
+      "learnCount": 0,
+      "retired": false,
+      "notes": ""
+    },
+    {
+      "id": "entrain",
+      "term": "entrain",
+      "type": "verb",
+      "meanings": [
+        "(Biology) to synchronize a body rhythm with an external cue — e.g. light entrains your circadian rhythm.",
+        "(Physics/engineering) for a moving fluid to draw in and carry along particles, air, or gas.",
+        "(Rare) to board a train."
+      ],
+      "forms": [
+        "enTRAIN",
+        "enTRAINS",
+        "enTRAINED",
+        "enTRAINing",
+        "enTRAINment (n.)"
+      ],
+      "pronunciation": {
+        "ipa": "/ɪnˈtreɪn/",
+        "respell": "in-TRAYN",
+        "caps": "enTRAIN"
+      },
+      "examples": [
+        {
+          "plain": "Getting morning sunlight helps entrain your body clock to a normal schedule.",
+          "notation": "GETting MORNing **SUNlight** / helps enTRAIN your BOdy **CLOCK** / to a NORmal **SCHEDule**."
+        },
+        {
+          "plain": "Your brain kind of entrains to the beat when you listen to music.",
+          "notation": "Your BRAIN kind of **enTRAINS** / to the **BEAT** / when you LISten to **MUsic**."
+        }
+      ],
+      "related": [
+        "synchronize",
+        "circadian entrainment"
+      ],
+      "register": "technical",
+      "learnCount": 0,
+      "retired": false,
+      "notes": ""
+    },
+    {
+      "id": "tamp-down",
+      "term": "tamp down",
+      "type": "phrasal verb",
+      "meanings": [
+        "To press something down firmly with repeated light blows (soil, coffee grounds, tobacco).",
+        "(Figurative) to suppress, reduce, or keep something under control (expectations, rumors, inflation, emotions)."
+      ],
+      "forms": [
+        "tamp DOWN",
+        "tamps DOWN",
+        "tamped DOWN",
+        "TAMPing DOWN"
+      ],
+      "pronunciation": {
+        "ipa": "/tæmp ˈdaʊn/",
+        "respell": "tamp-DOWN",
+        "caps": "tamp DOWN"
+      },
+      "examples": [
+        {
+          "plain": "The government's trying to tamp down inflation by raising rates.",
+          "notation": "The GOVernment's **TRYing** / to TAMP down **inFLAtion** / by RAISing **RATES**."
+        },
+        {
+          "plain": "Make sure you tamp down the coffee grounds before you start the shot.",
+          "notation": "Make SURE you TAMP **DOWN** / the COFfee **GROUNDS** / beFORE you START the **SHOT**."
+        }
+      ],
+      "related": [
+        "rein in",
+        "tamp down expectations"
+      ],
+      "register": "neutral",
+      "learnCount": 0,
+      "retired": false,
+      "notes": ""
+    },
+    {
+      "id": "elation",
+      "term": "elation",
+      "type": "noun",
+      "meanings": [
+        "A feeling of great happiness, excitement, and exhilaration."
+      ],
+      "forms": [
+        "eLAtion (n.)",
+        "eLATed (adj.)",
+        "eLATedly (adv.)"
+      ],
+      "pronunciation": {
+        "ipa": "/ɪˈleɪʃən/",
+        "respell": "ih-LAY-shun",
+        "caps": "eLAtion"
+      },
+      "examples": [
+        {
+          "plain": "The elation after we won the final was unreal.",
+          "notation": "The eLAtion after we WON the **FInal** / was **unREAL**."
+        },
+        {
+          "plain": "Her elation quickly turned to panic when she saw the price.",
+          "notation": "Her **eLAtion** / QUICKly TURNED to **PANic** / when she SAW the **PRICE**."
+        }
+      ],
+      "related": [
+        "euphoria",
+        "elated"
+      ],
+      "register": "formal",
+      "learnCount": 0,
+      "retired": false,
+      "notes": ""
+    },
+    {
+      "id": "slipup",
+      "term": "slipup",
+      "type": "noun",
+      "meanings": [
+        "A small, careless mistake or error (also spelled \"slip-up\")."
+      ],
+      "forms": [
+        "SLIPup (n.)",
+        "SLIPups (pl.)",
+        "slip UP (v.)",
+        "slips UP",
+        "slipped UP",
+        "SLIPping UP"
+      ],
+      "pronunciation": {
+        "ipa": "/ˈslɪpˌʌp/",
+        "respell": "SLIP-up",
+        "caps": "SLIPup"
+      },
+      "examples": [
+        {
+          "plain": "It was just a minor slipup; nobody even noticed.",
+          "notation": "It was just a MInor **SLIPup**; / NObody Even **NOticed**."
+        },
+        {
+          "plain": "One more slipup like that and you're off the team.",
+          "notation": "ONE more SLIPup like **THAT** / and you're OFF the **TEAM**."
+        }
+      ],
+      "related": [
+        "blunder",
+        "mistake"
+      ],
+      "register": "casual",
+      "learnCount": 0,
+      "retired": false,
+      "notes": ""
+    },
+    {
+      "id": "prairie",
+      "term": "prairie",
+      "type": "noun",
+      "meanings": [
+        "A large, flat or gently rolling area of grassland with few trees, especially in central North America."
+      ],
+      "forms": [
+        "PRAIrie",
+        "PRAIries (pl.)"
+      ],
+      "pronunciation": {
+        "ipa": "/ˈprɛri/",
+        "respell": "PRAIR-ee",
+        "caps": "PRAIrie"
+      },
+      "examples": [
+        {
+          "plain": "We drove for hours through nothing but flat prairie.",
+          "notation": "We DROVE for **HOURS** / through NOTHing but flat **PRAIrie**."
+        },
+        {
+          "plain": "There's something calming about watching the wind move across the prairie.",
+          "notation": "There's SOMEthing **CALMing** / about WATCHing the WIND **MOVE** / aCROSS the **PRAIrie**."
+        }
+      ],
+      "related": [
+        "grassland",
+        "plains"
+      ],
+      "register": "neutral",
+      "learnCount": 0,
+      "retired": false,
+      "notes": ""
+    },
+    {
+      "id": "spaz-out",
+      "term": "spaz out",
+      "type": "slang",
+      "meanings": [
+        "(Phrasal verb) to suddenly lose control — freak out, panic, or act wildly/hyperactively.",
+        "\"Spaz\" (noun): a clumsy, awkward, or overly hyper person; (verb) to spaz = to spaz out.",
+        "Caution: derived from \"spastic\" — ableist and potentially offensive, very offensive in the UK. Understand it, but prefer \"freak out\" when speaking."
+      ],
+      "forms": [
+        "spaz OUT",
+        "spazzes OUT",
+        "spazzed OUT",
+        "SPAZzing OUT",
+        "spaz (n.)",
+        "SPAZzes (pl.)"
+      ],
+      "pronunciation": {
+        "ipa": "/spæz ˈaʊt/",
+        "respell": "spaz-OWT",
+        "caps": "spaz OUT"
+      },
+      "examples": [
+        {
+          "plain": "I kind of spazzed out when I saw a spider in the shower.",
+          "notation": "I KIND of spazzed **OUT** / when I SAW a **SPIder** / in the **SHOWer**."
+        },
+        {
+          "plain": "Don't spaz out, it's just a small scratch on the car.",
+          "notation": "DON'T spaz **OUT**, / it's JUST a small **SCRATCH** / on the **CAR**."
+        }
+      ],
+      "related": [
+        "freak out",
+        "lose it"
+      ],
+      "register": "slang",
+      "learnCount": 0,
+      "retired": false,
+      "notes": "Covers both 'spaz' (noun) and 'spaz out' (phrasal verb). Note it can be offensive (ableist)."
+    },
+    {
+      "id": "relegated",
+      "term": "relegated",
+      "type": "verb",
+      "meanings": [
+        "Moved or assigned to a lower, less important position, role, or place (\"relegated to the sidelines\").",
+        "(Sports, esp. soccer) demoted to a lower division after finishing near the bottom."
+      ],
+      "forms": [
+        "RELegate",
+        "RELegates",
+        "RELegated",
+        "RELegating",
+        "releGAtion (n.)"
+      ],
+      "pronunciation": {
+        "ipa": "/ˈrɛləˌɡeɪtɪd/",
+        "respell": "REL-uh-gay-tid",
+        "caps": "RELegated"
+      },
+      "examples": [
+        {
+          "plain": "After the new guy joined, I got relegated to making coffee and taking notes.",
+          "notation": "AFter the NEW guy **JOINED**, / I got **RELegated** / to MAKing COFfee and TAKing **NOTES**."
+        },
+        {
+          "plain": "The team got relegated after losing their last five games.",
+          "notation": "The TEAM got **RELegated** / AFter LOSing their LAST five **GAMES**."
+        }
+      ],
+      "related": [
+        "demote",
+        "sideline"
+      ],
+      "register": "neutral",
+      "learnCount": 0,
+      "retired": false,
+      "notes": ""
+    },
+    {
+      "id": "fluster",
+      "term": "fluster",
+      "type": "verb",
+      "meanings": [
+        "To make someone nervous, confused, and agitated so they can't think or act calmly (often in the passive: 'get flustered').",
+        "(n.) A state of nervous confusion: 'in a fluster.'"
+      ],
+      "forms": [
+        "FLUSter (v./n.)",
+        "FLUSters",
+        "FLUStered",
+        "FLUStering",
+        "FLUStered (adj.)"
+      ],
+      "pronunciation": {
+        "ipa": "/ˈflʌstər/",
+        "respell": "FLUS-ter",
+        "caps": "FLUSter"
+      },
+      "examples": [
+        {
+          "plain": "I got totally flustered when my boss asked me a question in English.",
+          "notation": "I got TOtally **FLUStered** / when my BOSS asked me a **QUEStion** / in **ENGlish**."
+        },
+        {
+          "plain": "Don't let the interviewer fluster you; just take a breath.",
+          "notation": "DON'T let the INterviewer **FLUSter** you; / just TAKE a **BREATH**."
+        }
+      ],
+      "related": [
+        "rattle",
+        "get flustered"
+      ],
+      "register": "neutral",
+      "learnCount": 0,
+      "retired": false,
+      "notes": ""
+    },
+    {
+      "id": "deplorable",
+      "term": "deplorable",
+      "type": "adjective",
+      "meanings": [
+        "Shockingly bad or unacceptable; deserving strong condemnation (deplorable conditions, deplorable behavior).",
+        "(n., usually plural, political) 'the deplorables' — a label for people seen as holding offensive views, from a 2016 U.S. campaign remark."
+      ],
+      "forms": [
+        "dePLORable (adj.)",
+        "dePLORably (adv.)",
+        "dePLORE (v.)",
+        "dePLORables (n. pl.)"
+      ],
+      "pronunciation": {
+        "ipa": "/dɪˈplɔrəbəl/",
+        "respell": "dih-PLOR-uh-bul",
+        "caps": "dePLORable"
+      },
+      "examples": [
+        {
+          "plain": "The living conditions in that shelter were deplorable.",
+          "notation": "The LIVing **conDItions** / in that **SHELter** / were **dePLORable**."
+        },
+        {
+          "plain": "Honestly, the way he treated the waiter was deplorable.",
+          "notation": "**HONestly**, / the WAY he TREATed the **WAITer** / was **dePLORable**."
+        }
+      ],
+      "related": [
+        "appalling",
+        "disgraceful"
+      ],
+      "register": "formal",
+      "learnCount": 0,
+      "retired": false,
+      "notes": ""
+    },
+    {
+      "id": "throw-someone-into-a-tailspin",
+      "term": "throw someone into a tailspin",
+      "type": "idiom",
+      "meanings": [
+        "To suddenly upset someone so badly that they lose control, panic, or fall into confusion/decline (from a plane spiraling downward out of control).",
+        "Also of things: 'The news threw the market into a tailspin' = caused a sudden, chaotic drop."
+      ],
+      "forms": [
+        "throw / throws / THREW / THROWN someone into a TAILspin",
+        "THROWing someone into a TAILspin",
+        "GO into a TAILspin",
+        "be in a TAILspin"
+      ],
+      "pronunciation": {
+        "ipa": "/ˈθroʊ ˌsʌmwʌn ˈɪntu ə ˈteɪlˌspɪn/",
+        "respell": "throh SUM-wun IN-too uh TAYL-spin",
+        "caps": "throw SOMEone into a TAILspin"
+      },
+      "examples": [
+        {
+          "plain": "Losing my job threw me into a total tailspin.",
+          "notation": "LOSing my **JOB** / THREW me into a TOtal **TAILspin**."
+        },
+        {
+          "plain": "That one message from the client threw the whole team into a tailspin.",
+          "notation": "That ONE MESsage from the **CLIent** / threw the whole **TEAM** / into a **TAILspin**."
+        }
+      ],
+      "related": [
+        "send someone into a spiral",
+        "knock someone for a loop"
+      ],
+      "register": "casual",
+      "learnCount": 0,
+      "retired": false,
+      "notes": "Hong wrote: Throw me into a tailspin and walk away"
+    },
+    {
+      "id": "barge",
+      "term": "barge",
+      "type": "noun",
+      "meanings": [
+        "(n.) A long, flat-bottomed boat for carrying heavy goods on rivers and canals, often pushed or towed.",
+        "(v.) barge in / barge into: to rush in rudely or clumsily; to interrupt or intrude without asking ('Sorry to barge in').",
+        "(v.) barge through / past: to push your way roughly through people."
+      ],
+      "forms": [
+        "barge (n./v.)",
+        "BARges",
+        "barged",
+        "BARGing",
+        "barge IN (phr. v.)",
+        "barge INto (phr. v.)"
+      ],
+      "pronunciation": {
+        "ipa": "/bɑrdʒ/",
+        "respell": "BARJ",
+        "caps": "barge"
+      },
+      "examples": [
+        {
+          "plain": "Sorry to barge in, but your car's blocking the driveway.",
+          "notation": "SORry to barge **IN**, / but your CAR's BLOCKing the **DRIVEway**."
+        },
+        {
+          "plain": "We watched a huge barge carrying coal move slowly down the river.",
+          "notation": "We WATCHED a HUGE **BARGE** / CARrying **COAL** / move SLOWly down the **RIVer**."
+        }
+      ],
+      "related": [
+        "barge in",
+        "burst in"
+      ],
+      "register": "neutral",
+      "learnCount": 0,
+      "retired": false,
+      "notes": ""
+    },
+    {
+      "id": "concerned-chiefly-with",
+      "term": "concerned chiefly with",
+      "type": "phrase",
+      "meanings": [
+        "Mainly about or focused on something; having something as the main topic or priority (of a book, study, law, or person).",
+        "Fairly formal; in speech people often say 'mostly about' or 'mainly worried about.'"
+      ],
+      "forms": [
+        "be conCERNED CHIEFly with",
+        "is / are / was conCERNED CHIEFly with",
+        "CHIEFly conCERNED with (word-order variant)"
+      ],
+      "pronunciation": {
+        "ipa": "/kənˈsɝnd ˈtʃifli wɪð/",
+        "respell": "kun-SURND CHEEF-lee with",
+        "caps": "conCERNED CHIEFly with"
+      },
+      "examples": [
+        {
+          "plain": "Honestly, he seems concerned chiefly with his own image.",
+          "notation": "**HONestly**, / he SEEMS conCERNED **CHIEFly** / with his OWN **Image**."
+        },
+        {
+          "plain": "At this stage, we're concerned chiefly with cost, not design.",
+          "notation": "At this **STAGE**, / we're conCERNED CHIEFly with **COST**, / not **deSIGN**."
+        }
+      ],
+      "related": [
+        "primarily concerned with",
+        "mainly about"
+      ],
+      "register": "formal",
+      "learnCount": 0,
+      "retired": false,
+      "notes": ""
+    },
+    {
+      "id": "midget",
+      "term": "midget",
+      "type": "noun",
+      "meanings": [
+        "CAUTION: offensive. Avoid using it for people — it is widely considered a slur against people with dwarfism; say 'little person' or 'person with dwarfism' instead.",
+        "(Dated, of a person) an extremely short person.",
+        "(adj./n., of things) much smaller than the usual kind — e.g. 'midget car racing,' 'midget submarine'; still sounds dated, and many people avoid it."
+      ],
+      "forms": [
+        "MIDget (n./adj.)",
+        "MIDgets (pl.)"
+      ],
+      "pronunciation": {
+        "ipa": "/ˈmɪdʒɪt/",
+        "respell": "MIJ-it",
+        "caps": "MIDget"
+      },
+      "examples": [
+        {
+          "plain": "He used to race midget cars on dirt tracks back in the eighties.",
+          "notation": "He USED to race **MIDget** cars / on DIRT **TRACKS** / back in the **EIGHties**."
+        },
+        {
+          "plain": "You shouldn't call people midgets; say 'little people' instead.",
+          "notation": "You SHOULDn't call PEOple **MIDgets**; / say 'LITtle **PEOple**' / **inSTEAD**."
+        }
+      ],
+      "related": [
+        "little person",
+        "dwarf"
+      ],
+      "register": "casual",
+      "learnCount": 0,
+      "retired": false,
+      "notes": "Note: widely considered offensive when referring to people with dwarfism."
+    },
+    {
+      "id": "indigent",
+      "term": "indigent",
+      "type": "adjective",
+      "meanings": [
+        "Very poor; lacking money for basic needs like food, housing, or a lawyer (formal, common in legal/medical contexts).",
+        "(n.) An indigent person: 'services for indigents.'"
+      ],
+      "forms": [
+        "INdigent (adj./n.)",
+        "INdigents (n. pl.)",
+        "INdigence (n.)"
+      ],
+      "pronunciation": {
+        "ipa": "/ˈɪndɪdʒənt/",
+        "respell": "IN-dih-junt",
+        "caps": "INdigent"
+      },
+      "examples": [
+        {
+          "plain": "The court will appoint a lawyer if the defendant is indigent.",
+          "notation": "The COURT will apPOINT a **LAWyer** / if the deFENdant is **INdigent**."
+        },
+        {
+          "plain": "The clinic offers free care to indigent patients in the area.",
+          "notation": "The CLINic OFfers FREE **CARE** / to INdigent **PAtients** / in the **Area**."
+        }
+      ],
+      "related": [
+        "impoverished",
+        "destitute"
+      ],
+      "register": "formal",
+      "learnCount": 0,
+      "retired": false,
+      "notes": ""
+    },
+    {
+      "id": "live-on-a-shoestring",
+      "term": "live on a shoestring",
+      "type": "idiom",
+      "meanings": [
+        "To get by on very little money, covering only basic daily expenses and cutting every extra cost.",
+        "Related: 'on a shoestring (budget)' = done with very little money ('They made the film on a shoestring')."
+      ],
+      "forms": [
+        "live / lives / LIVED on a SHOEstring",
+        "LIVing on a SHOEstring",
+        "on a SHOEstring BUDGet"
+      ],
+      "pronunciation": {
+        "ipa": "/lɪv ɑn ə ˈʃuˌstrɪŋ/",
+        "respell": "liv on uh SHOO-string",
+        "caps": "live on a SHOEstring"
+      },
+      "examples": [
+        {
+          "plain": "When I first moved to Seoul, I was living on a shoestring.",
+          "notation": "When I FIRST moved to **SEOUL**, / I was LIVing on a **SHOEstring**."
+        },
+        {
+          "plain": "We're living on a shoestring until my next paycheck comes in.",
+          "notation": "We're LIVing on a **SHOEstring** / until my next **PAYcheck** comes in."
+        }
+      ],
+      "related": [
+        "make ends meet",
+        "on a tight budget"
+      ],
+      "register": "casual",
+      "learnCount": 0,
+      "retired": false,
+      "notes": "To live on a shoestring means to manage your daily life and basic expenses using a very small amount of money"
+    },
+    {
+      "id": "deprive",
+      "term": "deprive",
+      "type": "verb",
+      "meanings": [
+        "deprive someone of something: to take away or keep from someone something they need or want (sleep, food, rights, opportunities).",
+        "deprived (adj.): lacking basic necessities or advantages — 'a deprived area,' 'a deprived childhood.'"
+      ],
+      "forms": [
+        "dePRIVE (v.)",
+        "dePRIVES",
+        "dePRIVED",
+        "dePRIVing",
+        "dePRIVED (adj.)",
+        "depriVAtion (n.)"
+      ],
+      "pronunciation": {
+        "ipa": "/dɪˈpraɪv/",
+        "respell": "dih-PRYV",
+        "caps": "dePRIVE"
+      },
+      "examples": [
+        {
+          "plain": "These kids were deprived of a normal childhood.",
+          "notation": "These KIDS were **dePRIVED** / of a NORmal **CHILDhood**."
+        },
+        {
+          "plain": "I've been so deprived of sleep this week that I can barely think.",
+          "notation": "I've been SO dePRIVED of **SLEEP** / this **WEEK** / that I can BAREly **THINK**."
+        }
+      ],
+      "related": [
+        "rob someone of",
+        "sleep-deprived"
+      ],
+      "register": "neutral",
+      "learnCount": 0,
+      "retired": false,
+      "notes": ""
+    },
+    {
+      "id": "splurge-on",
+      "term": "splurge on",
+      "type": "phrasal verb",
+      "meanings": [
+        "To spend a lot of money freely on something you normally wouldn't, usually as a treat.",
+        "(n.) a splurge: an act of spending extravagantly ('a shopping splurge')."
+      ],
+      "forms": [
+        "splurge on",
+        "SPLURges on",
+        "splurged on",
+        "SPLURGing on",
+        "a splurge (n.)"
+      ],
+      "pronunciation": {
+        "ipa": "/ˈsplɝdʒ ɑn/",
+        "respell": "SPLURJ on",
+        "caps": "splurge on"
+      },
+      "examples": [
+        {
+          "plain": "I finally splurged on a really nice pair of headphones.",
+          "notation": "I FInally **SPLURGED** / on a REALly NICE pair of **HEADphones**."
+        },
+        {
+          "plain": "Let's splurge on a fancy dinner for your birthday.",
+          "notation": "Let's SPLURGE on a FANcy **DINner** / for your **BIRTHday**."
+        }
+      ],
+      "related": [
+        "treat yourself",
+        "blow money on"
+      ],
+      "register": "casual",
+      "learnCount": 0,
+      "retired": false,
+      "notes": ""
+    },
+    {
+      "id": "thrift",
+      "term": "thrift",
+      "type": "noun",
+      "meanings": [
+        "Careful, economical use of money and resources; avoiding waste.",
+        "(US) thrift store / thrift shop: a store selling secondhand clothes and goods, often for charity; 'thrifting' (casual) = shopping at them.",
+        "(US, finance) a thrift: a savings and loan institution."
+      ],
+      "forms": [
+        "thrift (n.)",
+        "THRIFTy (adj.)",
+        "THRIFTier",
+        "THRIFTiest",
+        "THRIFTily (adv.)",
+        "THRIFTing (casual v.)",
+        "THRIFT store"
+      ],
+      "pronunciation": {
+        "ipa": "/θrɪft/",
+        "respell": "THRIFT",
+        "caps": "thrift"
+      },
+      "examples": [
+        {
+          "plain": "I got this jacket at a thrift store for ten bucks.",
+          "notation": "I GOT this **JACKet** / at a **THRIFT** store / for TEN **BUCKS**."
+        },
+        {
+          "plain": "My grandparents lived through hard times, so thrift was just a way of life for them.",
+          "notation": "My GRANDparents LIVED through HARD **TIMES**, / so **THRIFT** / was JUST a WAY of **LIFE** for them."
+        }
+      ],
+      "related": [
+        "frugality",
+        "thrift store"
+      ],
+      "register": "neutral",
+      "learnCount": 0,
+      "retired": false,
+      "notes": ""
+    },
+    {
+      "id": "highly-strung",
+      "term": "highly strung",
+      "type": "adjective",
+      "meanings": [
+        "Very nervous, tense, sensitive, and easily upset or excited (of people and also animals like horses or dogs).",
+        "'Highly strung' is mainly British; North American English usually says 'high-strung' (originally from an instrument string tightened very tight)."
+      ],
+      "forms": [
+        "HIGHly STRUNG (UK)",
+        "high-STRUNG (US)"
+      ],
+      "pronunciation": {
+        "ipa": "/ˌhaɪli ˈstrʌŋ/",
+        "respell": "HY-lee STRUNG",
+        "caps": "HIGHly STRUNG"
+      },
+      "examples": [
+        {
+          "plain": "She's a bit highly strung, so don't take it personally if she snaps.",
+          "notation": "She's a BIT HIGHly **STRUNG**, / so DON'T take it **PERsonally** / if she **SNAPS**."
+        },
+        {
+          "plain": "Our dog is pretty highly strung; he barks at every little noise.",
+          "notation": "Our DOG is PRETty HIGHly **STRUNG**; / he BARKS at EVery LITtle **NOISE**."
+        }
+      ],
+      "related": [
+        "high-strung",
+        "tightly wound"
+      ],
+      "register": "neutral",
+      "learnCount": 0,
+      "retired": false,
+      "notes": "\"Highly strung\" (or \"high-strung\" in North American English) describes someone who is very nervous, tense, sensitive, and easily upset"
+    },
+    {
+      "id": "eavesdropping",
+      "term": "eavesdropping",
+      "type": "noun",
+      "meanings": [
+        "Secretly listening to other people's private conversations or communications without their consent.",
+        "Also used for intercepting phone calls, messages, or network traffic (electronic eavesdropping)."
+      ],
+      "forms": [
+        "EAVESdrop (v.)",
+        "EAVESdrops",
+        "EAVESdropped",
+        "EAVESdropping",
+        "EAVESdropper (n.)"
+      ],
+      "pronunciation": {
+        "ipa": "/ˈivzˌdrɑpɪŋ/",
+        "respell": "EEVZ-drop-ing",
+        "caps": "EAVESdropping"
+      },
+      "examples": [
+        {
+          "plain": "Sorry, I wasn't eavesdropping, I just overheard you.",
+          "notation": "**SORry**, / I WASn't **EAVESdropping**, / I just **overHEARD** you."
+        },
+        {
+          "plain": "The neighbors were caught eavesdropping on our phone calls.",
+          "notation": "The NEIGHbors were CAUGHT **EAVESdropping** / on our **PHONE** calls."
+        }
+      ],
+      "related": [
+        "overhear",
+        "snoop"
+      ],
+      "register": "neutral",
+      "learnCount": 0,
+      "retired": false,
+      "notes": "Eavesdropping refers to the act of secretly or stealthily listening to the private conversations or communications of others without their consent, in order to gather information"
+    },
+    {
+      "id": "fuming",
+      "term": "fuming",
+      "type": "adjective",
+      "meanings": [
+        "Extremely angry, often seething inside without fully showing it (usually 'be fuming').",
+        "Literally: giving off smoke, gas, or fumes."
+      ],
+      "forms": [
+        "FUMing (adj.)",
+        "fume (v.)",
+        "fumes",
+        "fumed",
+        "fumes (n. pl., smoke/gas)"
+      ],
+      "pronunciation": {
+        "ipa": "/ˈfjumɪŋ/",
+        "respell": "FYOO-ming",
+        "caps": "FUMing"
+      },
+      "examples": [
+        {
+          "plain": "She was absolutely fuming when they canceled her flight.",
+          "notation": "She was absoLUTEly **FUMing** / when they CANceled her **FLIGHT**."
+        },
+        {
+          "plain": "My dad's still fuming about the parking ticket.",
+          "notation": "My DAD's still **FUMing** / about the PARKing **TICKet**."
+        }
+      ],
+      "related": [
+        "livid",
+        "seething"
+      ],
+      "register": "casual",
+      "learnCount": 0,
+      "retired": false,
+      "notes": ""
+    },
+    {
+      "id": "scaffolding",
+      "term": "scaffolding",
+      "type": "noun",
+      "meanings": [
+        "A temporary raised framework of poles and planks put up around a building so workers and materials can reach high areas during construction or repair.",
+        "(Figurative, education) temporary support given to a learner that is gradually removed as they become independent."
+      ],
+      "forms": [
+        "SCAFfolding (n., uncountable)",
+        "SCAFfold (n.)",
+        "SCAFfolds",
+        "SCAFfold (v.)",
+        "SCAFfolded"
+      ],
+      "pronunciation": {
+        "ipa": "/ˈskæfəldɪŋ/",
+        "respell": "SKAF-ul-ding",
+        "caps": "SCAFfolding"
+      },
+      "examples": [
+        {
+          "plain": "The whole building's been covered in scaffolding for months.",
+          "notation": "The whole BUILDing's been COVered in **SCAFfolding** / for **MONTHS**."
+        },
+        {
+          "plain": "Good teachers give students scaffolding at first, then slowly take it away.",
+          "notation": "GOOD **TEACHers** / give STUdents **SCAFfolding** / at **FIRST**, / then SLOWly take it **aWAY**."
+        }
+      ],
+      "related": [
+        "framework",
+        "put up scaffolding"
+      ],
+      "register": "neutral",
+      "learnCount": 0,
+      "retired": false,
+      "notes": "Scaffolding primarily refers to a temporary elevated framework used in construction to support workers and materials."
+    },
+    {
+      "id": "spandex-suit",
+      "term": "spandex suit",
+      "type": "noun",
+      "meanings": [
+        "A tight, stretchy, full-body outfit made of spandex (elastane/Lycra) — worn by cyclists, dancers, performers, or as a superhero/costume suit.",
+        "Often used jokingly for flashy or embarrassing skin-tight outfits."
+      ],
+      "forms": [
+        "SPANdex suit",
+        "SPANdex suits (pl.)"
+      ],
+      "pronunciation": {
+        "ipa": "/ˈspænˌdɛks sut/",
+        "respell": "SPAN-deks soot",
+        "caps": "SPANdex suit"
+      },
+      "examples": [
+        {
+          "plain": "He showed up to the costume party in a full spandex suit.",
+          "notation": "He SHOWED up to the COStume **PARty** / in a FULL **SPANdex** suit."
+        },
+        {
+          "plain": "Every superhero in that movie wears a spandex suit.",
+          "notation": "EVery SUperhero in that **MOVie** / wears a **SPANdex** suit."
+        }
+      ],
+      "related": [
+        "bodysuit",
+        "Lycra"
+      ],
+      "register": "casual",
+      "learnCount": 0,
+      "retired": false,
+      "notes": "Hong wrote: spandex suits"
+    },
+    {
+      "id": "thrust-upon",
+      "term": "thrust upon",
+      "type": "phrasal verb",
+      "meanings": [
+        "To force something (a responsibility, role, situation) on someone suddenly or unexpectedly, without their choice — very often passive: 'be thrust upon someone.'",
+        "Variant: 'thrust on.' Related: 'thrust into' (the spotlight, a role)."
+      ],
+      "forms": [
+        "thrust uPON (base / past / past participle)",
+        "thrusts uPON",
+        "THRUSTing uPON",
+        "be thrust uPON (passive)",
+        "thrust ON (variant)"
+      ],
+      "pronunciation": {
+        "ipa": "/ˈθrʌst əˈpɑn/",
+        "respell": "THRUST uh-PON",
+        "caps": "thrust uPON"
+      },
+      "examples": [
+        {
+          "plain": "Leadership was thrust upon her when her boss quit suddenly.",
+          "notation": "**LEADership** / was **THRUST** uPON her / when her BOSS quit **SUDdenly**."
+        },
+        {
+          "plain": "I hate having extra work thrust upon me at the last minute.",
+          "notation": "I HATE having EXtra **WORK** / **THRUST** uPON me / at the LAST **MINute**."
+        }
+      ],
+      "related": [
+        "impose on",
+        "force on"
+      ],
+      "register": "neutral",
+      "learnCount": 0,
+      "retired": false,
+      "notes": "\"thrust upon\" (or \"thrust on\") means to forcibly or unexpectedly impose something upon someone"
+    },
+    {
+      "id": "antisemitism",
+      "term": "antisemitism",
+      "type": "noun",
+      "meanings": [
+        "Hostility, prejudice, or discrimination against Jewish people (Hong's gloss: 'anti-Jew' — the natural adjective is 'anti-Jewish' or 'antisemitic').",
+        "Also spelled 'anti-Semitism'; the unhyphenated 'antisemitism' is now the more common style."
+      ],
+      "forms": [
+        "antiSEMitism (n.)",
+        "antiseMITic (adj.)",
+        "antiSEMite (n.)"
+      ],
+      "pronunciation": {
+        "ipa": "/ˌæntiˈsɛmɪˌtɪzəm/",
+        "respell": "an-tee-SEM-ih-tiz-um",
+        "caps": "antiSEMitism"
+      },
+      "examples": [
+        {
+          "plain": "The museum has a whole exhibit on the history of antisemitism in Europe.",
+          "notation": "The muSEum has a WHOLE **exHIBit** / on the HIStory of **antiSEMitism** / in **EUrope**."
+        },
+        {
+          "plain": "The school condemned the graffiti as an act of antisemitism.",
+          "notation": "The SCHOOL conDEMNED the **grafFIti** / as an ACT of **antiSEMitism**."
+        }
+      ],
+      "related": [
+        "anti-Jewish prejudice",
+        "antisemitic"
+      ],
+      "register": "neutral",
+      "learnCount": 0,
+      "retired": false,
+      "notes": "Hong's gloss: Anti-jew"
+    },
+    {
+      "id": "hitch",
+      "term": "hitch",
+      "type": "verb",
+      "meanings": [
+        "(v.) To fasten or tie something to something else — e.g. an animal to a cart or a trailer to a car ('mule teams hitched in a long string').",
+        "(v.) hitch up: to pull up clothing ('hitch up your pants'); hitch a ride: to get a free ride, hitchhike.",
+        "(n.) A temporary problem or snag: 'without a hitch' = smoothly. (slang) get hitched = get married."
+      ],
+      "forms": [
+        "hitch (v./n.)",
+        "HITCHes",
+        "hitched",
+        "HITCHing",
+        "HITCHhike (v.)",
+        "get HITCHED (slang)"
+      ],
+      "pronunciation": {
+        "ipa": "/hɪtʃ/",
+        "respell": "HICH",
+        "caps": "hitch"
+      },
+      "examples": [
+        {
+          "plain": "Can you help me hitch the trailer to the truck?",
+          "notation": "Can you HELP me HITCH the **TRAILer** / to the **TRUCK**?"
+        },
+        {
+          "plain": "The wedding went off without a hitch.",
+          "notation": "The **WEDding** / went OFF without a **HITCH**."
+        }
+      ],
+      "related": [
+        "hook up",
+        "without a hitch"
+      ],
+      "register": "neutral",
+      "learnCount": 0,
+      "retired": false,
+      "notes": "example: Borax was removed from the desert using 20 mule teams hitched in a long string."
+    },
+    {
+      "id": "swayed",
+      "term": "swayed",
+      "type": "verb",
+      "meanings": [
+        "Past tense/participle of sway: moved slowly back and forth or side to side (trees, a boat, a person).",
+        "be swayed (by): to be influenced or persuaded to change your opinion or decision."
+      ],
+      "forms": [
+        "sway (v./n.)",
+        "sways",
+        "swayed",
+        "SWAYing",
+        "hold sway (idiom: have power/influence)"
+      ],
+      "pronunciation": {
+        "ipa": "/sweɪd/",
+        "respell": "SWAYD",
+        "caps": "swayed"
+      },
+      "examples": [
+        {
+          "plain": "I wasn't swayed by his sales pitch at all.",
+          "notation": "I WASn't **SWAYED** / by his SALES pitch at **ALL**."
+        },
+        {
+          "plain": "The trees swayed in the wind all night.",
+          "notation": "The TREES SWAYED in the **WIND** / all **NIGHT**."
+        }
+      ],
+      "related": [
+        "influenced",
+        "rock back and forth"
+      ],
+      "register": "neutral",
+      "learnCount": 0,
+      "retired": false,
+      "notes": ""
+    },
+    {
+      "id": "stretcher",
+      "term": "stretcher",
+      "type": "noun",
+      "meanings": [
+        "A frame covered with canvas or fabric, used to carry a sick, injured, or dead person lying down.",
+        "Also: a wooden frame that canvas is stretched over for painting; anything that stretches something (e.g. a shoe stretcher)."
+      ],
+      "forms": [
+        "STRETCHer (n.)",
+        "STRETCHers (pl.)",
+        "STRETCHer-bearer (n.)",
+        "stretch (v.)"
+      ],
+      "pronunciation": {
+        "ipa": "/ˈstrɛtʃər/",
+        "respell": "STRECH-er",
+        "caps": "STRETCHer"
+      },
+      "examples": [
+        {
+          "plain": "They carried him off the field on a stretcher.",
+          "notation": "They CARried him OFF the **FIELD** / on a **STRETCHer**."
+        },
+        {
+          "plain": "The paramedics rushed in with a stretcher.",
+          "notation": "The paraMEDics RUSHED **IN** / with a **STRETCHer**."
+        }
+      ],
+      "related": [
+        "gurney",
+        "stretcher-bearer"
+      ],
+      "register": "neutral",
+      "learnCount": 0,
+      "retired": false,
+      "notes": ""
+    },
+    {
+      "id": "presuppose",
+      "term": "presuppose",
+      "type": "verb",
+      "meanings": [
+        "To assume something is true in advance, without proof, before reasoning or acting.",
+        "To require a condition to already exist for something else to make sense or be possible ('This plan presupposes funding')."
+      ],
+      "forms": [
+        "presupPOSE (v.)",
+        "presupPOSes",
+        "presupPOSED",
+        "presupPOSing",
+        "presuppoSItion (n.)"
+      ],
+      "pronunciation": {
+        "ipa": "/ˌprisəˈpoʊz/",
+        "respell": "pree-suh-POHZ",
+        "caps": "presupPOSE"
+      },
+      "examples": [
+        {
+          "plain": "Your plan presupposes that everyone will agree, which they won't.",
+          "notation": "Your PLAN **presupPOSes** / that EVeryone will **aGREE**, / which they **WON'T**."
+        },
+        {
+          "plain": "The course kind of presupposes you already know some coding.",
+          "notation": "The COURSE kind of **presupPOSes** / you alREADy know some **CODing**."
+        }
+      ],
+      "related": [
+        "assume",
+        "take for granted"
+      ],
+      "register": "formal",
+      "learnCount": 0,
+      "retired": false,
+      "notes": "To presuppose means to assume something is true in advance, or to require a specific condition to exist before a concept or statement can make sense"
+    },
+    {
+      "id": "indicative",
+      "term": "indicative",
+      "type": "adjective",
+      "meanings": [
+        "indicative of: serving as a sign or strong suggestion of something ('indicative of a bigger problem').",
+        "(Grammar) the indicative mood: the ordinary verb form for statements and questions of fact."
+      ],
+      "forms": [
+        "inDICative (adj./n.)",
+        "INdicate (v.)",
+        "indiCAtion (n.)",
+        "INdicator (n.)"
+      ],
+      "pronunciation": {
+        "ipa": "/ɪnˈdɪkətɪv/",
+        "respell": "in-DIK-uh-tiv",
+        "caps": "inDICative"
+      },
+      "examples": [
+        {
+          "plain": "His silence was pretty indicative of how upset he was.",
+          "notation": "His SIlence was PRETty **inDICative** / of how **upSET** he was."
+        },
+        {
+          "plain": "One bad review isn't really indicative of the whole restaurant.",
+          "notation": "ONE bad **reVIEW** / isn't REALly **inDICative** / of the WHOLE **RESTaurant**."
+        }
+      ],
+      "related": [
+        "a sign of",
+        "suggestive of"
+      ],
+      "register": "formal",
+      "learnCount": 0,
+      "retired": false,
+      "notes": ""
+    },
+    {
+      "id": "money-pit",
+      "term": "money pit",
+      "type": "idiom",
+      "meanings": [
+        "Something (usually a house, car, or project) that keeps costing far more money than expected, with repairs or expenses that never seem to end.",
+        "Figuratively: any venture that swallows money without giving much back."
+      ],
+      "forms": [
+        "MONey pit",
+        "MONey pits"
+      ],
+      "pronunciation": {
+        "ipa": "/ˈmʌni ˌpɪt/",
+        "respell": "MUN-ee pit",
+        "caps": "MONey pit"
+      },
+      "examples": [
+        {
+          "plain": "That old house turned out to be a total money pit.",
+          "notation": "That OLD **HOUSE** / turned OUT to be a TOtal **MONey** pit."
+        },
+        {
+          "plain": "My car's been a money pit since the day I bought it.",
+          "notation": "My car's been a **MONey** pit / since the DAY I **BOUGHT** it."
+        }
+      ],
+      "related": [
+        "drain on finances",
+        "white elephant"
+      ],
+      "register": "casual",
+      "learnCount": 0,
+      "retired": false,
+      "notes": ""
+    },
+    {
+      "id": "concussion",
+      "term": "concussion",
+      "type": "noun",
+      "meanings": [
+        "A brain injury caused by a blow or jolt to the head, often causing headache, dizziness, confusion, or brief loss of consciousness.",
+        "(Less common) a violent shock or jolt from an impact or explosion."
+      ],
+      "forms": [
+        "conCUSsion (n.)",
+        "conCUSsions",
+        "conCUSS (v.)",
+        "conCUSSED"
+      ],
+      "pronunciation": {
+        "ipa": "/kənˈkʌʃən/",
+        "respell": "kun-KUSH-un",
+        "caps": "conCUSsion"
+      },
+      "examples": [
+        {
+          "plain": "He got a concussion during the game, so he's sitting out next week.",
+          "notation": "He GOT a **conCUSsion** / DURing the **GAME**, / so he's SITting out next **WEEK**."
+        },
+        {
+          "plain": "If you hit your head that hard, you should get checked for a concussion.",
+          "notation": "If you HIT your head that **HARD**, / you should get CHECKED for a **conCUSsion**."
+        }
+      ],
+      "related": [
+        "head injury",
+        "traumatic brain injury"
+      ],
+      "register": "neutral",
+      "learnCount": 0,
+      "retired": false,
+      "notes": ""
+    },
+    {
+      "id": "circumspect",
+      "term": "circumspect",
+      "type": "adjective",
+      "meanings": [
+        "Careful and cautious; thinking through all the possible consequences before acting or speaking.",
+        "Wary of saying too much — discreet, guarded."
+      ],
+      "forms": [
+        "CIRcumspect (adj.)",
+        "CIRcumspectly (adv.)",
+        "circumSPECtion (n.)"
+      ],
+      "pronunciation": {
+        "ipa": "/ˈsɝːkəmˌspɛkt/",
+        "respell": "SUR-kum-spekt",
+        "caps": "CIRcumspect"
+      },
+      "examples": [
+        {
+          "plain": "She was pretty circumspect about what she told the press.",
+          "notation": "She was PRETty **CIRcumspect** / about what she TOLD the **PRESS**."
+        },
+        {
+          "plain": "I'd be a little more circumspect before signing anything with them.",
+          "notation": "I'd be a LITtle more **CIRcumspect** / beFORE SIGNing **ANything** with them."
+        }
+      ],
+      "related": [
+        "cautious",
+        "discreet"
+      ],
+      "register": "formal",
+      "learnCount": 0,
+      "retired": false,
+      "notes": ""
+    },
+    {
+      "id": "exacerbate",
+      "term": "exacerbate",
+      "type": "verb",
+      "meanings": [
+        "To make a problem, bad situation, or negative feeling worse or more intense.",
+        "(Medical) to make a disease or its symptoms more severe."
+      ],
+      "forms": [
+        "exACerbate (v.)",
+        "exACerbates",
+        "exACerbated",
+        "exACerbating",
+        "exacerBAtion (n.)"
+      ],
+      "pronunciation": {
+        "ipa": "/ɪɡˈzæsərˌbeɪt/",
+        "respell": "ig-ZAS-er-bayt",
+        "caps": "exACerbate"
+      },
+      "examples": [
+        {
+          "plain": "Yelling at him will only exacerbate the problem.",
+          "notation": "**YELLing** at him / will ONly **exACerbate** the problem."
+        },
+        {
+          "plain": "The drought was exacerbated by years of bad water management.",
+          "notation": "The **DROUGHT** / was **exACerbated** / by YEARS of bad WAter **MANagement**."
+        }
+      ],
+      "related": [
+        "worsen",
+        "aggravate"
+      ],
+      "register": "formal",
+      "learnCount": 0,
+      "retired": false,
+      "notes": ""
+    },
+    {
+      "id": "poaching",
+      "term": "poaching",
+      "type": "noun",
+      "meanings": [
+        "The illegal hunting, killing, or capturing of wild animals (e.g. elephants for ivory, rhinos for horns).",
+        "Figuratively: luring employees, players, or customers away from a competitor (\"poaching talent\").",
+        "(Cooking) gently simmering food in liquid, as in poached eggs."
+      ],
+      "forms": [
+        "poach (v.)",
+        "POACHes",
+        "POACHED",
+        "POACHing",
+        "POACHer (n.)"
+      ],
+      "pronunciation": {
+        "ipa": "/ˈpoʊtʃɪŋ/",
+        "respell": "POH-ching",
+        "caps": "POACHing"
+      },
+      "examples": [
+        {
+          "plain": "Poaching has pushed rhinos close to extinction.",
+          "notation": "**POACHing** / has PUSHED RHInos close to **exTINCtion**."
+        },
+        {
+          "plain": "They got in trouble for poaching engineers from their competitor.",
+          "notation": "They GOT in **TROUble** / for **POACHing** enginEERS / from their **comPETitor**."
+        }
+      ],
+      "related": [
+        "illegal hunting",
+        "poach talent"
+      ],
+      "register": "neutral",
+      "learnCount": 0,
+      "retired": false,
+      "notes": "The illegal hunting, killing, or capturing of wild animals"
+    },
+    {
+      "id": "hardscrabble",
+      "term": "hardscrabble",
+      "type": "adjective",
+      "meanings": [
+        "Involving hard work and constant struggle just to get by, usually with little money (a hardscrabble life/childhood).",
+        "(Of land) poor and barren, yielding little despite great effort."
+      ],
+      "forms": [
+        "HARDscrabble (adj.)"
+      ],
+      "pronunciation": {
+        "ipa": "/ˈhɑrdˌskræbəl/",
+        "respell": "HARD-skrab-ul",
+        "caps": "HARDscrabble"
+      },
+      "examples": [
+        {
+          "plain": "He grew up on a hardscrabble farm in West Virginia.",
+          "notation": "He GREW up on a **HARDscrabble** farm / in West **virGINia**."
+        },
+        {
+          "plain": "My parents had a pretty hardscrabble life when they first moved here.",
+          "notation": "My PARents had a PRETty **HARDscrabble** life / when they first **MOVED** here."
+        }
+      ],
+      "related": [
+        "gritty",
+        "struggling"
+      ],
+      "register": "literary",
+      "learnCount": 0,
+      "retired": false,
+      "notes": ""
+    },
+    {
+      "id": "blame-someone-something-in-part-for",
+      "term": "blame (someone/something) in part for",
+      "type": "phrase",
+      "meanings": [
+        "To hold someone or something partly (not fully) responsible for a problem or bad outcome — \"in part\" = partly, as one of several causes.",
+        "Common in news writing: \"X blames Y in part for Z.\""
+      ],
+      "forms": [
+        "BLAME (someone) in PART for",
+        "BLAMES … in PART for",
+        "BLAMED … in PART for",
+        "BLAMing … in PART for",
+        "partly BLAME (synonym form)"
+      ],
+      "pronunciation": {
+        "ipa": "/bleɪm ɪn ˈpɑrt fɔr/",
+        "respell": "blaym in PART for",
+        "caps": "blame in PART for"
+      },
+      "examples": [
+        {
+          "plain": "Cuban officials blame U.S. sanctions in part for the failing water system.",
+          "notation": "CUban ofFIcials blame U.S. **SANCtions** / in PART for the FAILing WAter **SYStem**."
+        },
+        {
+          "plain": "Honestly, I blame my phone in part for how badly I sleep.",
+          "notation": "**HONestly**, / I blame my PHONE in **PART** / for how BADly I **SLEEP**."
+        }
+      ],
+      "related": [
+        "partly responsible for",
+        "blame something on"
+      ],
+      "register": "neutral",
+      "learnCount": 0,
+      "retired": false,
+      "notes": "Hong wrote 'In part for'; example: Cuban officials blame U.S. sanctions in part for the failing water system"
+    },
+    {
+      "id": "pontificate",
+      "term": "pontificate",
+      "type": "verb",
+      "meanings": [
+        "To give opinions in a pompous, self-important, know-it-all way, as if you're the final authority.",
+        "(Formal, religious) to officiate as a bishop or pope.",
+        "(Noun, pronounced ponTIFicut) the period of a pope's reign."
+      ],
+      "forms": [
+        "ponTIFicate (v.)",
+        "ponTIFicates",
+        "ponTIFicated",
+        "ponTIFicating",
+        "pontifiCAtion (n.)",
+        "ponTIFicate (n., /pɑnˈtɪfɪkət/)"
+      ],
+      "pronunciation": {
+        "ipa": "/pɑnˈtɪfɪˌkeɪt/",
+        "respell": "pon-TIF-ih-kayt",
+        "caps": "ponTIFicate"
+      },
+      "examples": [
+        {
+          "plain": "He loves to pontificate about politics at every family dinner.",
+          "notation": "He LOVES to **ponTIFicate** / about **POLitics** / at EVery FAMily **DINner**."
+        },
+        {
+          "plain": "Stop pontificating and just tell me what you'd actually do.",
+          "notation": "Stop **ponTIFicating** / and just TELL me what you'd ACtually **DO**."
+        }
+      ],
+      "related": [
+        "preach",
+        "lecture"
+      ],
+      "register": "formal",
+      "learnCount": 0,
+      "retired": false,
+      "notes": ""
+    },
+    {
+      "id": "bustle",
+      "term": "bustle",
+      "type": "noun",
+      "meanings": [
+        "(Noun) busy, energetic activity and movement, especially of people — often in \"hustle and bustle.\"",
+        "(Verb) to move around quickly and busily (\"she bustled around the kitchen\").",
+        "(Be bustling with) to be full of lively activity.",
+        "(Historical) a pad or frame worn under the back of a woman's skirt."
+      ],
+      "forms": [
+        "BUStle (n./v.)",
+        "BUStles",
+        "BUStled",
+        "BUStling",
+        "BUStling (adj.)"
+      ],
+      "pronunciation": {
+        "ipa": "/ˈbʌsəl/",
+        "respell": "BUS-ul",
+        "caps": "BUStle"
+      },
+      "examples": [
+        {
+          "plain": "I kind of miss the hustle and bustle of the city.",
+          "notation": "I KIND of **MISS** / the HUStle and **BUStle** / of the **CIty**."
+        },
+        {
+          "plain": "The market was bustling with tourists all weekend.",
+          "notation": "The MARket was **BUStling** / with TOURists all **WEEKend**."
+        }
+      ],
+      "related": [
+        "hustle and bustle",
+        "bustling"
+      ],
+      "register": "neutral",
+      "learnCount": 0,
+      "retired": false,
+      "notes": ""
+    },
+    {
+      "id": "fertilizer",
+      "term": "fertilizer",
+      "type": "noun",
+      "meanings": [
+        "A natural or chemical substance added to soil or plants to help them grow (nitrogen, manure, compost).",
+        "Figuratively: something that nourishes growth (\"failure is fertilizer for success\")."
+      ],
+      "forms": [
+        "FERtilizer (n.)",
+        "FERtilizers",
+        "FERtilize (v.)",
+        "FERtilized",
+        "FERtilizing",
+        "fertiliZAtion (n.)"
+      ],
+      "pronunciation": {
+        "ipa": "/ˈfɝːtəˌlaɪzər/",
+        "respell": "FUR-tuh-ly-zer",
+        "caps": "FERtilizer"
+      },
+      "examples": [
+        {
+          "plain": "Don't put too much fertilizer on the lawn, or you'll burn it.",
+          "notation": "Don't put too much **FERtilizer** / on the **LAWN**, / or you'll **BURN** it."
+        },
+        {
+          "plain": "Prices for fertilizer have doubled, so farmers are really struggling.",
+          "notation": "PRIces for **FERtilizer** / have **DOUbled**, / so FARMers are REALly **STRUGgling**."
+        }
+      ],
+      "related": [
+        "manure",
+        "plant food"
+      ],
+      "register": "neutral",
+      "learnCount": 0,
+      "retired": false,
+      "notes": ""
+    },
+    {
+      "id": "latent",
+      "term": "latent",
+      "type": "adjective",
+      "meanings": [
+        "Existing but hidden or not yet developed, active, or visible (latent talent, latent anger).",
+        "(Medical) present in the body but not causing symptoms yet (a latent infection).",
+        "Related: latency (tech) = the delay before a response."
+      ],
+      "forms": [
+        "LAtent (adj.)",
+        "LAtently (adv.)",
+        "LAtency (n.)"
+      ],
+      "pronunciation": {
+        "ipa": "/ˈleɪtənt/",
+        "respell": "LAY-tent",
+        "caps": "LAtent"
+      },
+      "examples": [
+        {
+          "plain": "She's got a latent talent for music that nobody's really tapped into.",
+          "notation": "She's GOT a LAtent **TALent** / for **MUsic** / that NObody's REALly **TAPPED** into."
+        },
+        {
+          "plain": "The virus can stay latent in your body for years.",
+          "notation": "The VIrus can stay **LAtent** / in your **BODy** / for **YEARS**."
+        }
+      ],
+      "related": [
+        "dormant",
+        "untapped"
+      ],
+      "register": "formal",
+      "learnCount": 0,
+      "retired": false,
+      "notes": ""
+    },
+    {
+      "id": "droves",
+      "term": "droves",
+      "type": "noun",
+      "meanings": [
+        "Large numbers of people or animals moving or acting together — almost always in the phrase \"in droves\" (= in huge numbers).",
+        "(Singular \"drove\") a herd of animals being driven; a crowd. (Not to be confused with \"drove,\" past tense of drive.)"
+      ],
+      "forms": [
+        "drove (sing.)",
+        "droves (pl.)",
+        "in droves"
+      ],
+      "pronunciation": {
+        "ipa": "/droʊvz/",
+        "respell": "drohvz",
+        "caps": "droves"
+      },
+      "examples": [
+        {
+          "plain": "People showed up in droves for the free concert.",
+          "notation": "PEOple showed UP in **DROVES** / for the FREE **CONcert**."
+        },
+        {
+          "plain": "Young people are leaving small towns in droves.",
+          "notation": "Young PEOple are LEAVing small **TOWNS** / in **DROVES**."
+        }
+      ],
+      "related": [
+        "in droves",
+        "in huge numbers"
+      ],
+      "register": "neutral",
+      "learnCount": 0,
+      "retired": false,
+      "notes": ""
+    },
+    {
+      "id": "have-the-decency-to",
+      "term": "have the decency to",
+      "type": "phrase",
+      "meanings": [
+        "To show basic respect, honesty, or consideration by doing something — often used critically when someone failed to (\"he didn't even have the decency to…\").",
+        "\"At least have the decency to…\" = the minimum you should do."
+      ],
+      "forms": [
+        "have the DEcency to",
+        "has the DEcency to",
+        "had the DEcency to",
+        "didn't even have the DEcency to"
+      ],
+      "pronunciation": {
+        "ipa": "/hæv ðə ˈdisənsi tu/",
+        "respell": "hav thuh DEE-sun-see too",
+        "caps": "have the DEcency to"
+      },
+      "examples": [
+        {
+          "plain": "He didn't even have the decency to call and say he wasn't coming.",
+          "notation": "He DIDn't even have the **DEcency** / to CALL and say he WASn't **COMing**."
+        },
+        {
+          "plain": "If you're going to quit, at least have the decency to give two weeks' notice.",
+          "notation": "If you're GOing to **QUIT**, / at LEAST have the **DEcency** / to give two WEEKS' **NOtice**."
+        }
+      ],
+      "related": [
+        "common courtesy",
+        "the courtesy to"
+      ],
+      "register": "neutral",
+      "learnCount": 0,
+      "retired": false,
+      "notes": ""
+    },
+    {
+      "id": "dub",
+      "term": "dub",
+      "type": "slang",
+      "meanings": [
+        "(Slang) a win or victory — from \"W\" (double-u); \"take the dub,\" \"get the dub.\" Opposite: an L (loss).",
+        "(Verb) to give someone/something a nickname or title (\"they dubbed him 'the King'\").",
+        "(Verb) to replace a film's dialogue with another language; (n.) a dubbed version.",
+        "(Music) dub, a reggae-derived genre."
+      ],
+      "forms": [
+        "dub (n.)",
+        "dubs",
+        "dub (v.)",
+        "dubbed",
+        "dubbing"
+      ],
+      "pronunciation": {
+        "ipa": "/dʌb/",
+        "respell": "dub",
+        "caps": "dub"
+      },
+      "examples": [
+        {
+          "plain": "Finally got the dub after losing five games in a row.",
+          "notation": "FInally got the **DUB** / after LOSing five GAMES in a **ROW**."
+        },
+        {
+          "plain": "The movie was dubbed in Korean, so I switched to subtitles.",
+          "notation": "The MOVie was dubbed in **koREan**, / so I SWITCHED to **SUBtitles**."
+        }
+      ],
+      "related": [
+        "W",
+        "take the W"
+      ],
+      "register": "slang",
+      "learnCount": 0,
+      "retired": false,
+      "notes": "slang: a win/victory — from 'W' (double-u)"
+    },
+    {
+      "id": "trap",
+      "term": "trap",
+      "type": "slang",
+      "meanings": [
+        "(Slang) the illegal drug trade and street hustling, or the neighborhood environment where it happens (\"trap house\" = a place where drugs are sold; \"in the trap\" = in that life).",
+        "(Slang) \"trap\" music — a hip-hop subgenre from Atlanta about that life.",
+        "(Standard) a device for catching animals; a trick or situation that's hard to escape (\"it's a trap\").",
+        "(Verb) to catch or confine; to be stuck (\"I felt trapped\").",
+        "(Slang, rude) mouth — \"shut your trap.\""
+      ],
+      "forms": [
+        "trap (n./v.)",
+        "traps",
+        "trapped",
+        "trapping",
+        "trap house (n.)",
+        "trap music (n.)"
+      ],
+      "pronunciation": {
+        "ipa": "/træp/",
+        "respell": "trap",
+        "caps": "trap"
+      },
+      "examples": [
+        {
+          "plain": "He grew up around the trap, but he got out and started a business.",
+          "notation": "He GREW up around the **TRAP**, / but he GOT **OUT** / and STARTed a **BUSiness**."
+        },
+        {
+          "plain": "Be careful, that free trial is kind of a trap.",
+          "notation": "Be **CAREful**, / that FREE **TRIal** / is KIND of a **TRAP**."
+        }
+      ],
+      "related": [
+        "trap house",
+        "the streets"
+      ],
+      "register": "slang",
+      "learnCount": 0,
+      "retired": false,
+      "notes": "slang sense: illegal drug trade, street hustling, or the neighborhood environment where these activities take place"
+    },
+    {
+      "id": "knock-yourself-out",
+      "term": "knock yourself out",
+      "type": "idiom",
+      "meanings": [
+        "Go ahead, do as you please, help yourself — often said casually, and sometimes with a hint of \"be my guest, but count me out.\"",
+        "(Literal) to hit yourself so hard you lose consciousness.",
+        "(knock yourself out doing something) to work extremely hard at something."
+      ],
+      "forms": [
+        "knock yourSELF out",
+        "knock themSELVES out",
+        "knocked mySELF out",
+        "knocking yourSELF out"
+      ],
+      "pronunciation": {
+        "ipa": "/ˈnɑk jɔrˌsɛlf ˈaʊt/",
+        "respell": "nok yer-SELF OWT",
+        "caps": "knock yourSELF out"
+      },
+      "examples": [
+        {
+          "plain": "You want the last slice? Knock yourself out.",
+          "notation": "You WANT the last **SLICE**? / knock yourSELF **OUT**."
+        },
+        {
+          "plain": "If you want to redo the whole spreadsheet, knock yourself out, but I'm not helping.",
+          "notation": "If you want to reDO the whole **SPREADsheet**, / knock yourSELF **OUT**, / but I'M not **HELPing**."
+        }
+      ],
+      "related": [
+        "be my guest",
+        "go for it"
+      ],
+      "register": "casual",
+      "learnCount": 0,
+      "retired": false,
+      "notes": "\"knock yourself out\" is a casual idiom that usually means \"go ahead,\" \"do as you please,\" or \"help yourself.\""
+    },
+    {
+      "id": "by-all-means",
+      "term": "by all means",
+      "type": "idiom",
+      "meanings": [
+        "Certainly, of course, absolutely — a polite way to give strong permission or enthusiastic agreement (\"don't hesitate\").",
+        "Also: in every possible way (\"avoid it by all means\"). Opposite: \"by no means\" = not at all."
+      ],
+      "forms": [],
+      "pronunciation": {
+        "ipa": "/baɪ ˈɔl ˈminz/",
+        "respell": "by AWL MEENZ",
+        "caps": "by all MEANS"
+      },
+      "examples": [
+        {
+          "plain": "If you've got a better idea, by all means, share it.",
+          "notation": "If you've GOT a better **iDEA**, / by ALL **MEANS**, / **SHARE** it."
+        },
+        {
+          "plain": "By all means, take your time. There's no rush.",
+          "notation": "By all **MEANS**, / take your **TIME**. / There's no **RUSH**."
+        }
+      ],
+      "related": [
+        "be my guest",
+        "of course"
+      ],
+      "register": "neutral",
+      "learnCount": 0,
+      "retired": false,
+      "notes": "\"by all means\" is a polite idiom used to give strong permission or enthusiastic agreement. It essentially means \"certainly,\" \"absolutely,\" or \"do not hesitate.\""
+    },
+    {
+      "id": "pedestal",
+      "term": "pedestal",
+      "type": "noun",
+      "meanings": [
+        "The base or stand that supports a statue, column, vase, etc.",
+        "Figuratively: a position of idealized admiration — \"put someone on a pedestal\" = treat them as perfect; \"knock someone off their pedestal\" = show they're not."
+      ],
+      "forms": [
+        "PEDestal (n.)",
+        "PEDestals"
+      ],
+      "pronunciation": {
+        "ipa": "/ˈpɛdəstəl/",
+        "respell": "PED-uh-stul",
+        "caps": "PEDestal"
+      },
+      "examples": [
+        {
+          "plain": "You can't put your partner on a pedestal and expect them to be perfect.",
+          "notation": "You can't put your **PARTner** / on a **PEDestal** / and exPECT them to be **PERfect**."
+        },
+        {
+          "plain": "The statue was stolen right off its pedestal.",
+          "notation": "The STATue was **STOlen** / right off its **PEDestal**."
+        }
+      ],
+      "related": [
+        "put on a pedestal",
+        "idolize"
+      ],
+      "register": "neutral",
+      "learnCount": 0,
+      "retired": false,
+      "notes": ""
+    },
+    {
+      "id": "flee",
+      "term": "flee",
+      "type": "verb",
+      "meanings": [
+        "To run away from a place or situation quickly, especially to escape danger.",
+        "To escape from a country or authority (flee the country, flee the scene)."
+      ],
+      "forms": [
+        "flee",
+        "flees",
+        "fled",
+        "fleeing"
+      ],
+      "pronunciation": {
+        "ipa": "/fli/",
+        "respell": "flee",
+        "caps": "flee"
+      },
+      "examples": [
+        {
+          "plain": "Thousands of people fled before the storm hit.",
+          "notation": "THOUsands of PEOple **FLED** / beFORE the STORM **HIT**."
+        },
+        {
+          "plain": "The suspect fled the scene before the cops showed up.",
+          "notation": "The SUSpect FLED the **SCENE** / beFORE the **COPS** showed up."
+        }
+      ],
+      "related": [
+        "run away",
+        "flee the scene"
+      ],
+      "register": "neutral",
+      "learnCount": 0,
+      "retired": false,
+      "notes": ""
+    },
+    {
+      "id": "im-gonna-level-with-you",
+      "term": "I'm gonna level with you",
+      "type": "idiom",
+      "meanings": [
+        "I'm going to be completely honest with you — usually right before saying something difficult, bad, or unpleasant.",
+        "\"Level with (someone)\" = speak frankly, without hiding anything."
+      ],
+      "forms": [
+        "LEVel with (someone)",
+        "I'll LEVel with you",
+        "LEVeled with",
+        "LEVeling with"
+      ],
+      "pronunciation": {
+        "ipa": "/aɪm ˈɡʌnə ˈlɛvəl wɪð ju/",
+        "respell": "ime GUH-nuh LEV-ul with yoo",
+        "caps": "I'm gonna LEVel with you"
+      },
+      "examples": [
+        {
+          "plain": "I'm gonna level with you, the project's way behind schedule.",
+          "notation": "I'm gonna **LEVel** with you, / the PROJect's way beHIND **SCHEDule**."
+        },
+        {
+          "plain": "Look, I'll level with you. We can't afford to hire anyone else right now.",
+          "notation": "**LOOK**, / I'll **LEVel** with you. / We CAN'T afFORD to hire anyone **ELSE** / right **NOW**."
+        }
+      ],
+      "related": [
+        "be straight with you",
+        "to be honest"
+      ],
+      "register": "casual",
+      "learnCount": 0,
+      "retired": false,
+      "notes": "\"I'll level with you\" means the speaker is going to tell the complete, honest truth, often about something difficult, bad, or unpleasant"
     }
   ]
 }
