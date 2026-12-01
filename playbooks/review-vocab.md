@@ -26,4 +26,4 @@ Default is **present directly — do NOT quiz Hong.** For each selected word, im
 > Only quiz him first if he explicitly asks to be tested (e.g. "quiz me"). Otherwise just present the info — that's what "review" means here.
 
 ## Alternative: the app
-Hong can also practice in the site's **Flashcards** tab (tracks counts in the browser). To pull that progress back into the canonical file, he pastes the app's export and says **"sync my vocab progress: <json>"** → Claude updates each entry's `learnCount`/`retired` in `data/vocab.json`, then commits + pushes.
+Hong can also adjust counts in the site's **Browse** tab (tracked in the browser). To pull that progress back into the canonical file, he pastes the app's export and says **"sync my vocab progress: <json>"** → Claude updates each entry's `learnCount`/`retired` in `data/vocab.json`, then commits + pushes.

@@ -1,30 +1,22 @@
 # Playbook: new-pitch
 
-**Goal:** Turn Hong's rough notes into a short pitch he practices out loud from anchors (not a full read-aloud script).
+**Goal:** Help Hong build a short pitch he speaks out loud. He usually writes pitches himself in the site's **Pitches** tab; Claude steps in when asked.
 
-**Triggers:** "new pitch: <notes>", "make a pitch from this", "/new-pitch".
+**Triggers:** "new pitch: <notes>", "organize my pitch <name>", "/new-pitch".
+
+## File format — `data/pitches/<slug>.json`
+```json
+{ "title": "…", "scratch": "brain dump, verbatim", "script": "what he'll say", "practiceCount": 0, "created": "YYYY-MM-DD" }
+```
+- `script` is plain text: one line per paragraph, `- ` starts a bullet; notation optional (` / ` pause, `**focus**`, CAPS stress — see `reference/NOTATION_RULES.md`).
+- The site lists every `*.json` in `data/pitches/` via the GitHub API — no index to update.
 
 ## Procedure
-1. **Read** `reference/NOTATION_RULES.md` (key phrases use the notation).
-2. Pick a kebab-case **slug** from the title; make sure `data/pitches/<slug>.json` doesn't exist.
-3. **Write** `data/pitches/<slug>.json`:
-   ```json
-   {
-     "title": "…", "rawNotes": "Hong's notes, verbatim",
-     "script": {
-       "topic": "one line", "hook": "one opening line",
-       "points": [{ "idea": "short anchor, not a full sentence", "keywords": ["2–4 words"] }],
-       "close": "one closing line",
-       "keyPhrases": [{ "plain": "…", "notation": "marked: / pauses, CAPS stress, **bold** focus" }]
-     },
-     "practiceCount": 0, "created": "YYYY-MM-DD"
-   }
-   ```
-   3–5 points, 2–4 key phrases. Keep Hong's ideas — don't add claims he didn't make.
-4. **Append** the slug to `data/pitches/index.json` (the site reads this list).
-5. **Validate** both files with `python3 -m json.tool`, then commit + push. Report the title and the Pitches tab link.
+1. **New:** slug = kebab-case title (must not already exist). Put Hong's notes verbatim in `scratch`.
+2. **Organize** (if asked): write `script` from `scratch` as speaking anchors — short hook, 3–5 bullets with keywords, a close; mark 2–4 key phrases with notation. Keep his ideas; don't add claims he didn't make.
+3. **Validate** with `python3 -m json.tool`, commit + push. `git pull` first — Hong commits pitches from his phone.
 
-## Practice
-The site's **Pitches** tab shows the anchors in big text with a timer. "Practiced ✓" counts live in the browser; "sync my vocab progress: <paste>" includes a `pitches` map → copy those counts into each pitch's `practiceCount`, commit + push.
+## Practice counts
+"Practiced ✓" is stored in the browser. A "sync my vocab progress: <paste>" export includes a `pitches` map → copy each count into that pitch's `practiceCount`, commit + push.
 
-> The repo is public — `rawNotes` is visible to anyone. Leave out anything private.
+> The repo is public — anything in `scratch` is visible to anyone.
