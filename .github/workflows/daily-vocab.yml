@@ -1,0 +1,61 @@
+# Daily vocab push: picks 10 words at 8:00am America/Los_Angeles, commits counts, sends an ntfy push.
+# Two crons cover PST/PDT; scripts/pick_daily.py decides which one acts.
+name: daily-vocab
+
+on:
+  schedule:
+    - cron: "0 15 * * *"
+    - cron: "0 16 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-vocab
+  cancel-in-progress: false
+
+env:
+  SITE_URL: https://hongisbigcountry.github.io/english/site/
+
+jobs:
+  push:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Pick today's words
+        id: pick
+        env:
+          SCHEDULE: ${{ github.event.schedule }}
+        run: |
+          python3 scripts/pick_daily.py > out.txt
+          cat out.txt
+          if [ "$(head -n1 out.txt)" = "SEND" ]; then
+            echo "send=true" >> "$GITHUB_OUTPUT"
+            echo "ids=$(sed -n 2p out.txt)" >> "$GITHUB_OUTPUT"
+            tail -n +3 out.txt > body.txt
+          fi
+
+      - name: Commit and push
+        if: steps.pick.outputs.send == 'true'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/vocab.json data/today.json
+          git commit -m "chore: daily vocab $(date -u +%F)"
+          git pull --rebase
+          git push
+
+      - name: Send ntfy push
+        if: steps.pick.outputs.send == 'true'
+        env:
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+          IDS: ${{ steps.pick.outputs.ids }}
+        run: |
+          curl -fsS \
+            -H "Title: Today's 10 words" \
+            -H "Click: ${SITE_URL}?ids=${IDS}" \
+            -H "Tags: books" \
+            --data-binary @body.txt \
+            "https://ntfy.sh/${NTFY_TOPIC}"

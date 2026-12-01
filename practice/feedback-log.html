@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Feedback Log — English Daily Speaking</title>
+<style>
+  :root{--bg:#0f1720;--panel:#182430;--panel2:#1f2f3d;--ink:#e8eef4;--muted:#8fa3b5;--accent:#3b82f6;--good:#22c55e;--line:#2a3b4a;--danger:#ef4444;--open:#f5b301}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;line-height:1.5}
+  header{padding:18px 20px;border-bottom:1px solid var(--line);background:var(--panel)}
+  h1{font-size:18px;margin:0}
+  .sub{font-size:12.5px;color:var(--muted);margin-top:4px}
+  main{padding:20px;max-width:760px;margin:0 auto}
+  .add{background:var(--panel2);border:1px solid var(--line);border-radius:12px;padding:16px;margin-bottom:20px}
+  textarea,input,select{font:inherit;background:var(--panel);color:var(--ink);border:1px solid var(--line);border-radius:8px;padding:9px 11px;width:100%}
+  .row{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-top:10px}
+  button{font:inherit;cursor:pointer;border-radius:8px;border:1px solid var(--line);background:var(--panel2);color:var(--ink);padding:9px 15px}
+  button.primary{background:var(--accent);border-color:var(--accent);color:#fff;font-weight:600}
+  button.small{padding:5px 10px;font-size:12.5px}
+  .item{border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-bottom:8px;background:var(--panel)}
+  .item.resolved{opacity:.55}
+  .item .top{display:flex;justify-content:space-between;gap:10px;align-items:center}
+  .note{white-space:pre-wrap}
+  .tag{font-size:11px;color:#111;border-radius:20px;padding:1px 9px;font-weight:600}
+  .tag.open{background:var(--open)} .tag.resolved{background:var(--good)}
+  .pill{font-size:11px;color:var(--muted);border:1px solid var(--line);border-radius:20px;padding:1px 9px}
+  .meta{font-size:11.5px;color:var(--muted);margin-top:4px}
+  textarea.export{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:12px;min-height:150px}
+  .filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}
+</style>
+</head>
+<body>
+<header>
+  <h1>📝 Feedback & Improvement Log</h1>
+  <div class="sub">Jot down anything to practice more — a sound, a word, a habit. Progress saved in this browser; use “Copy to sync” to save into the project.</div>
+</header>
+<main>
+  <div class="add">
+    <textarea id="note" rows="2" placeholder="e.g. Keep confusing BET and BAT — drill short-e vs short-a"></textarea>
+    <div class="row">
+      <select id="tag" style="width:auto">
+        <option value="pronunciation">pronunciation</option>
+        <option value="stress">stress</option>
+        <option value="pausing">pausing</option>
+        <option value="focus">focus</option>
+        <option value="short-a-e">short-a-e</option>
+        <option value="vocab">vocab</option>
+        <option value="grammar">grammar</option>
+        <option value="fluency">fluency</option>
+        <option value="other">other</option>
+      </select>
+      <button class="primary" id="addBtn">Add note</button>
+    </div>
+  </div>
+
+  <div class="filters">
+    <select id="fStatus" style="width:auto"><option value="">All</option><option value="open">Open</option><option value="resolved">Resolved</option></select>
+    <select id="fTag" style="width:auto"><option value="">All tags</option></select>
+    <span style="flex:1"></span>
+    <button class="small" id="copyBtn">Copy to sync ⧉</button>
+  </div>
+
+  <div id="list"></div>
+
+  <details style="margin-top:18px">
+    <summary style="cursor:pointer;color:var(--muted);font-size:13px">Sync / export JSON</summary>
+    <p style="color:var(--muted);font-size:13px">Paste this to Claude: <i>"sync my feedback log: &lt;paste&gt;"</i> to save it into <code>data/feedback.json</code>.</p>
+    <textarea class="export" id="exportBox" readonly></textarea>
+  </details>
+</main>
+<script>
+const SEED = {"items":[]}; // canonical snapshot (empty at build; Claude maintains data/feedback.json)
+const LS="engFeedback_v1";
+const TAGS=["pronunciation","stress","pausing","focus","short-a-e","vocab","grammar","fluency","other"];
+function load(){ try{return JSON.parse(localStorage.getItem(LS))|| SEED.items.slice();}catch(e){return SEED.items.slice();} }
+function save(items){ localStorage.setItem(LS, JSON.stringify(items)); }
+let items = load();
+
+function uid(){ return "fb-"+Date.now().toString(36)+Math.random().toString(36).slice(2,6); }
+function add(){
+  const n=document.getElementById("note").value.trim(); if(!n) return;
+  items.unshift({id:uid(), note:n, tag:document.getElementById("tag").value, status:"open", created:new Date().toISOString()});
+  save(items); document.getElementById("note").value=""; render();
+}
+function toggle(id){ const it=items.find(x=>x.id===id); it.status=it.status==="open"?"resolved":"open"; save(items); render(); }
+function del(id){ items=items.filter(x=>x.id!==id); save(items); render(); }
+
+function render(){
+  const fs=document.getElementById("fStatus").value, ft=document.getElementById("fTag").value;
+  let list=items.slice();
+  if(fs) list=list.filter(i=>i.status===fs);
+  if(ft) list=list.filter(i=>i.tag===ft);
+  const el=document.getElementById("list");
+  el.innerHTML = list.map(i=>`
+    <div class="item ${i.status}">
+      <div class="top">
+        <span><span class="tag ${i.status}">${i.status}</span> <span class="pill">${i.tag}</span></span>
+        <span>
+          <button class="small" onclick="toggle('${i.id}')">${i.status==="open"?"Resolve ✓":"Reopen"}</button>
+          <button class="small" onclick="del('${i.id}')">✕</button>
+        </span>
+      </div>
+      <div class="note" style="margin-top:8px">${i.note.replace(/&/g,"&amp;").replace(/</g,"&lt;")}</div>
+      <div class="meta">${new Date(i.created).toLocaleString()}</div>
+    </div>`).join("") || "<p style='color:var(--muted)'>No notes yet. Add your first above.</p>";
+  document.getElementById("exportBox").value = JSON.stringify({feedbackUpdatedAt:new Date().toISOString(), items}, null, 2);
+}
+document.getElementById("addBtn").addEventListener("click", add);
+document.getElementById("fStatus").addEventListener("change", render);
+document.getElementById("fTag").addEventListener("change", render);
+document.getElementById("copyBtn").addEventListener("click", ()=>{ const t=document.getElementById("exportBox"); t.select(); document.execCommand("copy"); document.getElementById("copyBtn").textContent="Copied ✓"; setTimeout(()=>document.getElementById("copyBtn").textContent="Copy to sync ⧉",1200); });
+(function(){ const s=document.getElementById("fTag"); TAGS.forEach(t=>{const o=document.createElement("option");o.value=t;o.textContent=t;s.appendChild(o);}); })();
+render();
+</script>
+</body>
+</html>
