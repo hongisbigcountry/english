@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "targetMilestones": [
     5,
     10,
@@ -1397,7 +1397,7 @@
         "words can't express"
       ],
       "register": "neutral",
-      "learnCount": 1,
+      "learnCount": 2,
       "retired": false,
       "notes": ""
     },
@@ -1431,7 +1431,7 @@
         "things are in flux"
       ],
       "register": "neutral",
-      "learnCount": 0,
+      "learnCount": 1,
       "retired": false,
       "notes": ""
     },
@@ -2246,7 +2246,7 @@
         "resent"
       ],
       "register": "neutral",
-      "learnCount": 0,
+      "learnCount": 1,
       "retired": false,
       "notes": ""
     },
@@ -2890,7 +2890,7 @@
         "on edge"
       ],
       "register": "casual",
-      "learnCount": 0,
+      "learnCount": 1,
       "retired": false,
       "notes": "User note: extremely nervous."
     },
@@ -3063,7 +3063,7 @@
         "call shotgun"
       ],
       "register": "casual",
-      "learnCount": 5,
+      "learnCount": 6,
       "retired": false,
       "notes": "User note: the front passenger seat of a car; also the phrase \"call shotgun\"."
     },
@@ -3399,7 +3399,7 @@
         "indicate"
       ],
       "register": "formal",
-      "learnCount": 1,
+      "learnCount": 2,
       "retired": false,
       "notes": "User note: to be a direct sign, symbol, or literal representation of something."
     },
@@ -3822,7 +3822,7 @@
         "storm off"
       ],
       "register": "casual",
-      "learnCount": 0,
+      "learnCount": 1,
       "retired": false,
       "notes": ""
     },
@@ -4658,7 +4658,7 @@
         "question"
       ],
       "register": "neutral",
-      "learnCount": 1,
+      "learnCount": 2,
       "retired": false,
       "notes": ""
     },
@@ -6222,7 +6222,7 @@
         "discreet"
       ],
       "register": "formal",
-      "learnCount": 0,
+      "learnCount": 1,
       "retired": false,
       "notes": ""
     },
@@ -6261,7 +6261,7 @@
         "aggravate"
       ],
       "register": "formal",
-      "learnCount": 0,
+      "learnCount": 1,
       "retired": false,
       "notes": ""
     },
