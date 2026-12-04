@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "targetMilestones": [
     5,
     10,
@@ -656,7 +656,7 @@
         "radio silence"
       ],
       "register": "casual",
-      "learnCount": 1,
+      "learnCount": 2,
       "retired": false,
       "notes": ""
     },
@@ -1960,7 +1960,7 @@
         "punishing"
       ],
       "register": "neutral",
-      "learnCount": 0,
+      "learnCount": 1,
       "retired": false,
       "notes": ""
     },
@@ -2466,7 +2466,7 @@
         "racketeering"
       ],
       "register": "neutral",
-      "learnCount": 0,
+      "learnCount": 1,
       "retired": false,
       "notes": ""
     },
@@ -3063,8 +3063,8 @@
         "call shotgun"
       ],
       "register": "casual",
-      "learnCount": 6,
-      "retired": false,
+      "learnCount": 7,
+      "retired": true,
       "notes": "User note: the front passenger seat of a car; also the phrase \"call shotgun\"."
     },
     {
@@ -3159,7 +3159,7 @@
         "sex"
       ],
       "register": "slang",
-      "learnCount": 1,
+      "learnCount": 2,
       "retired": false,
       "notes": "User note: slang for sex."
     },
@@ -3628,7 +3628,7 @@
         "imagine"
       ],
       "register": "neutral",
-      "learnCount": 0,
+      "learnCount": 1,
       "retired": false,
       "notes": ""
     },
@@ -3901,7 +3901,7 @@
         "wuss"
       ],
       "register": "casual",
-      "learnCount": 0,
+      "learnCount": 1,
       "retired": false,
       "notes": ""
     },
@@ -4239,7 +4239,7 @@
         "machinery"
       ],
       "register": "formal",
-      "learnCount": 0,
+      "learnCount": 1,
       "retired": false,
       "notes": ""
     },
@@ -4998,7 +4998,7 @@
         "circadian entrainment"
       ],
       "register": "technical",
-      "learnCount": 0,
+      "learnCount": 1,
       "retired": false,
       "notes": ""
     },
@@ -5726,7 +5726,7 @@
         "snoop"
       ],
       "register": "neutral",
-      "learnCount": 0,
+      "learnCount": 1,
       "retired": false,
       "notes": "Eavesdropping refers to the act of secretly or stealthily listening to the private conversations or communications of others without their consent, in order to gather information"
     },

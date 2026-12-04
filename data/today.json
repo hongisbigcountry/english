@@ -1,16 +1,18 @@
 {
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "ids": [
     "shotgun-passenger-seat",
-    "circumspect",
-    "exacerbate",
-    "stomp",
-    "interrogate",
-    "a-ball-of-nerves",
-    "denote",
-    "i-cannot-begin-to-tell-you",
-    "resentful",
-    "ground-is-shifting-beneath-our-feet"
+    "snizz",
+    "conceive",
+    "wimp",
+    "entrain",
+    "grueling",
+    "apparatus",
+    "extortion",
+    "havent-heard-a-peep",
+    "eavesdropping"
   ],
-  "retired": []
+  "retired": [
+    "shotgun-passenger-seat"
+  ]
 }
