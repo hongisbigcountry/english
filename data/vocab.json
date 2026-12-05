@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "targetMilestones": [
     5,
     10,
@@ -691,7 +691,7 @@
         "onerous task"
       ],
       "register": "formal",
-      "learnCount": 2,
+      "learnCount": 3,
       "retired": false,
       "notes": ""
     },
@@ -828,7 +828,7 @@
         "about as good as it gets"
       ],
       "register": "casual",
-      "learnCount": 0,
+      "learnCount": 1,
       "retired": false,
       "notes": "Interpreted as 'about as motivated as could reasonably be expected.' 'In the neighborhood' here means 'in the right ballpark / roughly in that range,' not a literal place."
     },
@@ -1292,7 +1292,7 @@
         "hasty"
       ],
       "register": "neutral",
-      "learnCount": 1,
+      "learnCount": 2,
       "retired": false,
       "notes": "rash here is the adjective = hasty; unrelated to the skin-rash noun."
     },
@@ -2571,7 +2571,7 @@
         "excessive"
       ],
       "register": "formal",
-      "learnCount": 2,
+      "learnCount": 3,
       "retired": false,
       "notes": ""
     },
@@ -3510,7 +3510,7 @@
         "prone to"
       ],
       "register": "neutral",
-      "learnCount": 0,
+      "learnCount": 1,
       "retired": false,
       "notes": ""
     },
@@ -4503,7 +4503,7 @@
         "servile"
       ],
       "register": "formal",
-      "learnCount": 0,
+      "learnCount": 1,
       "retired": false,
       "notes": ""
     },
@@ -4734,7 +4734,7 @@
         "polygamy (opposite)"
       ],
       "register": "neutral",
-      "learnCount": 0,
+      "learnCount": 1,
       "retired": false,
       "notes": ""
     },
@@ -5303,7 +5303,7 @@
         "disgraceful"
       ],
       "register": "formal",
-      "learnCount": 0,
+      "learnCount": 1,
       "retired": false,
       "notes": ""
     },
@@ -5456,7 +5456,7 @@
         "dwarf"
       ],
       "register": "casual",
-      "learnCount": 0,
+      "learnCount": 1,
       "retired": false,
       "notes": "Note: widely considered offensive when referring to people with dwarfism."
     },
@@ -6073,7 +6073,7 @@
         "take for granted"
       ],
       "register": "formal",
-      "learnCount": 0,
+      "learnCount": 1,
       "retired": false,
       "notes": "To presuppose means to assume something is true in advance, or to require a specific condition to exist before a concept or statement can make sense"
     },
