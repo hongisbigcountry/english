@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "targetMilestones": [
     5,
     10,
@@ -1080,7 +1080,7 @@
         "move on"
       ],
       "register": "casual",
-      "learnCount": 2,
+      "learnCount": 3,
       "retired": false,
       "notes": "User wrote 'Split milk under the bridge,' which mixes two separate idioms: 'water under the bridge' (a past issue no longer worth worrying about) and 'don't cry over spilled milk' (don't be upset over what can't be undone). Corrected and both clarified."
     },
@@ -1607,7 +1607,7 @@
         "go get"
       ],
       "register": "neutral",
-      "learnCount": 2,
+      "learnCount": 3,
       "retired": false,
       "notes": "User note: \"it could fetch a million dollars\" = sell for / achieve a certain value."
     },
@@ -2571,7 +2571,7 @@
         "excessive"
       ],
       "register": "formal",
-      "learnCount": 3,
+      "learnCount": 4,
       "retired": false,
       "notes": ""
     },
@@ -2646,7 +2646,7 @@
         "hiding"
       ],
       "register": "formal",
-      "learnCount": 0,
+      "learnCount": 1,
       "retired": false,
       "notes": ""
     },
@@ -3297,7 +3297,7 @@
         "water-soluble"
       ],
       "register": "technical",
-      "learnCount": 1,
+      "learnCount": 2,
       "retired": false,
       "notes": "User note: capable of being dissolved in a liquid, especially water."
     },
@@ -3704,7 +3704,7 @@
         "mutual exchange"
       ],
       "register": "formal",
-      "learnCount": 0,
+      "learnCount": 1,
       "retired": false,
       "notes": ""
     },
@@ -3979,7 +3979,7 @@
         "provoke"
       ],
       "register": "formal",
-      "learnCount": 0,
+      "learnCount": 1,
       "retired": false,
       "notes": ""
     },
@@ -4168,7 +4168,7 @@
         "classic"
       ],
       "register": "formal",
-      "learnCount": 0,
+      "learnCount": 1,
       "retired": false,
       "notes": ""
     },
@@ -5651,7 +5651,7 @@
         "thrift store"
       ],
       "register": "neutral",
-      "learnCount": 0,
+      "learnCount": 1,
       "retired": false,
       "notes": ""
     },
@@ -5804,7 +5804,7 @@
         "put up scaffolding"
       ],
       "register": "neutral",
-      "learnCount": 0,
+      "learnCount": 1,
       "retired": false,
       "notes": "Scaffolding primarily refers to a temporary elevated framework used in construction to support workers and materials."
     },
