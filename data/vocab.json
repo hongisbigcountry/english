@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-06",
+  "updated": "2026-12-08",
   "targetMilestones": [
     5,
     10,
@@ -514,7 +514,7 @@
         "in a coma"
       ],
       "register": "neutral",
-      "learnCount": 2,
+      "learnCount": 3,
       "retired": false,
       "notes": "User note: coma."
     },
@@ -691,7 +691,7 @@
         "onerous task"
       ],
       "register": "formal",
-      "learnCount": 3,
+      "learnCount": 4,
       "retired": false,
       "notes": ""
     },
@@ -1714,7 +1714,7 @@
         "throw in"
       ],
       "register": "casual",
-      "learnCount": 0,
+      "learnCount": 1,
       "retired": false,
       "notes": ""
     },
@@ -2211,7 +2211,7 @@
         "plod along"
       ],
       "register": "casual",
-      "learnCount": 1,
+      "learnCount": 2,
       "retired": false,
       "notes": ""
     },
@@ -2536,7 +2536,7 @@
         "came to mean"
       ],
       "register": "neutral",
-      "learnCount": 2,
+      "learnCount": 3,
       "retired": false,
       "notes": ""
     },
@@ -2571,7 +2571,7 @@
         "excessive"
       ],
       "register": "formal",
-      "learnCount": 4,
+      "learnCount": 5,
       "retired": false,
       "notes": ""
     },
@@ -3399,7 +3399,7 @@
         "indicate"
       ],
       "register": "formal",
-      "learnCount": 2,
+      "learnCount": 3,
       "retired": false,
       "notes": "User note: to be a direct sign, symbol, or literal representation of something."
     },
@@ -4958,7 +4958,7 @@
         "strength"
       ],
       "register": "neutral",
-      "learnCount": 0,
+      "learnCount": 1,
       "retired": false,
       "notes": ""
     },
@@ -5111,7 +5111,7 @@
         "mistake"
       ],
       "register": "casual",
-      "learnCount": 0,
+      "learnCount": 1,
       "retired": false,
       "notes": ""
     },
@@ -6301,7 +6301,7 @@
         "poach talent"
       ],
       "register": "neutral",
-      "learnCount": 0,
+      "learnCount": 1,
       "retired": false,
       "notes": "The illegal hunting, killing, or capturing of wild animals"
     },
