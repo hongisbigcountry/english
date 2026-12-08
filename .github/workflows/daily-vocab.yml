@@ -1,11 +1,11 @@
-# Daily vocab push: picks 10 words at 8:00am America/Los_Angeles, commits counts, sends an ntfy push.
-# Two crons cover PST/PDT; scripts/pick_daily.py decides which one acts.
+# Daily vocab push at 8:00am America/Los_Angeles.
+# GitHub cron starts runs hours late, so runs fire every 3h; scripts/pick_daily.py prepares the next
+# 8:00am push the evening before and ntfy holds it until exactly 8:00 (At: header).
 name: daily-vocab
 
 on:
   schedule:
-    - cron: "0 15 * * *"
-    - cron: "0 16 * * *"
+    - cron: "23 */3 * * *"
   workflow_dispatch:
 
 permissions:
@@ -34,7 +34,8 @@ jobs:
           if [ "$(head -n1 out.txt)" = "SEND" ]; then
             echo "send=true" >> "$GITHUB_OUTPUT"
             echo "ids=$(sed -n 2p out.txt)" >> "$GITHUB_OUTPUT"
-            tail -n +3 out.txt > body.txt
+            echo "at=$(sed -n 3p out.txt)" >> "$GITHUB_OUTPUT"
+            tail -n +4 out.txt > body.txt
           fi
 
       - name: Commit and push
@@ -52,8 +53,9 @@ jobs:
         env:
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
           IDS: ${{ steps.pick.outputs.ids }}
+          AT: ${{ steps.pick.outputs.at }}
         run: |
-          curl -fsS \
+          curl -fsS ${AT:+-H "At: $AT"} \
             -H "Title: Today's 10 words" \
             -H "Click: ${SITE_URL}?ids=${IDS}" \
             -H "Tags: books" \

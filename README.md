@@ -4,6 +4,7 @@ Vocabulary + speaking drills built around one **notation engine** (pausing · wo
 
 - **Site:** https://hongisbigcountry.github.io/english/ — **Today** (the day's 10 words) · **Pitches** · **Browse**
 - **Daily push:** 8:00am Pacific, ntfy notification with 10 words; tap it to open Today. No model runs in the daily loop.
+  The words are picked the evening before (GitHub's cron runs late) and ntfy holds the push until exactly 8:00.
 
 ## Layout
 

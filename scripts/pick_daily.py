@@ -5,16 +5,19 @@ Stdlib only. Run by .github/workflows/daily-vocab.yml (which handles commit/push
 Selection = 1 highest-learnCount non-retired word (random tie-break) + 9 random others.
 A word is auto-retired once its learnCount reaches RETIRE_AT (7).
 
-Exit code 0 with "SKIP" on stdout's first line when nothing should be sent (not 8am LA / already sent).
-Env:
-  SCHEDULE  the cron string that fired (empty for manual runs → always acts)
-  NOW_UTC   optional ISO timestamp override for testing
+GitHub cron runs can start hours late, so scheduled runs prepare the NEXT 8:00am push ahead of time
+and print a unix timestamp; the workflow hands it to ntfy ("At:" header), which delivers at exactly 8:00.
+  - 20:00–08:00 PT: prepare the coming 8:00am push (once per date).
+  - 08:00–20:00 PT and today's push not prepared (all runs failed/late): send now.
+  - Manual runs (no SCHEDULE) always pick and send immediately.
+Stdout: "SKIP ..." | "SEND" / ids csv / at-timestamp-or-empty / message lines.
+Env: SCHEDULE (cron string that fired; empty = manual), NOW_UTC (optional ISO override for testing).
 """
 import json
 import os
 import random
 import sys
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
@@ -26,13 +29,16 @@ N = 10
 RETIRE_AT = 7
 
 
-def should_run(schedule: str, now_utc: datetime) -> bool:
-    """For scheduled runs, act only for the cron whose UTC hour is 8am in LA today (DST-safe, delay-tolerant)."""
-    if not schedule:
-        return True
-    cron_hour = int(schedule.split()[1])
-    fired = now_utc.replace(hour=cron_hour, minute=0, second=0, microsecond=0)
-    return fired.astimezone(TZ).hour == 8
+def plan(manual: bool, now_utc: datetime):
+    """Return (target_date, deliver_at_unix_or_None)."""
+    now = now_utc.astimezone(TZ)
+    if manual:
+        return now.date(), None
+    day = now.date() + timedelta(days=1 if now.hour >= 20 else 0)
+    eight = datetime(day.year, day.month, day.day, 8, tzinfo=TZ)  # wall-clock 8:00, DST-safe
+    if now < eight:
+        return day, int(eight.timestamp())
+    return day, None  # 08:00–20:00 and not yet prepared: send now
 
 
 def pick(entries: list, n: int) -> list:
@@ -51,14 +57,11 @@ def caps(e: dict) -> str:
 
 def main() -> None:
     now = datetime.fromisoformat(os.environ["NOW_UTC"]) if os.environ.get("NOW_UTC") else datetime.now(timezone.utc)
-    schedule = os.environ.get("SCHEDULE", "").strip()
-    date = now.astimezone(TZ).date().isoformat()
-
-    if not should_run(schedule, now):
-        print("SKIP not 8am in America/Los_Angeles")
-        return
-    if schedule and TODAY.exists() and json.loads(TODAY.read_text()).get("date") == date:
-        print("SKIP already sent today")
+    manual = not os.environ.get("SCHEDULE", "").strip()
+    date_obj, at = plan(manual, now)
+    date = date_obj.isoformat()
+    if not manual and TODAY.exists() and json.loads(TODAY.read_text()).get("date") == date:
+        print(f"SKIP already prepared for {date}")
         return
 
     data = json.loads(VOCAB.read_text())
@@ -81,6 +84,7 @@ def main() -> None:
         lines.append("✅ retired (hit 7): " + ", ".join(by_id[i]["term"] for i in retired))
     print("SEND")
     print(",".join(e["id"] for e in chosen))
+    print(at or "")
     print("\n".join(lines))
 
 
