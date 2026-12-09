@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "targetMilestones": [
     5,
     10,
@@ -549,7 +549,7 @@
         "craze"
       ],
       "register": "neutral",
-      "learnCount": 0,
+      "learnCount": 1,
       "retired": false,
       "notes": "User note: 조증; hallmark = a persistently elevated, expansive, or irritable mood paired with abnormally high energy."
     },
@@ -1115,7 +1115,7 @@
         "give me some leeway"
       ],
       "register": "casual",
-      "learnCount": 2,
+      "learnCount": 3,
       "retired": false,
       "notes": "Means give some leeway/slack/latitude. (Note: 'give someone enough rope to hang themselves' is a different, contrasting idiom about letting someone cause their own downfall.)"
     },
@@ -1292,7 +1292,7 @@
         "hasty"
       ],
       "register": "neutral",
-      "learnCount": 2,
+      "learnCount": 3,
       "retired": false,
       "notes": "rash here is the adjective = hasty; unrelated to the skin-rash noun."
     },
@@ -2571,7 +2571,7 @@
         "excessive"
       ],
       "register": "formal",
-      "learnCount": 5,
+      "learnCount": 6,
       "retired": false,
       "notes": ""
     },
@@ -2609,7 +2609,7 @@
         "take away"
       ],
       "register": "neutral",
-      "learnCount": 0,
+      "learnCount": 1,
       "retired": false,
       "notes": "Stress on first syllable (CONfiscate) per Type-2 '-ate' suffix rule: count back two syllables from -ate."
     },
@@ -2680,7 +2680,7 @@
         "uninspired"
       ],
       "register": "neutral",
-      "learnCount": 0,
+      "learnCount": 1,
       "retired": false,
       "notes": ""
     },
@@ -4277,7 +4277,7 @@
         "refer to"
       ],
       "register": "formal",
-      "learnCount": 0,
+      "learnCount": 1,
       "retired": false,
       "notes": ""
     },
@@ -4388,7 +4388,7 @@
         "downers"
       ],
       "register": "technical",
-      "learnCount": 0,
+      "learnCount": 1,
       "retired": false,
       "notes": ""
     },
@@ -4542,7 +4542,7 @@
         "atrocious"
       ],
       "register": "neutral",
-      "learnCount": 0,
+      "learnCount": 1,
       "retired": false,
       "notes": ""
     },
@@ -6457,7 +6457,7 @@
         "bustling"
       ],
       "register": "neutral",
-      "learnCount": 0,
+      "learnCount": 1,
       "retired": false,
       "notes": ""
     },
