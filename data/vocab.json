@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "targetMilestones": [
     5,
     10,
@@ -73,7 +73,7 @@
         "kitchen tongs"
       ],
       "register": "neutral",
-      "learnCount": 0,
+      "learnCount": 1,
       "retired": false,
       "notes": ""
     },
@@ -373,7 +373,7 @@
         "brewed beverage"
       ],
       "register": "formal",
-      "learnCount": 1,
+      "learnCount": 2,
       "retired": false,
       "notes": ""
     },
@@ -2211,7 +2211,7 @@
         "plod along"
       ],
       "register": "casual",
-      "learnCount": 2,
+      "learnCount": 3,
       "retired": false,
       "notes": ""
     },
@@ -2246,7 +2246,7 @@
         "resent"
       ],
       "register": "neutral",
-      "learnCount": 1,
+      "learnCount": 2,
       "retired": false,
       "notes": ""
     },
@@ -2571,8 +2571,8 @@
         "excessive"
       ],
       "register": "formal",
-      "learnCount": 6,
-      "retired": false,
+      "learnCount": 7,
+      "retired": true,
       "notes": ""
     },
     {
@@ -2680,7 +2680,7 @@
         "uninspired"
       ],
       "register": "neutral",
-      "learnCount": 1,
+      "learnCount": 2,
       "retired": false,
       "notes": ""
     },
@@ -4092,7 +4092,7 @@
         "askew"
       ],
       "register": "neutral",
-      "learnCount": 0,
+      "learnCount": 1,
       "retired": false,
       "notes": ""
     },
@@ -4503,7 +4503,7 @@
         "servile"
       ],
       "register": "formal",
-      "learnCount": 1,
+      "learnCount": 2,
       "retired": false,
       "notes": ""
     },
@@ -6073,7 +6073,7 @@
         "take for granted"
       ],
       "register": "formal",
-      "learnCount": 1,
+      "learnCount": 2,
       "retired": false,
       "notes": "To presuppose means to assume something is true in advance, or to require a specific condition to exist before a concept or statement can make sense"
     },
@@ -6111,7 +6111,7 @@
         "suggestive of"
       ],
       "register": "formal",
-      "learnCount": 0,
+      "learnCount": 1,
       "retired": false,
       "notes": ""
     },
