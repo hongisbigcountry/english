@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "targetMilestones": [
     5,
     10,
@@ -73,7 +73,7 @@
         "kitchen tongs"
       ],
       "register": "neutral",
-      "learnCount": 1,
+      "learnCount": 2,
       "retired": false,
       "notes": ""
     },
@@ -691,7 +691,7 @@
         "onerous task"
       ],
       "register": "formal",
-      "learnCount": 4,
+      "learnCount": 5,
       "retired": false,
       "notes": ""
     },
@@ -726,7 +726,7 @@
         "toughen up"
       ],
       "register": "slang",
-      "learnCount": 1,
+      "learnCount": 2,
       "retired": false,
       "notes": "Informal/crude slang; equivalent to 'man up.' Best kept to casual conversation among friends."
     },
@@ -2429,7 +2429,7 @@
         "whorehouse"
       ],
       "register": "neutral",
-      "learnCount": 0,
+      "learnCount": 1,
       "retired": false,
       "notes": "User wrote plural 'brothels'; lemma is 'brothel'."
     },
@@ -2680,7 +2680,7 @@
         "uninspired"
       ],
       "register": "neutral",
-      "learnCount": 2,
+      "learnCount": 3,
       "retired": false,
       "notes": ""
     },
@@ -3095,7 +3095,7 @@
         "set in one's ways"
       ],
       "register": "neutral",
-      "learnCount": 0,
+      "learnCount": 1,
       "retired": false,
       "notes": "User note: someone firmly set in their beliefs or ways."
     },
@@ -3473,7 +3473,7 @@
         "protection racket"
       ],
       "register": "neutral",
-      "learnCount": 2,
+      "learnCount": 3,
       "retired": false,
       "notes": "From reviewing \"extortion\" — racket = an illegal/dishonest money-making scheme."
     },
@@ -3628,7 +3628,7 @@
         "imagine"
       ],
       "register": "neutral",
-      "learnCount": 1,
+      "learnCount": 2,
       "retired": false,
       "notes": ""
     },
@@ -5382,7 +5382,7 @@
         "burst in"
       ],
       "register": "neutral",
-      "learnCount": 0,
+      "learnCount": 1,
       "retired": false,
       "notes": ""
     },
@@ -5804,7 +5804,7 @@
         "put up scaffolding"
       ],
       "register": "neutral",
-      "learnCount": 1,
+      "learnCount": 2,
       "retired": false,
       "notes": "Scaffolding primarily refers to a temporary elevated framework used in construction to support workers and materials."
     },
