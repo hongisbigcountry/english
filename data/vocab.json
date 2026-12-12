@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "targetMilestones": [
     5,
     10,
@@ -514,7 +514,7 @@
         "in a coma"
       ],
       "register": "neutral",
-      "learnCount": 3,
+      "learnCount": 4,
       "retired": false,
       "notes": "User note: coma."
     },
@@ -691,7 +691,7 @@
         "onerous task"
       ],
       "register": "formal",
-      "learnCount": 5,
+      "learnCount": 6,
       "retired": false,
       "notes": ""
     },
@@ -1466,7 +1466,7 @@
         "in vain"
       ],
       "register": "literary",
-      "learnCount": 0,
+      "learnCount": 1,
       "retired": false,
       "notes": ""
     },
@@ -1714,7 +1714,7 @@
         "throw in"
       ],
       "register": "casual",
-      "learnCount": 1,
+      "learnCount": 2,
       "retired": false,
       "notes": ""
     },
@@ -2646,7 +2646,7 @@
         "hiding"
       ],
       "register": "formal",
-      "learnCount": 1,
+      "learnCount": 2,
       "retired": false,
       "notes": ""
     },
@@ -3704,7 +3704,7 @@
         "mutual exchange"
       ],
       "register": "formal",
-      "learnCount": 1,
+      "learnCount": 2,
       "retired": false,
       "notes": ""
     },
@@ -4092,7 +4092,7 @@
         "askew"
       ],
       "register": "neutral",
-      "learnCount": 1,
+      "learnCount": 2,
       "retired": false,
       "notes": ""
     },
@@ -4239,7 +4239,7 @@
         "machinery"
       ],
       "register": "formal",
-      "learnCount": 1,
+      "learnCount": 2,
       "retired": false,
       "notes": ""
     },
@@ -4845,7 +4845,7 @@
         "wasteful"
       ],
       "register": "literary",
-      "learnCount": 0,
+      "learnCount": 1,
       "retired": false,
       "notes": ""
     },
@@ -6375,7 +6375,7 @@
         "blame something on"
       ],
       "register": "neutral",
-      "learnCount": 0,
+      "learnCount": 1,
       "retired": false,
       "notes": "Hong wrote 'In part for'; example: Cuban officials blame U.S. sanctions in part for the failing water system"
     },
