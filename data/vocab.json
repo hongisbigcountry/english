@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "targetMilestones": [
     5,
     10,
@@ -373,7 +373,7 @@
         "brewed beverage"
       ],
       "register": "formal",
-      "learnCount": 2,
+      "learnCount": 3,
       "retired": false,
       "notes": ""
     },
@@ -691,8 +691,8 @@
         "onerous task"
       ],
       "register": "formal",
-      "learnCount": 6,
-      "retired": false,
+      "learnCount": 7,
+      "retired": true,
       "notes": ""
     },
     {
@@ -2501,7 +2501,7 @@
         "washeteria"
       ],
       "register": "neutral",
-      "learnCount": 2,
+      "learnCount": 3,
       "retired": false,
       "notes": "User wrote plural 'laundromats'; lemma is 'laundromat'."
     },
@@ -2751,7 +2751,7 @@
         "pretentious"
       ],
       "register": "neutral",
-      "learnCount": 1,
+      "learnCount": 2,
       "retired": false,
       "notes": ""
     },
@@ -3196,7 +3196,7 @@
         "quit"
       ],
       "register": "casual",
-      "learnCount": 0,
+      "learnCount": 1,
       "retired": false,
       "notes": "User note: stop doing / commit to abstaining from something."
     },
@@ -3473,7 +3473,7 @@
         "protection racket"
       ],
       "register": "neutral",
-      "learnCount": 3,
+      "learnCount": 4,
       "retired": false,
       "notes": "From reviewing \"extortion\" — racket = an illegal/dishonest money-making scheme."
     },
@@ -3586,7 +3586,7 @@
         "punctuated by"
       ],
       "register": "neutral",
-      "learnCount": 0,
+      "learnCount": 1,
       "retired": false,
       "notes": ""
     },
@@ -4845,7 +4845,7 @@
         "wasteful"
       ],
       "register": "literary",
-      "learnCount": 1,
+      "learnCount": 2,
       "retired": false,
       "notes": ""
     },
@@ -5303,7 +5303,7 @@
         "disgraceful"
       ],
       "register": "formal",
-      "learnCount": 1,
+      "learnCount": 2,
       "retired": false,
       "notes": ""
     },
@@ -6840,7 +6840,7 @@
         "flee the scene"
       ],
       "register": "neutral",
-      "learnCount": 0,
+      "learnCount": 1,
       "retired": false,
       "notes": ""
     },
