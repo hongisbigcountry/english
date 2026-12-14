@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "targetMilestones": [
     5,
     10,
@@ -514,7 +514,7 @@
         "in a coma"
       ],
       "register": "neutral",
-      "learnCount": 4,
+      "learnCount": 5,
       "retired": false,
       "notes": "User note: coma."
     },
@@ -1537,7 +1537,7 @@
         "baubles"
       ],
       "register": "neutral",
-      "learnCount": 1,
+      "learnCount": 2,
       "retired": false,
       "notes": ""
     },
@@ -2175,7 +2175,7 @@
         "dominate the market"
       ],
       "register": "casual",
-      "learnCount": 1,
+      "learnCount": 2,
       "retired": false,
       "notes": "banal platitude = a trite, unoriginal remark delivered as if profound."
     },
@@ -2429,7 +2429,7 @@
         "whorehouse"
       ],
       "register": "neutral",
-      "learnCount": 1,
+      "learnCount": 2,
       "retired": false,
       "notes": "User wrote plural 'brothels'; lemma is 'brothel'."
     },
@@ -2466,7 +2466,7 @@
         "racketeering"
       ],
       "register": "neutral",
-      "learnCount": 1,
+      "learnCount": 2,
       "retired": false,
       "notes": ""
     },
@@ -3363,7 +3363,7 @@
         "self-restraint"
       ],
       "register": "neutral",
-      "learnCount": 1,
+      "learnCount": 2,
       "retired": false,
       "notes": "User note: a mental/psychological restraint that stops you expressing thoughts, emotions, or desires freely."
     },
@@ -3510,7 +3510,7 @@
         "prone to"
       ],
       "register": "neutral",
-      "learnCount": 1,
+      "learnCount": 2,
       "retired": false,
       "notes": ""
     },
@@ -3664,7 +3664,7 @@
         "nitwit"
       ],
       "register": "casual",
-      "learnCount": 0,
+      "learnCount": 1,
       "retired": false,
       "notes": ""
     },
@@ -3861,7 +3861,7 @@
         "honey trap"
       ],
       "register": "neutral",
-      "learnCount": 0,
+      "learnCount": 1,
       "retired": false,
       "notes": ""
     },
@@ -4578,7 +4578,7 @@
         "mosaic"
       ],
       "register": "literary",
-      "learnCount": 0,
+      "learnCount": 1,
       "retired": false,
       "notes": ""
     },
