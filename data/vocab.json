@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "targetMilestones": [
     5,
     10,
@@ -514,7 +514,7 @@
         "in a coma"
       ],
       "register": "neutral",
-      "learnCount": 5,
+      "learnCount": 6,
       "retired": false,
       "notes": "User note: coma."
     },
@@ -1537,7 +1537,7 @@
         "baubles"
       ],
       "register": "neutral",
-      "learnCount": 2,
+      "learnCount": 3,
       "retired": false,
       "notes": ""
     },
@@ -1572,7 +1572,7 @@
         "traces"
       ],
       "register": "neutral",
-      "learnCount": 0,
+      "learnCount": 1,
       "retired": false,
       "notes": ""
     },
@@ -1926,7 +1926,7 @@
         "massive"
       ],
       "register": "neutral",
-      "learnCount": 0,
+      "learnCount": 1,
       "retired": false,
       "notes": ""
     },
@@ -2139,7 +2139,7 @@
         "rush"
       ],
       "register": "neutral",
-      "learnCount": 0,
+      "learnCount": 1,
       "retired": false,
       "notes": ""
     },
@@ -2175,7 +2175,7 @@
         "dominate the market"
       ],
       "register": "casual",
-      "learnCount": 2,
+      "learnCount": 3,
       "retired": false,
       "notes": "banal platitude = a trite, unoriginal remark delivered as if profound."
     },
@@ -2680,7 +2680,7 @@
         "uninspired"
       ],
       "register": "neutral",
-      "learnCount": 3,
+      "learnCount": 4,
       "retired": false,
       "notes": ""
     },
@@ -3159,7 +3159,7 @@
         "sex"
       ],
       "register": "slang",
-      "learnCount": 2,
+      "learnCount": 3,
       "retired": false,
       "notes": "User note: slang for sex."
     },
@@ -3399,7 +3399,7 @@
         "indicate"
       ],
       "register": "formal",
-      "learnCount": 3,
+      "learnCount": 4,
       "retired": false,
       "notes": "User note: to be a direct sign, symbol, or literal representation of something."
     },
@@ -6034,7 +6034,7 @@
         "stretcher-bearer"
       ],
       "register": "neutral",
-      "learnCount": 0,
+      "learnCount": 1,
       "retired": false,
       "notes": ""
     },
