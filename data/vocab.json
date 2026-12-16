@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "targetMilestones": [
     5,
     10,
@@ -307,7 +307,7 @@
         "contaminant"
       ],
       "register": "technical",
-      "learnCount": 0,
+      "learnCount": 1,
       "retired": false,
       "notes": ""
     },
@@ -514,8 +514,8 @@
         "in a coma"
       ],
       "register": "neutral",
-      "learnCount": 6,
-      "retired": false,
+      "learnCount": 7,
+      "retired": true,
       "notes": "User note: coma."
     },
     {
@@ -2068,7 +2068,7 @@
         "hinder"
       ],
       "register": "formal",
-      "learnCount": 1,
+      "learnCount": 2,
       "retired": false,
       "notes": ""
     },
@@ -2858,7 +2858,7 @@
         "take on"
       ],
       "register": "neutral",
-      "learnCount": 0,
+      "learnCount": 1,
       "retired": false,
       "notes": "Distinction entry contrasting adopt (take on) vs adapt (adjust)."
     },
@@ -3438,7 +3438,7 @@
         "upscale"
       ],
       "register": "neutral",
-      "learnCount": 0,
+      "learnCount": 1,
       "retired": false,
       "notes": ""
     },
@@ -5111,7 +5111,7 @@
         "mistake"
       ],
       "register": "casual",
-      "learnCount": 1,
+      "learnCount": 2,
       "retired": false,
       "notes": ""
     },
@@ -5419,7 +5419,7 @@
         "mainly about"
       ],
       "register": "formal",
-      "learnCount": 0,
+      "learnCount": 1,
       "retired": false,
       "notes": ""
     },
@@ -6111,7 +6111,7 @@
         "suggestive of"
       ],
       "register": "formal",
-      "learnCount": 1,
+      "learnCount": 2,
       "retired": false,
       "notes": ""
     },
@@ -6147,7 +6147,7 @@
         "white elephant"
       ],
       "register": "casual",
-      "learnCount": 0,
+      "learnCount": 1,
       "retired": false,
       "notes": ""
     },
@@ -6766,7 +6766,7 @@
         "of course"
       ],
       "register": "neutral",
-      "learnCount": 0,
+      "learnCount": 1,
       "retired": false,
       "notes": "\"by all means\" is a polite idiom used to give strong permission or enthusiastic agreement. It essentially means \"certainly,\" \"absolutely,\" or \"do not hesitate.\""
     },
