@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "targetMilestones": [
     5,
     10,
@@ -307,7 +307,7 @@
         "contaminant"
       ],
       "register": "technical",
-      "learnCount": 1,
+      "learnCount": 2,
       "retired": false,
       "notes": ""
     },
@@ -1926,7 +1926,7 @@
         "massive"
       ],
       "register": "neutral",
-      "learnCount": 1,
+      "learnCount": 2,
       "retired": false,
       "notes": ""
     },
@@ -2680,7 +2680,7 @@
         "uninspired"
       ],
       "register": "neutral",
-      "learnCount": 4,
+      "learnCount": 5,
       "retired": false,
       "notes": ""
     },
@@ -2715,7 +2715,7 @@
         "person with schizophrenia"
       ],
       "register": "technical",
-      "learnCount": 1,
+      "learnCount": 2,
       "retired": false,
       "notes": "Clinical term kept factual and neutral; note person-first phrasing preference added to meaning."
     },
@@ -2751,7 +2751,7 @@
         "pretentious"
       ],
       "register": "neutral",
-      "learnCount": 2,
+      "learnCount": 3,
       "retired": false,
       "notes": ""
     },
@@ -3196,7 +3196,7 @@
         "quit"
       ],
       "register": "casual",
-      "learnCount": 1,
+      "learnCount": 2,
       "retired": false,
       "notes": "User note: stop doing / commit to abstaining from something."
     },
@@ -4807,7 +4807,7 @@
         "allegory"
       ],
       "register": "literary",
-      "learnCount": 1,
+      "learnCount": 2,
       "retired": false,
       "notes": ""
     },
@@ -5609,7 +5609,7 @@
         "blow money on"
       ],
       "register": "casual",
-      "learnCount": 0,
+      "learnCount": 1,
       "retired": false,
       "notes": ""
     },
@@ -6034,7 +6034,7 @@
         "stretcher-bearer"
       ],
       "register": "neutral",
-      "learnCount": 1,
+      "learnCount": 2,
       "retired": false,
       "notes": ""
     },
@@ -6261,7 +6261,7 @@
         "aggravate"
       ],
       "register": "formal",
-      "learnCount": 1,
+      "learnCount": 2,
       "retired": false,
       "notes": ""
     },
