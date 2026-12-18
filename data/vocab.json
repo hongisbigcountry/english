@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "targetMilestones": [
     5,
     10,
@@ -726,7 +726,7 @@
         "toughen up"
       ],
       "register": "slang",
-      "learnCount": 2,
+      "learnCount": 3,
       "retired": false,
       "notes": "Informal/crude slang; equivalent to 'man up.' Best kept to casual conversation among friends."
     },
@@ -1821,7 +1821,7 @@
         "hang in there"
       ],
       "register": "casual",
-      "learnCount": 0,
+      "learnCount": 1,
       "retired": false,
       "notes": ""
     },
@@ -1892,7 +1892,7 @@
         "asphalt"
       ],
       "register": "neutral",
-      "learnCount": 1,
+      "learnCount": 2,
       "retired": false,
       "notes": ""
     },
@@ -2609,7 +2609,7 @@
         "take away"
       ],
       "register": "neutral",
-      "learnCount": 1,
+      "learnCount": 2,
       "retired": false,
       "notes": "Stress on first syllable (CONfiscate) per Type-2 '-ate' suffix rule: count back two syllables from -ate."
     },
@@ -2680,7 +2680,7 @@
         "uninspired"
       ],
       "register": "neutral",
-      "learnCount": 5,
+      "learnCount": 6,
       "retired": false,
       "notes": ""
     },
@@ -2925,7 +2925,7 @@
         "it hit me"
       ],
       "register": "neutral",
-      "learnCount": 1,
+      "learnCount": 2,
       "retired": false,
       "notes": "User note: it becomes realized/clear to someone; example \"it dawns on him\"."
     },
@@ -2957,7 +2957,7 @@
         "homicide"
       ],
       "register": "technical",
-      "learnCount": 1,
+      "learnCount": 2,
       "retired": false,
       "notes": ""
     },
@@ -3586,7 +3586,7 @@
         "punctuated by"
       ],
       "register": "neutral",
-      "learnCount": 1,
+      "learnCount": 2,
       "retired": false,
       "notes": ""
     },
@@ -4388,7 +4388,7 @@
         "downers"
       ],
       "register": "technical",
-      "learnCount": 1,
+      "learnCount": 2,
       "retired": false,
       "notes": ""
     },
@@ -5570,7 +5570,7 @@
         "sleep-deprived"
       ],
       "register": "neutral",
-      "learnCount": 0,
+      "learnCount": 1,
       "retired": false,
       "notes": ""
     },
