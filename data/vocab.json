@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "targetMilestones": [
     5,
     10,
@@ -585,7 +585,7 @@
         "insolvency"
       ],
       "register": "formal",
-      "learnCount": 1,
+      "learnCount": 2,
       "retired": false,
       "notes": ""
     },
@@ -1363,7 +1363,7 @@
         "sell-off"
       ],
       "register": "neutral",
-      "learnCount": 0,
+      "learnCount": 1,
       "retired": false,
       "notes": ""
     },
@@ -1678,7 +1678,7 @@
         "loading ramp"
       ],
       "register": "neutral",
-      "learnCount": 2,
+      "learnCount": 3,
       "retired": false,
       "notes": "User note: 경사로 — a sloped surface."
     },
@@ -2031,7 +2031,7 @@
         "bad posture"
       ],
       "register": "neutral",
-      "learnCount": 0,
+      "learnCount": 1,
       "retired": false,
       "notes": ""
     },
@@ -2680,8 +2680,8 @@
         "uninspired"
       ],
       "register": "neutral",
-      "learnCount": 6,
-      "retired": false,
+      "learnCount": 7,
+      "retired": true,
       "notes": ""
     },
     {
@@ -2788,7 +2788,7 @@
         "clench your jaw"
       ],
       "register": "neutral",
-      "learnCount": 0,
+      "learnCount": 1,
       "retired": false,
       "notes": "User typo 'Cleanched Fist' corrected to 'clenched fist'."
     },
@@ -2823,7 +2823,7 @@
         "mind game"
       ],
       "register": "slang",
-      "learnCount": 1,
+      "learnCount": 2,
       "retired": false,
       "notes": "Short for 'psychological operation'; pronounced SY-op."
     },
@@ -4578,7 +4578,7 @@
         "mosaic"
       ],
       "register": "literary",
-      "learnCount": 1,
+      "learnCount": 2,
       "retired": false,
       "notes": ""
     },
@@ -5493,7 +5493,7 @@
         "destitute"
       ],
       "register": "formal",
-      "learnCount": 0,
+      "learnCount": 1,
       "retired": false,
       "notes": ""
     },
@@ -5687,7 +5687,7 @@
         "tightly wound"
       ],
       "register": "neutral",
-      "learnCount": 0,
+      "learnCount": 1,
       "retired": false,
       "notes": "\"Highly strung\" (or \"high-strung\" in North American English) describes someone who is very nervous, tense, sensitive, and easily upset"
     },

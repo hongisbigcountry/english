@@ -1,16 +1,18 @@
 {
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "ids": [
     "lackluster",
-    "depressants",
-    "manslaughter",
-    "punctuated",
-    "deprive",
-    "it-dawns-on-someone",
-    "keep-on-trucking",
-    "tarmac",
-    "sack-up",
-    "confiscate"
+    "ramp",
+    "fire-sale",
+    "indigent",
+    "solvency",
+    "psyop",
+    "highly-strung",
+    "slouching",
+    "tapestry",
+    "clenched-fist"
   ],
-  "retired": []
+  "retired": [
+    "lackluster"
+  ]
 }
