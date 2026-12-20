@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "targetMilestones": [
     5,
     10,
@@ -373,7 +373,7 @@
         "brewed beverage"
       ],
       "register": "formal",
-      "learnCount": 3,
+      "learnCount": 4,
       "retired": false,
       "notes": ""
     },
@@ -726,7 +726,7 @@
         "toughen up"
       ],
       "register": "slang",
-      "learnCount": 3,
+      "learnCount": 4,
       "retired": false,
       "notes": "Informal/crude slang; equivalent to 'man up.' Best kept to casual conversation among friends."
     },
@@ -1821,7 +1821,7 @@
         "hang in there"
       ],
       "register": "casual",
-      "learnCount": 1,
+      "learnCount": 2,
       "retired": false,
       "notes": ""
     },
@@ -1892,7 +1892,7 @@
         "asphalt"
       ],
       "register": "neutral",
-      "learnCount": 2,
+      "learnCount": 3,
       "retired": false,
       "notes": ""
     },
@@ -2031,7 +2031,7 @@
         "bad posture"
       ],
       "register": "neutral",
-      "learnCount": 1,
+      "learnCount": 2,
       "retired": false,
       "notes": ""
     },
@@ -3265,7 +3265,7 @@
         "constant"
       ],
       "register": "technical",
-      "learnCount": 1,
+      "learnCount": 2,
       "retired": false,
       "notes": "User note: a numerical/constant value placed before and multiplying a variable, e.g. the 5 in 5x."
     },
@@ -3363,7 +3363,7 @@
         "self-restraint"
       ],
       "register": "neutral",
-      "learnCount": 2,
+      "learnCount": 3,
       "retired": false,
       "notes": "User note: a mental/psychological restraint that stops you expressing thoughts, emotions, or desires freely."
     },
@@ -3473,7 +3473,7 @@
         "protection racket"
       ],
       "register": "neutral",
-      "learnCount": 4,
+      "learnCount": 5,
       "retired": false,
       "notes": "From reviewing \"extortion\" — racket = an illegal/dishonest money-making scheme."
     },
@@ -5382,7 +5382,7 @@
         "burst in"
       ],
       "register": "neutral",
-      "learnCount": 1,
+      "learnCount": 2,
       "retired": false,
       "notes": ""
     },
@@ -6766,7 +6766,7 @@
         "of course"
       ],
       "register": "neutral",
-      "learnCount": 1,
+      "learnCount": 2,
       "retired": false,
       "notes": "\"by all means\" is a polite idiom used to give strong permission or enthusiastic agreement. It essentially means \"certainly,\" \"absolutely,\" or \"do not hesitate.\""
     },
