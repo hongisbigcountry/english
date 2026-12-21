@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "targetMilestones": [
     5,
     10,
@@ -936,7 +936,7 @@
         "epiphany"
       ],
       "register": "neutral",
-      "learnCount": 0,
+      "learnCount": 1,
       "retired": false,
       "notes": ""
     },
@@ -1994,7 +1994,7 @@
         "digestive issues"
       ],
       "register": "neutral",
-      "learnCount": 0,
+      "learnCount": 1,
       "retired": false,
       "notes": ""
     },
@@ -3297,7 +3297,7 @@
         "water-soluble"
       ],
       "register": "technical",
-      "learnCount": 2,
+      "learnCount": 3,
       "retired": false,
       "notes": "User note: capable of being dissolved in a liquid, especially water."
     },
@@ -3363,7 +3363,7 @@
         "self-restraint"
       ],
       "register": "neutral",
-      "learnCount": 3,
+      "learnCount": 4,
       "retired": false,
       "notes": "User note: a mental/psychological restraint that stops you expressing thoughts, emotions, or desires freely."
     },
@@ -3473,7 +3473,7 @@
         "protection racket"
       ],
       "register": "neutral",
-      "learnCount": 5,
+      "learnCount": 6,
       "retired": false,
       "notes": "From reviewing \"extortion\" — racket = an illegal/dishonest money-making scheme."
     },
@@ -3822,7 +3822,7 @@
         "storm off"
       ],
       "register": "casual",
-      "learnCount": 1,
+      "learnCount": 2,
       "retired": false,
       "notes": ""
     },
@@ -3979,7 +3979,7 @@
         "provoke"
       ],
       "register": "formal",
-      "learnCount": 1,
+      "learnCount": 2,
       "retired": false,
       "notes": ""
     },
@@ -5072,7 +5072,7 @@
         "elated"
       ],
       "register": "formal",
-      "learnCount": 0,
+      "learnCount": 1,
       "retired": false,
       "notes": ""
     },
@@ -5804,7 +5804,7 @@
         "put up scaffolding"
       ],
       "register": "neutral",
-      "learnCount": 2,
+      "learnCount": 3,
       "retired": false,
       "notes": "Scaffolding primarily refers to a temporary elevated framework used in construction to support workers and materials."
     },
@@ -6694,7 +6694,7 @@
         "the streets"
       ],
       "register": "slang",
-      "learnCount": 0,
+      "learnCount": 1,
       "retired": false,
       "notes": "slang sense: illegal drug trade, street hustling, or the neighborhood environment where these activities take place"
     },
