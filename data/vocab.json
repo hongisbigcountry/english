@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "targetMilestones": [
     5,
     10,
@@ -209,7 +209,7 @@
         "monitoring"
       ],
       "register": "formal",
-      "learnCount": 0,
+      "learnCount": 1,
       "retired": false,
       "notes": ""
     },
@@ -828,7 +828,7 @@
         "about as good as it gets"
       ],
       "register": "casual",
-      "learnCount": 1,
+      "learnCount": 2,
       "retired": false,
       "notes": "Interpreted as 'about as motivated as could reasonably be expected.' 'In the neighborhood' here means 'in the right ballpark / roughly in that range,' not a literal place."
     },
@@ -1607,7 +1607,7 @@
         "go get"
       ],
       "register": "neutral",
-      "learnCount": 3,
+      "learnCount": 4,
       "retired": false,
       "notes": "User note: \"it could fetch a million dollars\" = sell for / achieve a certain value."
     },
@@ -1821,7 +1821,7 @@
         "hang in there"
       ],
       "register": "casual",
-      "learnCount": 2,
+      "learnCount": 3,
       "retired": false,
       "notes": ""
     },
@@ -2957,7 +2957,7 @@
         "homicide"
       ],
       "register": "technical",
-      "learnCount": 2,
+      "learnCount": 3,
       "retired": false,
       "notes": ""
     },
@@ -3438,7 +3438,7 @@
         "upscale"
       ],
       "register": "neutral",
-      "learnCount": 1,
+      "learnCount": 2,
       "retired": false,
       "notes": ""
     },
@@ -3473,8 +3473,8 @@
         "protection racket"
       ],
       "register": "neutral",
-      "learnCount": 6,
-      "retired": false,
+      "learnCount": 7,
+      "retired": true,
       "notes": "From reviewing \"extortion\" — racket = an illegal/dishonest money-making scheme."
     },
     {
@@ -5916,7 +5916,7 @@
         "antisemitic"
       ],
       "register": "neutral",
-      "learnCount": 0,
+      "learnCount": 1,
       "retired": false,
       "notes": "Hong's gloss: Anti-jew"
     },
@@ -5996,7 +5996,7 @@
         "rock back and forth"
       ],
       "register": "neutral",
-      "learnCount": 0,
+      "learnCount": 1,
       "retired": false,
       "notes": ""
     },
@@ -6375,7 +6375,7 @@
         "blame something on"
       ],
       "register": "neutral",
-      "learnCount": 1,
+      "learnCount": 2,
       "retired": false,
       "notes": "Hong wrote 'In part for'; example: Cuban officials blame U.S. sanctions in part for the failing water system"
     },
