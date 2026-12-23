@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "targetMilestones": [
     5,
     10,
@@ -373,7 +373,7 @@
         "brewed beverage"
       ],
       "register": "formal",
-      "learnCount": 4,
+      "learnCount": 5,
       "retired": false,
       "notes": ""
     },
@@ -585,7 +585,7 @@
         "insolvency"
       ],
       "register": "formal",
-      "learnCount": 2,
+      "learnCount": 3,
       "retired": false,
       "notes": ""
     },
@@ -656,7 +656,7 @@
         "radio silence"
       ],
       "register": "casual",
-      "learnCount": 2,
+      "learnCount": 3,
       "retired": false,
       "notes": ""
     },
@@ -1466,7 +1466,7 @@
         "in vain"
       ],
       "register": "literary",
-      "learnCount": 1,
+      "learnCount": 2,
       "retired": false,
       "notes": ""
     },
@@ -1926,7 +1926,7 @@
         "massive"
       ],
       "register": "neutral",
-      "learnCount": 2,
+      "learnCount": 3,
       "retired": false,
       "notes": ""
     },
@@ -1994,7 +1994,7 @@
         "digestive issues"
       ],
       "register": "neutral",
-      "learnCount": 1,
+      "learnCount": 2,
       "retired": false,
       "notes": ""
     },
@@ -2466,7 +2466,7 @@
         "racketeering"
       ],
       "register": "neutral",
-      "learnCount": 2,
+      "learnCount": 3,
       "retired": false,
       "notes": ""
     },
@@ -2823,7 +2823,7 @@
         "mind game"
       ],
       "register": "slang",
-      "learnCount": 2,
+      "learnCount": 3,
       "retired": false,
       "notes": "Short for 'psychological operation'; pronounced SY-op."
     },
@@ -3265,7 +3265,7 @@
         "constant"
       ],
       "register": "technical",
-      "learnCount": 2,
+      "learnCount": 3,
       "retired": false,
       "notes": "User note: a numerical/constant value placed before and multiplying a variable, e.g. the 5 in 5x."
     },
@@ -3979,7 +3979,7 @@
         "provoke"
       ],
       "register": "formal",
-      "learnCount": 2,
+      "learnCount": 3,
       "retired": false,
       "notes": ""
     },
