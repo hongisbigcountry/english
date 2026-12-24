@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "targetMilestones": [
     5,
     10,
@@ -273,7 +273,7 @@
         "respiratory system"
       ],
       "register": "technical",
-      "learnCount": 0,
+      "learnCount": 1,
       "retired": false,
       "notes": "Stress marked as RESpiratory (common American pronunciation)."
     },
@@ -373,7 +373,7 @@
         "brewed beverage"
       ],
       "register": "formal",
-      "learnCount": 5,
+      "learnCount": 6,
       "retired": false,
       "notes": ""
     },
@@ -972,7 +972,7 @@
         "morally upright"
       ],
       "register": "formal",
-      "learnCount": 0,
+      "learnCount": 1,
       "retired": false,
       "notes": ""
     },
@@ -1045,7 +1045,7 @@
         "punishing"
       ],
       "register": "formal",
-      "learnCount": 2,
+      "learnCount": 3,
       "retired": false,
       "notes": ""
     },
@@ -1220,7 +1220,7 @@
         "sharp"
       ],
       "register": "neutral",
-      "learnCount": 0,
+      "learnCount": 1,
       "retired": false,
       "notes": "Main sense covered is severe/intense; acute angle noted as a secondary sense."
     },
@@ -1431,7 +1431,7 @@
         "things are in flux"
       ],
       "register": "neutral",
-      "learnCount": 1,
+      "learnCount": 2,
       "retired": false,
       "notes": ""
     },
@@ -1607,7 +1607,7 @@
         "go get"
       ],
       "register": "neutral",
-      "learnCount": 4,
+      "learnCount": 5,
       "retired": false,
       "notes": "User note: \"it could fetch a million dollars\" = sell for / achieve a certain value."
     },
@@ -2175,7 +2175,7 @@
         "dominate the market"
       ],
       "register": "casual",
-      "learnCount": 3,
+      "learnCount": 4,
       "retired": false,
       "notes": "banal platitude = a trite, unoriginal remark delivered as if profound."
     },
@@ -4131,7 +4131,7 @@
         "garnish wages"
       ],
       "register": "neutral",
-      "learnCount": 0,
+      "learnCount": 1,
       "retired": false,
       "notes": ""
     },
@@ -6336,7 +6336,7 @@
         "struggling"
       ],
       "register": "literary",
-      "learnCount": 0,
+      "learnCount": 1,
       "retired": false,
       "notes": ""
     },
