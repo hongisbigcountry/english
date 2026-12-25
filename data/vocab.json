@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "targetMilestones": [
     5,
     10,
@@ -373,8 +373,8 @@
         "brewed beverage"
       ],
       "register": "formal",
-      "learnCount": 6,
-      "retired": false,
+      "learnCount": 7,
+      "retired": true,
       "notes": ""
     },
     {
@@ -441,7 +441,7 @@
         "wind currents"
       ],
       "register": "neutral",
-      "learnCount": 1,
+      "learnCount": 2,
       "retired": false,
       "notes": ""
     },
@@ -2429,7 +2429,7 @@
         "whorehouse"
       ],
       "register": "neutral",
-      "learnCount": 2,
+      "learnCount": 3,
       "retired": false,
       "notes": "User wrote plural 'brothels'; lemma is 'brothel'."
     },
@@ -3664,7 +3664,7 @@
         "nitwit"
       ],
       "register": "casual",
-      "learnCount": 1,
+      "learnCount": 2,
       "retired": false,
       "notes": ""
     },
@@ -3979,7 +3979,7 @@
         "provoke"
       ],
       "register": "formal",
-      "learnCount": 3,
+      "learnCount": 4,
       "retired": false,
       "notes": ""
     },
@@ -4466,7 +4466,7 @@
         "champion"
       ],
       "register": "formal",
-      "learnCount": 0,
+      "learnCount": 1,
       "retired": false,
       "notes": ""
     },
@@ -4658,7 +4658,7 @@
         "question"
       ],
       "register": "neutral",
-      "learnCount": 2,
+      "learnCount": 3,
       "retired": false,
       "notes": ""
     },
@@ -6416,7 +6416,7 @@
         "lecture"
       ],
       "register": "formal",
-      "learnCount": 0,
+      "learnCount": 1,
       "retired": false,
       "notes": ""
     },
@@ -6610,7 +6610,7 @@
         "the courtesy to"
       ],
       "register": "neutral",
-      "learnCount": 0,
+      "learnCount": 1,
       "retired": false,
       "notes": ""
     },
@@ -6733,7 +6733,7 @@
         "go for it"
       ],
       "register": "casual",
-      "learnCount": 0,
+      "learnCount": 1,
       "retired": false,
       "notes": "\"knock yourself out\" is a casual idiom that usually means \"go ahead,\" \"do as you please,\" or \"help yourself.\""
     },
