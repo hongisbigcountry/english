@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "targetMilestones": [
     5,
     10,
@@ -900,7 +900,7 @@
         "chance"
       ],
       "register": "neutral",
-      "learnCount": 1,
+      "learnCount": 2,
       "retired": false,
       "notes": "User note: Possibility = it could happen, maybe yes maybe no; Probability = it's likely, more than 50/50, we lean toward yes."
     },
@@ -1009,7 +1009,7 @@
         "prolong"
       ],
       "register": "formal",
-      "learnCount": 1,
+      "learnCount": 2,
       "retired": false,
       "notes": ""
     },
@@ -1607,7 +1607,7 @@
         "go get"
       ],
       "register": "neutral",
-      "learnCount": 5,
+      "learnCount": 6,
       "retired": false,
       "notes": "User note: \"it could fetch a million dollars\" = sell for / achieve a certain value."
     },
@@ -1749,7 +1749,7 @@
         "hold your own"
       ],
       "register": "casual",
-      "learnCount": 1,
+      "learnCount": 2,
       "retired": false,
       "notes": ""
     },
@@ -1786,7 +1786,7 @@
         "stripped-down version"
       ],
       "register": "neutral",
-      "learnCount": 2,
+      "learnCount": 3,
       "retired": false,
       "notes": ""
     },
@@ -1960,7 +1960,7 @@
         "punishing"
       ],
       "register": "neutral",
-      "learnCount": 1,
+      "learnCount": 2,
       "retired": false,
       "notes": ""
     },
@@ -2609,7 +2609,7 @@
         "take away"
       ],
       "register": "neutral",
-      "learnCount": 2,
+      "learnCount": 3,
       "retired": false,
       "notes": "Stress on first syllable (CONfiscate) per Type-2 '-ate' suffix rule: count back two syllables from -ate."
     },
@@ -2994,7 +2994,7 @@
         "salvage the situation"
       ],
       "register": "neutral",
-      "learnCount": 2,
+      "learnCount": 3,
       "retired": false,
       "notes": ""
     },
@@ -4958,7 +4958,7 @@
         "strength"
       ],
       "register": "neutral",
-      "learnCount": 1,
+      "learnCount": 2,
       "retired": false,
       "notes": ""
     },
@@ -6651,7 +6651,7 @@
         "take the W"
       ],
       "register": "slang",
-      "learnCount": 0,
+      "learnCount": 1,
       "retired": false,
       "notes": "slang: a win/victory — from 'W' (double-u)"
     },
