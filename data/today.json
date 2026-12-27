@@ -1,16 +1,18 @@
 {
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "ids": [
     "fetch",
-    "salvage",
-    "possibility-vs-probability",
-    "dub",
-    "forte",
-    "grueling",
-    "confiscate",
-    "perpetuate",
-    "strip-down",
-    "give-someone-a-run-for-their-money"
+    "trot-along",
+    "parable",
+    "splurge-on",
+    "compulsion",
+    "extortion",
+    "trap",
+    "slouching",
+    "pesticide",
+    "chipper"
   ],
-  "retired": []
+  "retired": [
+    "fetch"
+  ]
 }

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "targetMilestones": [
     5,
     10,
@@ -761,7 +761,7 @@
         "upbeat"
       ],
       "register": "casual",
-      "learnCount": 1,
+      "learnCount": 2,
       "retired": false,
       "notes": ""
     },
@@ -1607,8 +1607,8 @@
         "go get"
       ],
       "register": "neutral",
-      "learnCount": 6,
-      "retired": false,
+      "learnCount": 7,
+      "retired": true,
       "notes": "User note: \"it could fetch a million dollars\" = sell for / achieve a certain value."
     },
     {
@@ -2031,7 +2031,7 @@
         "bad posture"
       ],
       "register": "neutral",
-      "learnCount": 2,
+      "learnCount": 3,
       "retired": false,
       "notes": ""
     },
@@ -2211,7 +2211,7 @@
         "plod along"
       ],
       "register": "casual",
-      "learnCount": 3,
+      "learnCount": 4,
       "retired": false,
       "notes": ""
     },
@@ -2466,7 +2466,7 @@
         "racketeering"
       ],
       "register": "neutral",
-      "learnCount": 3,
+      "learnCount": 4,
       "retired": false,
       "notes": ""
     },
@@ -3230,7 +3230,7 @@
         "herbicide"
       ],
       "register": "neutral",
-      "learnCount": 0,
+      "learnCount": 1,
       "retired": false,
       "notes": "User note: 농약 — a substance used to repel, mitigate, or destroy pests."
     },
@@ -3940,7 +3940,7 @@
         "obligation"
       ],
       "register": "neutral",
-      "learnCount": 0,
+      "learnCount": 1,
       "retired": false,
       "notes": ""
     },
@@ -4807,7 +4807,7 @@
         "allegory"
       ],
       "register": "literary",
-      "learnCount": 2,
+      "learnCount": 3,
       "retired": false,
       "notes": ""
     },
@@ -5609,7 +5609,7 @@
         "blow money on"
       ],
       "register": "casual",
-      "learnCount": 1,
+      "learnCount": 2,
       "retired": false,
       "notes": ""
     },
@@ -6694,7 +6694,7 @@
         "the streets"
       ],
       "register": "slang",
-      "learnCount": 1,
+      "learnCount": 2,
       "retired": false,
       "notes": "slang sense: illegal drug trade, street hustling, or the neighborhood environment where these activities take place"
     },
