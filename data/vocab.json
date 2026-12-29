@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "targetMilestones": [
     5,
     10,
@@ -1926,7 +1926,7 @@
         "massive"
       ],
       "register": "neutral",
-      "learnCount": 3,
+      "learnCount": 4,
       "retired": false,
       "notes": ""
     },
@@ -2068,7 +2068,7 @@
         "hinder"
       ],
       "register": "formal",
-      "learnCount": 2,
+      "learnCount": 3,
       "retired": false,
       "notes": ""
     },
@@ -2175,7 +2175,7 @@
         "dominate the market"
       ],
       "register": "casual",
-      "learnCount": 5,
+      "learnCount": 6,
       "retired": false,
       "notes": "banal platitude = a trite, unoriginal remark delivered as if profound."
     },
@@ -2536,7 +2536,7 @@
         "came to mean"
       ],
       "register": "neutral",
-      "learnCount": 3,
+      "learnCount": 4,
       "retired": false,
       "notes": ""
     },
@@ -2925,7 +2925,7 @@
         "it hit me"
       ],
       "register": "neutral",
-      "learnCount": 2,
+      "learnCount": 3,
       "retired": false,
       "notes": "User note: it becomes realized/clear to someone; example \"it dawns on him\"."
     },
@@ -3628,7 +3628,7 @@
         "imagine"
       ],
       "register": "neutral",
-      "learnCount": 2,
+      "learnCount": 3,
       "retired": false,
       "notes": ""
     },
@@ -4845,7 +4845,7 @@
         "wasteful"
       ],
       "register": "literary",
-      "learnCount": 2,
+      "learnCount": 3,
       "retired": false,
       "notes": ""
     },
@@ -5111,7 +5111,7 @@
         "mistake"
       ],
       "register": "casual",
-      "learnCount": 2,
+      "learnCount": 3,
       "retired": false,
       "notes": ""
     },
@@ -6073,7 +6073,7 @@
         "take for granted"
       ],
       "register": "formal",
-      "learnCount": 3,
+      "learnCount": 4,
       "retired": false,
       "notes": "To presuppose means to assume something is true in advance, or to require a specific condition to exist before a concept or statement can make sense"
     },
@@ -6497,7 +6497,7 @@
         "plant food"
       ],
       "register": "neutral",
-      "learnCount": 0,
+      "learnCount": 1,
       "retired": false,
       "notes": ""
     },
