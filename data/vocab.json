@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "targetMilestones": [
     5,
     10,
@@ -177,7 +177,7 @@
         "overextended"
       ],
       "register": "casual",
-      "learnCount": 1,
+      "learnCount": 2,
       "retired": false,
       "notes": "From user example \"have been stretched thin for years\" = overcommitted / under-resourced."
     },
@@ -1080,7 +1080,7 @@
         "move on"
       ],
       "register": "casual",
-      "learnCount": 3,
+      "learnCount": 4,
       "retired": false,
       "notes": "User wrote 'Split milk under the bridge,' which mixes two separate idioms: 'water under the bridge' (a past issue no longer worth worrying about) and 'don't cry over spilled milk' (don't be upset over what can't be undone). Corrected and both clarified."
     },
@@ -1149,7 +1149,7 @@
         "foul-smelling"
       ],
       "register": "formal",
-      "learnCount": 1,
+      "learnCount": 2,
       "retired": false,
       "notes": ""
     },
@@ -2175,8 +2175,8 @@
         "dominate the market"
       ],
       "register": "casual",
-      "learnCount": 6,
-      "retired": false,
+      "learnCount": 7,
+      "retired": true,
       "notes": "banal platitude = a trite, unoriginal remark delivered as if profound."
     },
     {
@@ -2394,7 +2394,7 @@
         "piracy"
       ],
       "register": "neutral",
-      "learnCount": 0,
+      "learnCount": 1,
       "retired": false,
       "notes": ""
     },
@@ -3438,7 +3438,7 @@
         "upscale"
       ],
       "register": "neutral",
-      "learnCount": 2,
+      "learnCount": 3,
       "retired": false,
       "notes": ""
     },
@@ -3704,7 +3704,7 @@
         "mutual exchange"
       ],
       "register": "formal",
-      "learnCount": 2,
+      "learnCount": 3,
       "retired": false,
       "notes": ""
     },
@@ -4884,7 +4884,7 @@
         "look over"
       ],
       "register": "formal",
-      "learnCount": 0,
+      "learnCount": 1,
       "retired": false,
       "notes": ""
     },
@@ -5072,7 +5072,7 @@
         "elated"
       ],
       "register": "formal",
-      "learnCount": 1,
+      "learnCount": 2,
       "retired": false,
       "notes": ""
     },
@@ -6034,7 +6034,7 @@
         "stretcher-bearer"
       ],
       "register": "neutral",
-      "learnCount": 2,
+      "learnCount": 3,
       "retired": false,
       "notes": ""
     },
