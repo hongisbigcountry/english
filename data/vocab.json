@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "targetMilestones": [
     5,
     10,
@@ -1080,7 +1080,7 @@
         "move on"
       ],
       "register": "casual",
-      "learnCount": 4,
+      "learnCount": 5,
       "retired": false,
       "notes": "User wrote 'Split milk under the bridge,' which mixes two separate idioms: 'water under the bridge' (a past issue no longer worth worrying about) and 'don't cry over spilled milk' (don't be upset over what can't be undone). Corrected and both clarified."
     },
@@ -2501,7 +2501,7 @@
         "washeteria"
       ],
       "register": "neutral",
-      "learnCount": 3,
+      "learnCount": 4,
       "retired": false,
       "notes": "User wrote plural 'laundromats'; lemma is 'laundromat'."
     },
@@ -2890,7 +2890,7 @@
         "on edge"
       ],
       "register": "casual",
-      "learnCount": 1,
+      "learnCount": 2,
       "retired": false,
       "notes": "User note: extremely nervous."
     },
@@ -3095,7 +3095,7 @@
         "set in one's ways"
       ],
       "register": "neutral",
-      "learnCount": 1,
+      "learnCount": 2,
       "retired": false,
       "notes": "User note: someone firmly set in their beliefs or ways."
     },
@@ -4054,7 +4054,7 @@
         "ghostly"
       ],
       "register": "literary",
-      "learnCount": 0,
+      "learnCount": 1,
       "retired": false,
       "notes": ""
     },
@@ -4466,7 +4466,7 @@
         "champion"
       ],
       "register": "formal",
-      "learnCount": 2,
+      "learnCount": 3,
       "retired": false,
       "notes": ""
     },
@@ -4617,7 +4617,7 @@
         "rote repetition"
       ],
       "register": "neutral",
-      "learnCount": 1,
+      "learnCount": 2,
       "retired": false,
       "notes": "Hong wrote 'Regulgitation' (typo)"
     },
@@ -4697,7 +4697,7 @@
         "explanatory"
       ],
       "register": "formal",
-      "learnCount": 0,
+      "learnCount": 1,
       "retired": false,
       "notes": "Hong wrote 'Eluciditiative'; confirmed 'elucidative'"
     },
@@ -5419,7 +5419,7 @@
         "mainly about"
       ],
       "register": "formal",
-      "learnCount": 1,
+      "learnCount": 2,
       "retired": false,
       "notes": ""
     },
@@ -6535,7 +6535,7 @@
         "untapped"
       ],
       "register": "formal",
-      "learnCount": 1,
+      "learnCount": 2,
       "retired": false,
       "notes": ""
     },
