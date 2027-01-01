@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "targetMilestones": [
     5,
     10,
@@ -307,7 +307,7 @@
         "contaminant"
       ],
       "register": "technical",
-      "learnCount": 2,
+      "learnCount": 3,
       "retired": false,
       "notes": ""
     },
@@ -407,7 +407,7 @@
         "halt"
       ],
       "register": "formal",
-      "learnCount": 0,
+      "learnCount": 1,
       "retired": false,
       "notes": ""
     },
@@ -1080,7 +1080,7 @@
         "move on"
       ],
       "register": "casual",
-      "learnCount": 5,
+      "learnCount": 6,
       "retired": false,
       "notes": "User wrote 'Split milk under the bridge,' which mixes two separate idioms: 'water under the bridge' (a past issue no longer worth worrying about) and 'don't cry over spilled milk' (don't be upset over what can't be undone). Corrected and both clarified."
     },
@@ -1183,7 +1183,7 @@
         "a small concession"
       ],
       "register": "casual",
-      "learnCount": 0,
+      "learnCount": 1,
       "retired": false,
       "notes": "User note: offer a small, often trivial, concession/favor/bit of help."
     },
@@ -1292,7 +1292,7 @@
         "hasty"
       ],
       "register": "neutral",
-      "learnCount": 3,
+      "learnCount": 4,
       "retired": false,
       "notes": "rash here is the adjective = hasty; unrelated to the skin-rash noun."
     },
@@ -1821,7 +1821,7 @@
         "hang in there"
       ],
       "register": "casual",
-      "learnCount": 3,
+      "learnCount": 4,
       "retired": false,
       "notes": ""
     },
@@ -5036,7 +5036,7 @@
         "tamp down expectations"
       ],
       "register": "neutral",
-      "learnCount": 0,
+      "learnCount": 1,
       "retired": false,
       "notes": ""
     },
@@ -5187,7 +5187,7 @@
         "lose it"
       ],
       "register": "slang",
-      "learnCount": 0,
+      "learnCount": 1,
       "retired": false,
       "notes": "Covers both 'spaz' (noun) and 'spaz out' (phrasal verb). Note it can be offensive (ableist)."
     },
@@ -5609,7 +5609,7 @@
         "blow money on"
       ],
       "register": "casual",
-      "learnCount": 2,
+      "learnCount": 3,
       "retired": false,
       "notes": ""
     },
@@ -6878,7 +6878,7 @@
         "to be honest"
       ],
       "register": "casual",
-      "learnCount": 0,
+      "learnCount": 1,
       "retired": false,
       "notes": "\"I'll level with you\" means the speaker is going to tell the complete, honest truth, often about something difficult, bad, or unpleasant"
     }
