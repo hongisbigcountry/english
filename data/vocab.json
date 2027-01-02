@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "targetMilestones": [
     5,
     10,
@@ -41,7 +41,7 @@
         "color pattern"
       ],
       "register": "formal",
-      "learnCount": 1,
+      "learnCount": 2,
       "retired": false,
       "notes": ""
     },
@@ -241,7 +241,7 @@
         "martial law"
       ],
       "register": "technical",
-      "learnCount": 0,
+      "learnCount": 1,
       "retired": false,
       "notes": "User note: 반란법. A US law that would allow active-duty troops to act as law enforcement on US soil."
     },
@@ -407,7 +407,7 @@
         "halt"
       ],
       "register": "formal",
-      "learnCount": 1,
+      "learnCount": 2,
       "retired": false,
       "notes": ""
     },
@@ -656,7 +656,7 @@
         "radio silence"
       ],
       "register": "casual",
-      "learnCount": 3,
+      "learnCount": 4,
       "retired": false,
       "notes": ""
     },
@@ -1080,8 +1080,8 @@
         "move on"
       ],
       "register": "casual",
-      "learnCount": 6,
-      "retired": false,
+      "learnCount": 7,
+      "retired": true,
       "notes": "User wrote 'Split milk under the bridge,' which mixes two separate idioms: 'water under the bridge' (a past issue no longer worth worrying about) and 'don't cry over spilled milk' (don't be upset over what can't be undone). Corrected and both clarified."
     },
     {
@@ -2609,7 +2609,7 @@
         "take away"
       ],
       "register": "neutral",
-      "learnCount": 3,
+      "learnCount": 4,
       "retired": false,
       "notes": "Stress on first syllable (CONfiscate) per Type-2 '-ate' suffix rule: count back two syllables from -ate."
     },
@@ -4352,7 +4352,7 @@
         "versatile"
       ],
       "register": "neutral",
-      "learnCount": 0,
+      "learnCount": 1,
       "retired": false,
       "notes": ""
     },
@@ -4578,7 +4578,7 @@
         "mosaic"
       ],
       "register": "literary",
-      "learnCount": 2,
+      "learnCount": 3,
       "retired": false,
       "notes": ""
     },
@@ -4734,7 +4734,7 @@
         "polygamy (opposite)"
       ],
       "register": "neutral",
-      "learnCount": 1,
+      "learnCount": 2,
       "retired": false,
       "notes": ""
     },
@@ -4922,7 +4922,7 @@
         "tradesperson"
       ],
       "register": "neutral",
-      "learnCount": 0,
+      "learnCount": 1,
       "retired": false,
       "notes": ""
     },
